@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "pack": "enemies_story",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "0": "Çarpık Ağaç Ruhu",
+    "1": "Küçük Ağaç Ruhu",
+    "2": "Dev Ayı",
+    "3": "Kömür Kovası Ruhu",
+    "4": "Alfa Kurt",
+    "5": "Kurt Yavrusu",
+    "6": "Hurda Robot",
+    "7": "Güvenlik Robotu",
+    "8": "İskelet",
+    "9": "Tak Tak!",
+    "10": "Boğulmuş Ceset",
+    "11": "Kömür Şövalyesi \"Green\"",
+    "12": "Hayalet",
+    "13": "Kara-Ciğer Grim",
+    "14": "Dokunaç",
+    "15": "Çıldırmış Köylü",
+    "16": "Kurt Sürüsü",
+    "17": "Meczup",
+    "18": "Kurt Örümceği",
+    "19": "Sıçan Sürüsü",
+    "20": "Haydut Başı",
+    "21": "Silahlı Haydut",
+    "22": "Kalkanlı Haydut",
+    "23": "\"Et Yığını\"",
+    "24": "Başsız Kral",
+    "25": "Yaşlı Büyücü",
+    "26": "\"Kara Sis\"",
+    "27": "\"Kara Gölge\"",
+    "28": "\"Kara Çamur\"",
+    "29": "\"Gökbilimci\"",
+    "30": "Tahta Kurdu",
+    "31": "\"Kafes\"",
+    "32": "\"Vampir Lordu\"",
+    "33": "Remilia Scarlet"
+  }
+}

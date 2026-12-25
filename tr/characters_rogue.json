@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "pack": "characters_rogue",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "13": {
+      "name": "Küçük Peri",
+      "description": "Nereye uçması gerektiğini unutmuş kayıp bir küçük peri; tek hatırladığı Sisli Göl'ün patronunun peşine körü körüne takıldığı…\n\"Yaşasın! Eğlenceli bir şeyler var mı~~?\"",
+      "details": [
+        "Yaramazlık: Her dost turunun başında rastgele bir düşmana 1 etki Savunmasız uygular.",
+        "Yaramazlık: Her dost turunun başında rastgele en fazla iki farklı düşmana 1'er etki Savunmasız uygular."
+      ],
+      "skillInfor": [
+        "Yaramazlık: Her dost turunun başında rastgele bir düşmana 1 etki Savunmasız uygular."
+      ]
+    },
+    "14": {
+      "name": "Küçük Yukkuri",
+      "description": "Hiç acelesi yokmuş gibi duran tombul, yuvarlak bir Yukkuri… Söylentiye göre her Yukkuri'nin kendine özgü bir tadı varmış, acaba doğru mu?\n\"Rahatına bak~ Rahatına bak~\"",
+      "details": [
+        "Rahatına Bak: Her dost turunun başında mevcut Can'ı en düşük müttefike 2 Can yeniler.",
+        "Rahatına Bak: Her dost turunun başında mevcut Can'ı en düşük müttefike 3 Can yeniler ve ona 3 Fiziksel Zırh verir."
+      ],
+      "skillInfor": [
+        "Rahatına Bak: Her dost turunun başında mevcut Can'ı en düşük müttefike 2 Can yeniler."
+      ]
+    },
+    "15": {
+      "name": "Koakuma",
+      "description": "Kızıl Şeytan Konağı'nın Büyük Kütüphanesi'ni koruyan küçük iblis, Patchouli Hanım'ın küçük yardımcısı… Bu sefer de Patchouli Hanım'ın bir buyruğu için mi dışarı çıktı? İnsanı meraklandırıyor.\n\"! Sadece kendim sıvıştım, Patchouli Hanım bana hiçbir şey söylemedi ki!\"",
+      "details": [
+        "Kütüphaneci: Her savaşın başında 1 fazladan kart çeker.",
+        "Kütüphaneci: Her savaşın başında 2 fazladan kart çeker."
+      ],
+      "skillInfor": [
+        "Kütüphaneci: Her savaşın başında 1 fazladan kart çeker."
+      ]
+    },
+    "16": {
+      "name": "Momiji Inubashiri",
+      "description": "Normalde dağı koruması gereken beyaz kurt tengu; ama bugün gazeteci tengunun peşine takılıp dışarı sıvıştı… Meraktan mı? Yoksa…\n\"Bunbun'un derdi ne ya?! 'Çocuk bakıcılığına yardım edecekmişim' de ne demek oluyor!?\"",
+      "details": [
+        "Beyaz Kurt Nöbeti: Her savaşın başında 2 etki Kışkırtma kazanır.",
+        "Beyaz Kurt Nöbeti: Her savaşın başında 3 etki Kışkırtma kazanır. Her dost turunun başında kendisine 3 Fiziksel Zırh verir."
+      ],
+      "skillInfor": [
+        "Beyaz Kurt Nöbeti: Her savaşın başında 2 etki Kışkırtma kazanır."
+      ]
+    },
+    "17": {
+      "name": "Eczacı Tavşan",
+      "description": "Eientei'de ilaç döven küçük tavşan; acımasızca ilaç deneme makinesi yerine konuyor. O şişedeki iksiri içersen ne olacağına gelince… Tanrı bilir.\n\"6…\"",
+      "details": [
+        "İlaç Dövme: Her çift sayılı dost turunda kart çekme bittikten sonra eline 1 adet \"Tavşan İlacı\" ekler.",
+        "İlaç Dövme: Her çift sayılı dost turunda kart çekme bittikten sonra eline 1 adet \"Tavşan İlacı+\" ekler."
+      ],
+      "skillInfor": [
+        "İlaç Dövme: Her çift sayılı dost turunda kart çekme bittikten sonra eline 1 adet \"Tavşan İlacı\" ekler."
+      ]
+    }
+  }
+}

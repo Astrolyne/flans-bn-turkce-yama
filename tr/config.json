@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "language_button_label": "Türkçe",
+  "log_glyph_matrix": true,
+  "normalize_atlas_materials": false,
+  "patch_legacy_numeric_ui": false
+}

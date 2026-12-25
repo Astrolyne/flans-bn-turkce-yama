@@ -1,0 +1,1081 @@
+{
+  "meta": {
+    "pack": "cards_story",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "cards": {
+    "0": {
+      "name": "Vuruş",
+      "description": "Bir düşmana Attack fiziksel hasar verir."
+    },
+    "1": {
+      "name": "Savunma",
+      "description": "Bir dost birime Defense Fiziksel Zırh kazandırır."
+    },
+    "2": {
+      "name": "Şifa",
+      "description": "Yakma Bir dost birimin Heal Canını yeniler."
+    },
+    "3": {
+      "name": "Toplu Şifa",
+      "description": "Yakma Tüm dost birimlerin TeamHeal Canını yeniler."
+    },
+    "4": {
+      "name": "Kilitlenme",
+      "description": "Geçici Yakma Bir düşmana Debuff tur Savunmasız uygular."
+    },
+    "5": {
+      "name": "Takım Bariyeri",
+      "description": "Yakma Tüm dost birimlere 1 etki Kalkan verir."
+    },
+    "6": {
+      "name": "Ağır Çekiç Darbesi",
+      "description": "Bir düşmana 4+Attack Kuvvet fiziksel hasarı verir ve onu 1 tur Sersemletme etkisine sokar."
+    },
+    "7": {
+      "name": "Toplu Savurma",
+      "description": "Tüm düşmanlara AllAttack Kuvvet fiziksel hasarı verir."
+    },
+    "8": {
+      "name": "Reddediş Eli",
+      "description": "Bir dost birime 1'er tur Kışkırtma, Fiziksel Direnç ve Büyü Direnci verir."
+    },
+    "9": {
+      "name": "Takım Koruması",
+      "description": "Tüm dost birimlere Sağlık kaynaklı TeamDense Fiziksel Zırh kazandırır."
+    },
+    "10": {
+      "name": "\"Laevateinn\"",
+      "description": "Yakma Flan 6 Can kaybeder. Bir düşmana 4+Attack Tüm Özellikler büyü hasarı verir."
+    },
+    "11": {
+      "name": "\"Dördüz\"",
+      "description": "Yakma 1 dost Anomali Çağrı etkisiyle çağırır.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "12": {
+      "name": "\"495 Yıllık Dalgalanma\"",
+      "description": "Koşul Geçici Yakma El dolana kadar kart çeker."
+    },
+    "13": {
+      "name": "Ayının Gücü",
+      "description": "Bir dost birime 2 tur Öfke kazandırır.",
+      "unlockTip": "Gerekli: Sv2 Oyuncak Ayı"
+    },
+    "14": {
+      "name": "Oyuncak Sargı",
+      "description": "Bir dost birimin zırhını iki katına çıkarır ve tüm dost birimlere paylaştırır."
+    },
+    "15": {
+      "name": "Bariyer",
+      "description": "Geçici Yakma Bir dost birime 1 etki Kalkan verir."
+    },
+    "16": {
+      "name": "Hiddet",
+      "description": "Geçici Yakma Bu savaş boyunca Kuvvet dışındaki her bir özelliğin %30'unu Kuvvet'e aktarır.",
+      "unlockTip": "Gerekli: Sv2 Oyuncak Ayı"
+    },
+    "17": {
+      "name": "Ayna?",
+      "unlockTip": "Özel Eşya"
+    },
+    "18": {
+      "name": "Omuz Darbesi",
+      "description": "Bir düşmana Attack fiziksel hasar verir."
+    },
+    "19": {
+      "name": "Patlayıcı Darbe",
+      "description": "Tüm düşmanlara AllAttack Liderlik fiziksel hasarı verir."
+    },
+    "20": {
+      "name": "Ruh Koruması",
+      "description": "Tüm dost birimlere 2 tur Fiziksel Direnç verir."
+    },
+    "21": {
+      "name": "Fıçı Şarabı",
+      "description": "Bir dost birimin 2+Heal Liderlik Canını yeniler."
+    },
+    "22": {
+      "name": "Kalkan Kaldır",
+      "description": "Bir dost birime 3+Defense Liderlik Fiziksel Zırh kazandırır."
+    },
+    "23": {
+      "name": "Ruh Kutsaması",
+      "description": "Bir dost birime 1 tur İyileştirme Artışı verir."
+    },
+    "24": {
+      "name": "Külcük'ün Kova Zırhı",
+      "description": "Tüm dost birimlere 2+TeamDense Liderlik Fiziksel Zırh kazandırır."
+    },
+    "25": {
+      "name": "Vuruş+",
+      "description": "Bir düşmana Attack fiziksel hasar verir."
+    },
+    "26": {
+      "name": "Savunma+",
+      "description": "Bir dost birime Defense Fiziksel Zırh kazandırır."
+    },
+    "28": {
+      "name": "Toplu Şifa+",
+      "description": "Geçici Yakma Tüm dost birimlerin TeamHeal Canını yeniler."
+    },
+    "29": {
+      "name": "Kilitlenme+",
+      "description": "Geçici Yakma Bir düşmana Debuff tur Savunmasız uygular."
+    },
+    "30": {
+      "name": "Takım Bariyeri+",
+      "description": "Yakma Tüm dost birimlere 1 etki Kalkan verir."
+    },
+    "31": {
+      "name": "Ağır Çekiç Darbesi+",
+      "description": "Bir düşmana 4+Attack Kuvvet fiziksel hasarı verir ve onu 1 tur Sersemletme etkisine sokar."
+    },
+    "32": {
+      "name": "Toplu Savurma+",
+      "description": "Tüm düşmanlara 4+AllAttack Kuvvet fiziksel hasarı verir."
+    },
+    "33": {
+      "name": "Reddediş Eli+",
+      "description": "Bir dost birime 2'şer tur Kışkırtma, Fiziksel Direnç ve Büyü Direnci verir."
+    },
+    "34": {
+      "name": "Takım Koruması+",
+      "description": "Tüm dost birimlere Sağlık kaynaklı 2+TeamDense Fiziksel Zırh kazandırır."
+    },
+    "35": {
+      "name": "\"Laevateinn\"+",
+      "description": "Geçici Yakma Kan Arzusu Bir düşmana 6+Attack Tüm Özellikler büyü hasarı verir."
+    },
+    "36": {
+      "name": "\"Dördüz\"+",
+      "description": "Yakma 3 dost Anomali Çağrı etkisiyle çağırır.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "37": {
+      "name": "\"495 Yıllık Dalgalanma+\"",
+      "description": "Geçici Yakma El dolana kadar kart çeker."
+    },
+    "38": {
+      "name": "Ayının Gücü+",
+      "description": "Tüm dost birimlere 4 tur Öfke kazandırır.",
+      "unlockTip": "Gerekli: Sv2 Oyuncak Ayı"
+    },
+    "39": {
+      "name": "Oyuncak Sargı+",
+      "description": "Bir dost birimin zırhını iki katına çıkarır ve tüm dost birimlere paylaştırır."
+    },
+    "40": {
+      "name": "Bariyer+",
+      "description": "Geçici Yakma Bir dost birime 1 etki Kalkan verir."
+    },
+    "41": {
+      "name": "Hiddet+",
+      "description": "Geçici Yakma Bu savaş boyunca Kuvvet dışındaki her bir özelliğin %50'sini Kuvvet'e aktarır.",
+      "unlockTip": "Gerekli: Sv2 Oyuncak Ayı"
+    },
+    "42": {
+      "name": "Omuz Darbesi+",
+      "description": "Bir düşmana Attack fiziksel hasar verir, ardından tüm dost birimlere TeamDense Fiziksel Zırh kazandırır."
+    },
+    "43": {
+      "name": "Patlayıcı Darbe+",
+      "description": "Tüm düşmanlara 2+AllAttack Liderlik fiziksel hasarı verir."
+    },
+    "44": {
+      "name": "Ruh Koruması+",
+      "description": "Tüm dost birimlere 3 tur Fiziksel Direnç verir."
+    },
+    "45": {
+      "name": "Fıçı Şarabı+",
+      "description": "Tüm dost birimlerin 1+TeamHeal Liderlik Canını yeniler."
+    },
+    "46": {
+      "name": "Kalkan Kaldır+",
+      "description": "Bir dost birime Liderlik kaynaklı olarak iki kez Defense Fiziksel Zırh kazandırır."
+    },
+    "47": {
+      "name": "Ruh Kutsaması+",
+      "description": "Tüm dost birimlere 1 tur İyileştirme Artışı verir."
+    },
+    "48": {
+      "name": "Külcük'ün Kova Zırhı+",
+      "description": "Tüm dost birimlere 5+TeamDense Liderlik Fiziksel Zırh kazandırır."
+    },
+    "49": {
+      "name": "Ağır Darbe",
+      "description": "Bir düşmana Attack fiziksel hasar verir."
+    },
+    "50": {
+      "name": "Ağır Kalkan",
+      "description": "Bir dost birime Defense Fiziksel Zırh kazandırır."
+    },
+    "51": {
+      "name": "Ağır Darbe+",
+      "description": "Bir düşmana Attack fiziksel hasar verir."
+    },
+    "52": {
+      "name": "Ağır Kalkan+",
+      "description": "Bir dost birime Defense Fiziksel Zırh kazandırır."
+    },
+    "53": {
+      "name": "Cesaret",
+      "unlockTip": "Özel Eşya"
+    },
+    "54": {
+      "name": "Çekingenlik",
+      "unlockTip": "Özel Eşya"
+    },
+    "55": {
+      "name": "\"Cesaret\"",
+      "description": "Geçici Yakma Bir dost birimi Kurtarma ile savaşa döndürür ve 20 Canını yeniler."
+    },
+    "56": {
+      "name": "\"Çekingenlik\"",
+      "description": "Yakma Bir düşmana 1 tur Cinnet uygular."
+    },
+    "57": {
+      "name": "Çelenk",
+      "description": "Yakma Tüm dost birimlere 3 etki Yenilenme verir."
+    },
+    "58": {
+      "name": "Çelenk+",
+      "description": "Geçici Yakma Tüm dost birimlere 4 etki Yenilenme verir."
+    },
+    "59": {
+      "name": "Büyük Yudum",
+      "description": "2 kart çeker, elinden rastgele 1 kartı atar."
+    },
+    "60": {
+      "name": "Büyük Yudum+",
+      "description": "3 kart çeker, elinden rastgele 1 kartı atar."
+    },
+    "61": {
+      "name": "Oyuncak El Kitabı",
+      "description": "2 kart çeker."
+    },
+    "62": {
+      "name": "Oyuncak El Kitabı+",
+      "description": "3 kart çeker."
+    },
+    "63": {
+      "name": "Acil Düğme",
+      "description": "Geçici Yakma Kan Arzusu 2 kart çeker."
+    },
+    "64": {
+      "name": "Acil Düğme+",
+      "description": "Kan Arzusu 3 kart çeker."
+    },
+    "65": {
+      "name": "Gizemli İksir",
+      "description": "Tüm dost birimlerden 1'er etki Zehirlenme ve Kanama siler."
+    },
+    "66": {
+      "name": "Gizemli İksir+",
+      "description": "Tüm dost birimlerden 2'şer etki Zehirlenme ve Kanama siler, ardından her birine 1 etki Yenilenme verir."
+    },
+    "67": {
+      "name": "Çılgın Kan",
+      "description": "Kan Arzusu 1 Enerji kazanır."
+    },
+    "68": {
+      "name": "Çılgın Kan+",
+      "description": "Kan Arzusu 1 Enerji kazanır."
+    },
+    "69": {
+      "name": "Kara Kan Kalkanı",
+      "description": "Kan Arzusu Tüm dost birimlere TeamDense Fiziksel Zırh kazandırır."
+    },
+    "70": {
+      "name": "Kara Kan Kalkanı+",
+      "description": "Kan Arzusu Tüm dost birimlere TeamDense Fiziksel Zırh kazandırır."
+    },
+    "71": {
+      "name": "Patchouli Kartı A"
+    },
+    "72": {
+      "name": "Patchouli Kartı B"
+    },
+    "73": {
+      "name": "Patchouli Kartı C"
+    },
+    "74": {
+      "name": "Patchouli Kartı D"
+    },
+    "75": {
+      "name": "Gözdağı",
+      "description": "Bir düşmana Attack büyü hasarı verir."
+    },
+    "76": {
+      "name": "Gözdağı+",
+      "description": "Bir düşmana Attack büyü hasarı verir."
+    },
+    "77": {
+      "name": "Ruh Kudreti",
+      "description": "Bir dost birime Defense Büyü Zırhı kazandırır."
+    },
+    "78": {
+      "name": "Ruh Kudreti+",
+      "description": "Bir dost birime 4 Büyü Zırhı ve 4 Fiziksel Zırh kazandırır."
+    },
+    "79": {
+      "name": "Lanet",
+      "description": "Tüm düşmanlara AllAttack Okült büyü hasarı verir."
+    },
+    "80": {
+      "name": "Lanet+",
+      "description": "Tüm düşmanlara 2+AllAttack Okült büyü hasarı verir."
+    },
+    "81": {
+      "name": "Sanrı",
+      "description": "Geçici Yakma Okült 9 veya altındaysa 2 tur Savunmasız; 9'un üzerindeyse 1 tur Sersemletme uygular.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "82": {
+      "name": "Sanrı+",
+      "description": "Geçici Yakma Okült 6 veya altındaysa 3 tur Savunmasız; 6'nın üzerindeyse 1 tur Sersemletme uygular.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "83": {
+      "name": "Sis",
+      "description": "Geçici Yakma Tüm düşmanlara 2 etki Güçsüzlük uygular."
+    },
+    "84": {
+      "name": "Sis+",
+      "description": "Geçici Yakma Tüm düşmanlara 2 tur Savunmasız ve 2 tur Güçsüzlük uygular."
+    },
+    "85": {
+      "name": "Kâbus",
+      "description": "Bir düşmana 3× Attack Okült büyü hasarı verir."
+    },
+    "86": {
+      "name": "Kâbus+",
+      "description": "Bir düşmana 5× Attack Okült büyü hasarı verir."
+    },
+    "87": {
+      "name": "Ölüm Kargası",
+      "description": "Geçici Yakma Sahadaki tüm birimlere 1 tur Savunmasız uygular, ardından 1 kart çeker."
+    },
+    "88": {
+      "name": "Ölüm Kargası+",
+      "description": "Sahadaki tüm birimlere 1 tur Savunmasız uygular, ardından 1 kart çeker."
+    },
+    "89": {
+      "name": "Adak Kargası",
+      "description": "Geçici Yakma Öncelik Çağrı birimlerinde olmak üzere rastgele bir dost birime 5 fiziksel hasar verir; ardından aynı hedefin 10 Canını yeniler."
+    },
+    "90": {
+      "name": "Adak Kargası+",
+      "description": "Geçici Yakma Öncelik Çağrı birimlerinde olmak üzere rastgele bir dost birime 7 fiziksel hasar verir; ardından aynı hedefin 14 Canını yeniler."
+    },
+    "91": {
+      "name": "Gece Kargası",
+      "description": "Geçici Yakma Bir düşmandan rastgele 1 güçlendirmeyi kaldırır."
+    },
+    "92": {
+      "name": "Gece Kargası+",
+      "description": "Geçici Yakma Bir düşmandaki tüm güçlendirmeleri kaldırır."
+    },
+    "93": {
+      "name": "Karanlık Kargası",
+      "description": "4 fiziksel hasar verir; bu saldırı hedefi öldürürse 1 kart çeker."
+    },
+    "94": {
+      "name": "Karanlık Kargası+",
+      "description": "4 fiziksel hasar verir; bu saldırı hedefi öldürürse 1 kart çeker ve 1 Enerji yeniler."
+    },
+    "95": {
+      "name": "Fısıltı Kargası",
+      "description": "Geçici Yakma Bir düşmandan rastgele 1 güçlendirme çalar ve tüm dost birimlere uygular.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "96": {
+      "name": "Fısıltı Kargası+",
+      "description": "Geçici Yakma Bir düşmanın tüm güçlendirmelerini çalar ve tüm dost birimlere uygular.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "97": {
+      "name": "Uzun Gece Kargası",
+      "description": "Geçici Yakma Hedefin Canı %20'nin altındaysa onu anında yok eder.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "98": {
+      "name": "Uzun Gece Kargası+",
+      "description": "Geçici Yakma Hedefin Canı %30'un altındaysa onu anında yok eder.",
+      "unlockTip": "Gerekli: ???"
+    },
+    "99": {
+      "name": "Karga Şöleni",
+      "description": "Kan Arzusu Tüm düşmanlara 3+AllAttack Okült büyü hasarı verir, tüm dost birimlerin TeamHeal Canını yeniler."
+    },
+    "100": {
+      "name": "Karga Şöleni+",
+      "description": "Kan Arzusu Tüm düşmanlara 6+AllAttack Okült büyü hasarı verir, tüm dost birimlerin 2+TeamHeal Canını yeniler."
+    },
+    "101": {
+      "name": "Büyü Sikkesi",
+      "description": "Yakma 1 Enerji kazanır."
+    },
+    "102": {
+      "name": "Büyü Sikkesi+",
+      "description": "Geçici Yakma 1 Enerji kazanır."
+    },
+    "103": {
+      "name": "Büyü Asası",
+      "description": "Tüm dost birimlere 4 Büyü Zırhı kazandırır."
+    },
+    "104": {
+      "name": "Büyü Asası+",
+      "description": "Tüm dost birimlere 6 Büyü Zırhı kazandırır."
+    },
+    "105": {
+      "name": "Büyü Yüzüğü",
+      "description": "Bir dost birimin Okült kaynaklı Heal Canını yeniler."
+    },
+    "106": {
+      "name": "Büyü Yüzüğü+",
+      "description": "Bir dost birimin Okült kaynaklı Heal Canını yeniler."
+    },
+    "107": {
+      "name": "Kendini Bilmek"
+    },
+    "108": {
+      "name": "Körlük"
+    },
+    "109": {
+      "name": "\"Kendini Bilmek\"",
+      "description": "Yakma Bir dost birimdeki tüm durum etkilerini temizler ve Canını tamamen doldurur."
+    },
+    "110": {
+      "name": "\"Körlük\"",
+      "description": "Yakma Tüm düşmanlara 1 tur Sersemletme uygular."
+    },
+    "111": {
+      "name": "\"Yeraltı Gülü\"",
+      "description": "Geçici Yakma Bir dost birime 6+Defense Okült Fiziksel Zırh kazandırır. Sonraki turun başına kadar hedef Can hasarı almazsa bu kartın bir kopyasını o hedefe tekrar oynar."
+    },
+    "112": {
+      "name": "\"Aşkın Gömülü Ateşi\"",
+      "description": "Bir düşmana Attack Zekâ büyü hasarı verir. Bu tur oynadığın her kart için bu hasarı bir kez tekrarlar."
+    },
+    "113": {
+      "name": "\"Danmaku Paranoyası\"",
+      "description": "Geçici Yakma 2 etki Güç kazanır; her kart oynadığında 1 etki harcayarak 1 Enerji yeniler."
+    },
+    "114": {
+      "name": "\"Fantezi Akımı\"",
+      "description": "Bir dost birime Defense Fiziksel Zırh kazandırır. Bu tur daha önce kart oynadıysan 1 kart çeker."
+    },
+    "115": {
+      "name": "\"Eşsiz Rüzgâr Tanrısı\"",
+      "description": "Gelecek tur 1 kart daha çeker. Bu tur 5'ten fazla Enerji harcadıysan bu etkiyi bir kez daha tetikler."
+    },
+    "116": {
+      "name": "\"Kızıl Yaprak Yelpaze Rüzgârı\"",
+      "description": "Tüm dost birimlere TeamDense Fiziksel Zırh ve Büyü Zırhı kazandırır. Bu tur fazladan 3 veya daha fazla kart çektiysen bu etkiyi bir kez daha tetikler."
+    },
+    "117": {
+      "name": "Karar Zarı",
+      "description": "Zar 1D6\n1-3\tTüm takıma +1 Fiziksel Zırh\n4-5\tTüm takıma +1 Büyü Zırhı\n6\t1 kart çek"
+    },
+    "118": {
+      "name": "Karar Zarı+",
+      "description": "Zar 1D6\n1-3\tTüm takıma +3 Fiziksel Zırh\n4-5\tTüm takıma +3 Büyü Zırhı\n6\t1 kart çek"
+    },
+    "119": {
+      "name": "Nişancı Zarı",
+      "description": "Zar 1D6. Hedefe zarın sonucu kadar fiziksel hasar verir. Bu tur daha önce bir Zar kartı oynadıysan Avantaj Zarı kullanır."
+    },
+    "120": {
+      "name": "Nişancı Zarı+",
+      "description": "Zar 2D6. Her zar, hedefe sonucu kadar fiziksel hasar verir. Bu tur daha önce bir Zar kartı oynadıysan her zar için Avantaj Zarı kullanır."
+    },
+    "121": {
+      "name": "Demir Duvar Zarı",
+      "description": "Zar 1D6. Bir dost birime zarın sonucu kadar Fiziksel Zırh kazandırır. Geçen tur bir Zar kartı oynadıysan Avantaj Zarı kullanır."
+    },
+    "122": {
+      "name": "Demir Duvar Zarı+",
+      "description": "Zar 2D6. Bir dost birime zarların toplamı kadar Fiziksel Zırh kazandırır. Geçen tur bir Zar kartı oynadıysan her zar için Avantaj Zarı kullanır."
+    },
+    "123": {
+      "name": "Büyü Zarı",
+      "description": "Zar 1D6. Tüm düşmanlara zarın sonucu kadar büyü hasarı verir."
+    },
+    "124": {
+      "name": "Büyü Zarı+",
+      "description": "Zar 2D6. Tüm düşmanlara zarların toplamı kadar tek vuruşta büyü hasarı verir."
+    },
+    "125": {
+      "name": "Talihsizlik Zarı",
+      "description": "Zar 1D20\n1\tTüm takım 6 fiz. hasar alır\n2-19\tHedef 10 fiz. hasar alır\n20\tHedef 15 fiz. hasar alır\n\t+2 Enerji, 1 kart çek"
+    },
+    "126": {
+      "name": "Talihsizlik Zarı+",
+      "description": "Zar 1D20\n1\tTüm takım 8 fiz. hasar alır\n2-19\tHedef 15 fiz. hasar alır\n20\tHedef 20 fiz. hasar alır\n\t+2 Enerji, 2 kart çek"
+    },
+    "127": {
+      "name": "Cesaretlendirici Zar",
+      "description": "Zar Geçici Yakma 1D10\n1\tEtki yok\n2-9\t1 Enerji yeniler\n10\t3 Enerji yeniler"
+    },
+    "128": {
+      "name": "Cesaretlendirici Zar+",
+      "description": "Zar Geçici Yakma 1D10\n1\t1 Enerji yeniler\n2-9\t2 Enerji yeniler\n10\t3 Enerji yeniler\n\tGelecek tur +1 Enerji"
+    },
+    "129": {
+      "name": "Kaderi Yeniden Dövme",
+      "description": "Geçici Yakma Çekme destenden 2 adet Zar kartı çeker."
+    },
+    "130": {
+      "name": "Kaderi Yeniden Dövme+",
+      "description": "Geçici Yakma Çekme destenden 2 adet Zar kartı çeker."
+    },
+    "131": {
+      "name": "Eleştiri"
+    },
+    "132": {
+      "name": "Koza Bağı"
+    },
+    "133": {
+      "name": "\"Eleştiri\"",
+      "description": "Yakma Sahadaki tüm birimlere 49 tur Savunmasız uygular."
+    },
+    "134": {
+      "name": "\"Koza Bağı\"",
+      "description": "Yakma Tüm dost birimlere 5 etki Zehirlenme uygular, ancak TeamHeal Can yeniler."
+    },
+    "135": {
+      "name": "Hurda İşlemi",
+      "description": "Geçici Yakma Rastgele bir dost Çağrı birimini feda ederek 1 Enerji yeniler."
+    },
+    "136": {
+      "name": "Hurda İşlemi+",
+      "description": "Geçici Yakma Rastgele bir dost Çağrı birimini feda ederek 2 Enerji yeniler."
+    },
+    "137": {
+      "name": "Tüy Yumağı!",
+      "description": "Çağrı Bir Tüy Yumağı çağırır; öldüğünde rastgele bir düşmana 3 fiziksel hasar verir."
+    },
+    "138": {
+      "name": "Tüy Yumağı!+",
+      "description": "Çağrı Bir Tüy Yumağı+ çağırır; öldüğünde rastgele bir düşmana 5 fiziksel hasar verir."
+    },
+    "139": {
+      "name": "Geçici Tüy Yumağı!",
+      "description": "Çağrı Tur sonunda kendini yok eden bir Geçici Küçük Tüy Yumağı çağırır."
+    },
+    "140": {
+      "name": "Geçici Tüy Yumağı!+",
+      "description": "Çağrı Tur sonunda kendini yok eden iki Geçici Küçük Tüy Yumağı çağırır."
+    },
+    "141": {
+      "name": "Tüy Yumağı Patlaması",
+      "description": "Bir dost Çağrı birimini feda ederek tüm düşmanlara onun Canı kadar fiziksel hasar verir."
+    },
+    "142": {
+      "name": "Tüy Yumağı Patlaması+",
+      "description": "Bir dost Çağrı birimini feda ederek tüm düşmanlara onun Canı kadar fiziksel hasar verir."
+    },
+    "143": {
+      "name": "Söküm!",
+      "description": "Bir dost birime 8 fiziksel hasar verir; tüm dost birimlere TeamDense Mühendislik Fiziksel Zırh kazandırır."
+    },
+    "144": {
+      "name": "Söküm!+",
+      "description": "Bir dost birime 6 fiziksel hasar verir; tüm dost birimlere 2×TeamDense Mühendislik Fiziksel Zırh kazandırır."
+    },
+    "145": {
+      "name": "Geri Dönüşüm Protokolü",
+      "description": "Tüm Çağrı birimlerini yok eder; yok edilen her biri için hedefe 10 fiziksel hasar verir."
+    },
+    "146": {
+      "name": "Geri Dönüşüm Protokolü+",
+      "description": "Tüm Çağrı birimlerini yok eder; yok edilen her biri için hedefe 10 fiziksel hasar verir."
+    },
+    "147": {
+      "name": "Düşünce İpliği",
+      "description": "Bu savaşta Geçici Yakma veya Yakma ile kaldırılmış bir kartı seçip eline al."
+    }
+  },
+  "enemyActionCards": {
+    "0": {
+      "name": "Boş",
+      "description": "Hiçbir şey yapmaz."
+    },
+    "1": {
+      "name": "Ezici Darbe",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "2": {
+      "name": "Savunma",
+      "description": "Tüm dost birimlere value Fiziksel Zırh kazandırır."
+    },
+    "3": {
+      "name": "Emici Tohum",
+      "description": "Tüm düşmanlara value etki Parazit uygular."
+    },
+    "4": {
+      "name": "Kükreme",
+      "description": "Tüm düşmanlara 2 tur Savunmasız uygular."
+    },
+    "5": {
+      "name": "Isırık",
+      "description": "value fiziksel hasar verir ve 3 etki Kanama uygular."
+    },
+    "6": {
+      "name": "Yalama",
+      "description": "Tüm dost birimlerin value Canını yeniler."
+    },
+    "7": {
+      "name": "Öz Döngü",
+      "description": "value tur Güçlü kazanır."
+    },
+    "8": {
+      "name": "Toparlanma",
+      "description": "value Can yeniler."
+    },
+    "9": {
+      "name": "Hata",
+      "description": "value Can kaybeder."
+    },
+    "10": {
+      "name": "Küçük Lazer",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "11": {
+      "name": "Aşırı Isı",
+      "description": "value Can kaybeder."
+    },
+    "12": {
+      "name": "Tak Tak!",
+      "description": "Çağrı: Bir İskelet Madenci."
+    },
+    "13": {
+      "name": "Zehir Sisi",
+      "description": "Tüm düşmanlara value etki Zehirlenme uygular."
+    },
+    "14": {
+      "name": "Suya Dalış",
+      "description": "value Fiziksel Zırh kazanır."
+    },
+    "15": {
+      "name": "Çürük Bomba",
+      "description": "Boğulmuş Ceset tüm zırhını kaybeder; kaybedilen Fiziksel Zırh kadar her düşmana fiziksel hasar verir."
+    },
+    "16": {
+      "name": "Uğursuz Işık",
+      "description": "Tüm dost birimlerin value Canını yeniler."
+    },
+    "17": {
+      "name": "\"Patlayıcı Darbe\"",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "18": {
+      "name": "\"???\"",
+      "description": "value tur Güçlü kazanır."
+    },
+    "19": {
+      "name": "\"Ruh Koruması\"",
+      "description": "value etki Yenilenme kazanır."
+    },
+    "20": {
+      "name": "\"Fıçı Şarabı\"",
+      "description": "Tüm düşmanlara value etki Zehirlenme uygular."
+    },
+    "21": {
+      "name": "Psişik Çığlık",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "22": {
+      "name": "Sahte ve Öz",
+      "description": "Büyü Zırhını %200 Fiziksel Zırh'a dönüştürür."
+    },
+    "23": {
+      "name": "Dokunaç Kırbacı",
+      "description": "Bir düşmana 3 etki Kanama uygular."
+    },
+    "24": {
+      "name": "Uzuv İnfilakı",
+      "description": "Canının yarısını kaybeder; tüm düşmanlara kaybettiği Can kadar fiziksel hasar verir."
+    },
+    "25": {
+      "name": "Tiz Yankı",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve 2 etki Kanama uygular."
+    },
+    "26": {
+      "name": "Kan Taşkını",
+      "description": "Tüm dost birimlerin value Canını yeniler."
+    },
+    "27": {
+      "name": "Kanlı Mum",
+      "description": "Tüm dost birimlere 2 tur Güçlü kazandırır."
+    },
+    "28": {
+      "name": "Kâbus Çağrısı",
+      "description": "Kendine 10 hasar verir ve 3 Dokunaç çağırır."
+    },
+    "29": {
+      "name": "Can Havli",
+      "description": "Oyuncu takımının tamamının value Canını yeniler."
+    },
+    "30": {
+      "name": "Hırlama",
+      "description": "Bir düşmana value büyü hasarı verir."
+    },
+    "31": {
+      "name": "Deli Bakış",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "32": {
+      "name": "Uluma",
+      "description": "Tüm düşmanlara 2 tur Savunmasız uygular."
+    },
+    "33": {
+      "name": "Hazırlık",
+      "description": "Kendine value Büyü Zırhı kazandırır ve 3 Can yeniler."
+    },
+    "34": {
+      "name": "Rahat Tavır",
+      "description": "Tüm düşmanlara 2 fiziksel hasar verir."
+    },
+    "35": {
+      "name": "Ağır Zehir",
+      "description": "Tüm düşmanlara 3 etki Zehirlenme uygular."
+    },
+    "36": {
+      "name": "Sıçan Çağrısı",
+      "description": "Çağrı: 3 Sıçan Sürüsü."
+    },
+    "37": {
+      "name": "Sıçan Ayini",
+      "description": "Diğer sıçan sürülerini feda eder; her biri bu saldırıya 8 taban hasar ekler. Şu an tüm düşmanlara value fiziksel hasar verir."
+    },
+    "38": {
+      "name": "Sürü Isırığı",
+      "description": "Tüm düşmanlara 2 fiziksel hasar verir."
+    },
+    "39": {
+      "name": "Çete Hücumu",
+      "description": "Tüm dost birimlere value tur Güçlü kazandırır."
+    },
+    "40": {
+      "name": "Yağma Şifası",
+      "description": "Tüm dost birimlerin value Canını yeniler."
+    },
+    "41": {
+      "name": "Pusu Atışı",
+      "description": "Hedefe value fiziksel hasar verir."
+    },
+    "42": {
+      "name": "Doldur",
+      "description": "Bu turu atlar."
+    },
+    "43": {
+      "name": "Çete Siperi",
+      "description": "Tüm dost birimlere value Fiziksel Zırh kazandırır."
+    },
+    "44": {
+      "name": "\"Bana Vur!\"",
+      "description": "value tur Kışkırtma kazanır."
+    },
+    "45": {
+      "name": "Et Darbesi",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "46": {
+      "name": "Et Pıhtısı",
+      "description": "value Can yeniler; 3'er tur Güçlü, Fiziksel Direnç ve Büyü Direnci kazanır."
+    },
+    "47": {
+      "name": "Et İnfilakı",
+      "description": "8 Can kaybeder ve bir düşmana value fiziksel hasar verir."
+    },
+    "48": {
+      "name": "Zorba Adımı",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "49": {
+      "name": "Köz Öfke",
+      "description": "value tur Güçlü kazanır."
+    },
+    "50": {
+      "name": "Katliam",
+      "description": "6 Can kaybeder ve bir düşmana value fiziksel hasar verir."
+    },
+    "51": {
+      "name": "Biçme",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "52": {
+      "name": "Kanlı Güç",
+      "description": "6 Can kaybeder ve value tur Güçlü kazanır."
+    },
+    "53": {
+      "name": "Büyü Bakışı",
+      "description": "Bir düşmana value tur Savunmasız uygular."
+    },
+    "54": {
+      "name": "Ruh Siperi",
+      "description": "Tüm dost birimlere value Büyü Zırhı kazandırır."
+    },
+    "55": {
+      "name": "Ruh Fısıltısı",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "56": {
+      "name": "Büyü Yutan",
+      "description": "Eksik Canına göre tüm düşmanlara value fiziksel hasar verir, ardından Canını tamamen doldurur."
+    },
+    "57": {
+      "name": "Kemik Şoku",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "58": {
+      "name": "Can Emme",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve verilen hasar kadar Can yeniler."
+    },
+    "59": {
+      "name": "Dağılma",
+      "description": "Güç kazanır: Dağılma. Her tur 1 etki Kalkan alır."
+    },
+    "60": {
+      "name": "Çığlık",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "61": {
+      "name": "Gölge Yarası",
+      "description": "Hedefe, sahadaki her canlı oyuncu birimi için bir kez 4 sabit fiziksel hasar verir."
+    },
+    "62": {
+      "name": "\"Hüzün\"",
+      "description": "Boş."
+    },
+    "63": {
+      "name": "\"Dul\"",
+      "description": "20 Can kaybeder, tüm düşmanlara 99 tur Savunmasız uygular; oyuncu her tur 1 Enerji kaybeder."
+    },
+    "64": {
+      "name": "\"Keder\"",
+      "description": "Boş."
+    },
+    "65": {
+      "name": "Evlat Acısı",
+      "description": "30 Can kaybeder ve tüm düşmanlara value fiziksel hasar verir."
+    },
+    "66": {
+      "name": "\"Bitkinlik\"",
+      "description": "Boş."
+    },
+    "67": {
+      "name": "\"…\"",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "68": {
+      "name": "\"Annenin Fısıltısı\"",
+      "description": "Düşen oyuncu takımı üyelerini diriltir ve tüm oyuncu takımının 29 Canını yeniler. Kendisi 999 Can kaybeder."
+    },
+    "69": {
+      "name": "Acı Besleme",
+      "description": "Tüm düşmanlara value etki Parazit uygular."
+    },
+    "70": {
+      "name": "Keder Emme",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve verilen hasar kadar Can yeniler."
+    },
+    "71": {
+      "name": "Kızıl Yıldız I",
+      "description": "Güç ekler: Kızıl Yıldız. Her tur başında kendi 3 Canını yeniler."
+    },
+    "72": {
+      "name": "Keşif Hazırlığı",
+      "description": "Sahadaki tüm birimlerden bütün güçlendirmeleri ve zayıflatmaları temizler."
+    },
+    "73": {
+      "name": "Kızıl Yıldız II",
+      "description": "Kızıl Yıldız'a yeni etki: Her tur oyuncu takımından rastgele birinin pasif yeteneğini mühürler."
+    },
+    "74": {
+      "name": "Derin Uzay",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "75": {
+      "name": "Üçlü Birlik",
+      "description": "3'er tur Savunmasız, Güçlü ve İyileştirme Artışı kazanır."
+    },
+    "76": {
+      "name": "Kızıl Yıldız III",
+      "description": "Kalıcı etki kazanır. Düşman turu başında sahadaki tüm birimler 3 Can kaybeder."
+    },
+    "77": {
+      "name": "Yıldız Koru",
+      "description": "Oyuncu takımının tamamına 6 etki Kanama uygular."
+    },
+    "78": {
+      "name": "Çürük Sayfa",
+      "description": "Tüm düşmanlara value etki Zehirlenme uygular."
+    },
+    "79": {
+      "name": "Hiçlik Sayfası",
+      "description": "Kendi 10 Canını yeniler ve 3 tur Güçlü kazanır."
+    },
+    "80": {
+      "name": "Yanan Sayfa",
+      "description": "Kendine 20 büyü hasarı verir ve tüm düşmanlara value sabit fiziksel hasar verir."
+    },
+    "81": {
+      "name": "\"Kafes\"",
+      "description": "\"Kafes\" kalıcı etkisini ekler. Her tur en fazla 6 kart oynanabilir."
+    },
+    "82": {
+      "name": "\"Tutsaklık\"",
+      "description": "Oyuncu takımının tamamına, çekme destendeki kart sayısı kadar doğrudan can hasarı verir."
+    },
+    "83": {
+      "name": "\"Yanılsama\"",
+      "description": "Hedefe value fiziksel hasar verir. Hedef düşerse tüm düşmanlara 5 fiziksel hasar verir."
+    },
+    "84": {
+      "name": "\"Kanlı Ay I\"",
+      "description": "Kalıcı etki kazanır. Her kart oynandığında oyuncu takımından rastgele bir birim 2 Can kaybeder."
+    },
+    "85": {
+      "name": "\"Kan Açlığı\"",
+      "description": "Oyuncu takımının tamamına 5 büyü hasarı verir ve verilen hasar kadar Can yeniler."
+    },
+    "86": {
+      "name": "\"Kanlı Ay II\"",
+      "description": "Kalıcı etki kazanır. Her kart oynandığında rastgele bir düşman 2 Can iyileşir."
+    },
+    "87": {
+      "name": "\"Hikâyenin Efendisi\"",
+      "description": "Canı %30 veya altına indiğinde oyuncu takımından rastgele bir birimi infaz eder ve onun mevcut Canı kadar iyileşir."
+    },
+    "88": {
+      "name": "\"Kızıl Büyü\"",
+      "description": "Oyuncu takımının tamamına value fiziksel hasar verir."
+    },
+    "89": {
+      "name": "\"Genç Ay I\"",
+      "description": "Kalıcı etki kazanır. Her kart oynandığında rastgele bir düşman 3 Fiziksel Zırh kazanır."
+    },
+    "90": {
+      "name": "\"Genç Ay II\"",
+      "description": "Kalıcı etki kazanır. Her kart oynandığında rastgele bir düşman 3 Büyü Zırhı kazanır."
+    },
+    "91": {
+      "name": "\"Genç Ay III\"",
+      "description": "Kalıcı etki kazanır. Her kart oynadığında sahadaki tüm birimler 2 Can kaybeder."
+    },
+    "92": {
+      "name": "\"Kanlı Ay\"",
+      "description": "Oyuncu takımının tamamına value fiziksel hasar verir."
+    },
+    "93": {
+      "name": "\"Kalp Kıran\"",
+      "description": "Hedefteki oyuncu birimine value doğrudan can hasarı verir. Hedef düşerse oyuncu takımının tamamı 4 doğrudan can hasarı alır."
+    },
+    "94": {
+      "name": "\"Gecesiz Kale\"",
+      "description": "Oyuncu takımının tamamına 5 etki Kanama uygular."
+    },
+    "95": {
+      "name": "\"Kızıl Darbe\"",
+      "description": "Oyuncu takımından tek hedefe 6 kez 4 fiziksel hasar verir."
+    },
+    "96": {
+      "name": "\"Kızıl İblis\"",
+      "description": "Oyuncu takımındaki tüm Kanama etkilerini siler; silinen her etki için etkilenen birime 10 fiziksel hasar verir."
+    },
+    "97": {
+      "name": "\"Kızıl Gecede Gizli\"",
+      "description": "Kendine 3 etki Kalkan ve 3 tur Güçlü kazandırır."
+    },
+    "98": {
+      "name": "\"Kader Hükmü\"",
+      "description": "Oyuncu takımının tamamındaki güçlendirmeleri siler; silinen her etki için kendi 4 Canını yeniler."
+    },
+    "99": {
+      "name": "\"Bin Yıllık Vampir\"",
+      "description": "Oyuncu takımının tamamına 6 büyü hasarı verir ve verilen hasar kadar Can yeniler."
+    }
+  },
+  "battleBuffs": {
+    "0": {
+      "name": "Cesaret",
+      "description": "Flan 5 azami Can kaybeder; düşmanların aldığı tüm türlerdeki hasar 1 artar."
+    },
+    "1": {
+      "name": "Çekingenlik",
+      "description": "Takımın aldığı tüm türlerdeki hasar 1 azalır."
+    },
+    "2": {
+      "name": "Kendini Bilmek",
+      "description": "Her tur +1 Enerji kazanılır."
+    },
+    "3": {
+      "name": "Körlük",
+      "description": "Her tur +1 kart çekilir."
+    },
+    "4": {
+      "name": "\"Danmaku Paranoyası\"",
+      "description": "Her kart oynandığında 1 Enerji yeniler ve 1 etki harcar."
+    },
+    "5": {
+      "name": "Dağılma",
+      "description": "Her tur düşmana 1 etki Kalkan verir."
+    },
+    "6": {
+      "name": "\"Dul\"",
+      "description": "Oyuncu her tur başında 1 Enerji kaybeder."
+    },
+    "7": {
+      "name": "Kızıl Yıldız I",
+      "description": "Kendi turu başında 3 Can yeniler."
+    },
+    "8": {
+      "name": "Kızıl Yıldız II",
+      "description": "Her tur başında oyuncu takımından rastgele birinin pasif yeteneğini mühürler."
+    },
+    "9": {
+      "name": "Kızıl Yıldız III",
+      "description": "Düşman turu başında sahadaki tüm birimler 3 Can kaybeder."
+    },
+    "10": {
+      "name": "Baş Düşman Savaşı",
+      "description": "Bu savaşta tüm düşmanlar Sersemletme etkisine bağışıktır."
+    },
+    "11": {
+      "name": "Eleştiri",
+      "description": "İlk turda oynanan ilk kart iki kez tetiklenir."
+    },
+    "12": {
+      "name": "Koza Bağı",
+      "description": "Düşmanların aldığı tüm türlerdeki hasar 1 artar, ancak el sınırı 2 azalır."
+    },
+    "13": {
+      "name": "Kafes",
+      "description": "Her tur en fazla 6 kart oynanabilir."
+    },
+    "14": {
+      "name": "Kanlı Ay I",
+      "description": "Her kart oynandığında rastgele bir dost birim 2 Can kaybeder."
+    },
+    "15": {
+      "name": "Kanlı Ay II",
+      "description": "Her kart oynandığında rastgele bir düşman 2 Can iyileşir."
+    },
+    "16": {
+      "name": "Kızıl Genç Ay I",
+      "description": "Her kart oynandığında rastgele bir düşman 3 Fiziksel Zırh kazanır."
+    },
+    "17": {
+      "name": "Kızıl Genç Ay II",
+      "description": "Her kart oynandığında rastgele bir düşman 3 Büyü Zırhı kazanır."
+    },
+    "18": {
+      "name": "<Kanlı Ay>",
+      "description": "Her kart oynandığında sahadaki tüm birimler 2 Can kaybeder."
+    }
+  }
+}

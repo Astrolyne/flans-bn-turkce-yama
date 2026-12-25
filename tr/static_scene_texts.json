@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "pack": "static_scene_texts",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "LackTip": "İlham yetersiz",
+    "NewsTip": "HABER!",
+    "New": "Yeni!\n",
+    "VoidTip": "Boş",
+    "NewTip": "Yeni!"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "pack": "patch_card_data",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "0": "Bedel: 0",
+    "1": "Bedel: 1",
+    "2": "Bedel: 2",
+    "3": "Bedel: 3",
+    "4": "Geçici Yakma",
+    "5": "Yakma",
+    "6": "4 fiziksel hasar ver",
+    "7": "8 fiziksel hasar ver",
+    "8": "1 kart çek",
+    "9": "2 kart çek",
+    "10": "5 Fiziksel Zırh ver",
+    "11": "11 Fiziksel Zırh ver",
+    "12": "2 tur İyileştirme Artışı",
+    "13": "3 tur Fiziksel Direnç",
+    "14": "Tüm düşmanları hedefle",
+    "15": "Tüm dostları hedefle",
+    "16": "Çifte Kullanım",
+    "17": "Üçlü Kullanım",
+    "18": "14 fiziksel hasar ver",
+    "19": "16 Fiziksel Zırh ver",
+    "20": "10 Can yenile",
+    "21": "8 büyü hasarı ver",
+    "22": "11 Büyü Zırhı ver"
+  }
+}

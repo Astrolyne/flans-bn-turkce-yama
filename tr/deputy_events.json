@@ -1,0 +1,485 @@
+{
+  "meta": {
+    "pack": "deputy_events",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "0": {
+      "0": "Son zamanlarda üzerinde çalıştığım <color=red>önemli bir hikâye</color>.",
+      "1": "Bir kanaryayı konu alan bir hikâye… Tabii özünü hâlâ kafamda tasarlıyorum.",
+      "2": "Ne de olsa… her günkü dışarı çıkma vaktim sınırlı.",
+      "3": "Vakit geçirecek bir şeyler bulmam gerek; ama dürüst olmak gerekirse böyle bir şeyler yazmak epey hoşuma gidiyor."
+    },
+    "1": {
+      "0": "Yaşlı bir adamın ablam için yaptığı bir portre.",
+      "1": "Ama o yaşlı adam portrenin yalnızca küçük bir kısmını bitirmişken vefat etti…",
+      "2": "Aslında…",
+      "3": "Bir zamanlar ablamın heykellere ve portrelere fena hâlde kapıldığı bir dönem vardı.",
+      "4": "O zamanlar henüz Gensokyo'ya taşınmamıştık.",
+      "5": "Şimdi ise bunlarla pek ilgilenmiyor gibi görünüyor."
+    },
+    "2": {
+      "0": "Dışarı çıkan merdiven.",
+      "1": "Bugün biraz daha dışarı çıkma vaktim var; dışarı çıkıp biraz dolaşabilirim."
+    },
+    "3": {
+      "0": "Ne zaman ortaya çıktığı belli olmayan bir bodrum; aşağısı zifiri karanlık.",
+      "1": "Normalde buraya neredeyse hiç gelmem.",
+      "2": "Ablamın dediğine göre burası gizemli bir eşyanın saklandığı yermiş."
+    },
+    "4": {
+      "0": "İyi akşamlar, Küçük Hanım.",
+      "1": "Vakit çok ama çok geç oldu…",
+      "2": "Bu gece <color=red>hangi hikâyeyi</color> okuyacağınıza karar verdiniz mi?",
+      "3": "Henüz yok… <color=red>Uygun bir kitap</color> arıyorum; sende var mı?",
+      "4": "Bu konuda… Patchouli Hanım'a danışmanız gerek."
+    },
+    "5": {
+      "0": "Kitaplığım… Okuyup bitirdiğim bütün kitapları geçen sefer Patchy'ye geri vermiştim…",
+      "1": "Bu gece okuyabileceğim bir <color=red>hikâye kitabı</color> bulmalıyım."
+    },
+    "6": {},
+    "7": {
+      "0": "Bu gecenin <color=red>uyku öncesi hikâyesini</color> seçtiniz mi?",
+      "1": "Lütfen biraz hazırlanmama izin verin."
+    },
+    "8": {},
+    "9": {
+      "0": "Hatırlıyorum da eskiden huysuzluk ettiğim bir gün… buraya bir <color=red>anahtar</color> saklamıştım.",
+      "1": "Umarım hâlâ o aralıktadır."
+    },
+    "10": {
+      "0": "Vampir Krizi sırasında işgalcilerin kullandığı gümüş bir kılıç; şimdi her yeri pas içinde…",
+      "1": "Bir düşüneyim…",
+      "2": "On küsur yıl önce falandı galiba? O günden sonra ablam güvenli bir yere taşınmayı düşünmeye başladı.",
+      "3": "Yalnız yeri gelmişken… gümüş eşyalarda böyle kızıl pas oluşur mu ki?"
+    },
+    "11": {
+      "0": "Doğru ya!",
+      "1": "Geçen sefer gizli üs kurmak için burada zamanı unutacak kadar kaldığımı hatırlıyorum.",
+      "2": "Aceleyle <color=red>bazı eşyaları</color> rafa koymuştum; bir bakabilirim…"
+    },
+    "12": {
+      "0": "İşte geçen sefer bulduğumuz çatlak; <color=red>küçük bir mağaraya</color> açılıyor gibi.",
+      "1": "Belki önce çatlağı biraz genişletmeyi deneyebilirim; keşfetmeye de yarın devam ederim."
+    },
+    "13": {
+      "0": "Dolabımda birkaç kart daha olacaktı; birazdan işime yarayabilirler…"
+    },
+    "14": {
+      "0": "…",
+      "1": "……",
+      "2": "Sen kimsin…? Nasıl buraya geldin?",
+      "3": "……",
+      "4": "Ben… acık… tım."
+    },
+    "15": {
+      "0": "Bu ne zaman ortaya çıktı???",
+      "1": "Kapıyı kapatıyor…",
+      "2": "<color=red>Yarın</color> bunu ortadan kaldıracak bir şeyler bulmalıyım…"
+    },
+    "16": {
+      "0": "Taştan bir kapı… Burada bir tuhaflık var gibi.",
+      "1": "Ama yakınlarda herhangi bir düğme de görünmüyor.",
+      "2": "Sana küçük bir <color=red>öneride</color> bulunayım mı?",
+      "3": "(Geri çekilir) …Sen kimsin?",
+      "4": "Hahaha, yabancı muamelesi yapma tatlı şey. Ben de tıpkı senin gibi Gensokyo'ya yeni geldim, dış dünyalıyım.",
+      "5": "<color=red>Bu kapıyı</color> senin için açabilirim.",
+      "6": "Yalnız…",
+      "7": "Yalnız?",
+      "8": "Önce kendi gücünü kanıtlaman gerek.",
+      "9": "Merak etme, bu çok basit bir oyun; yalnızca birazcık vaktini alacak."
+    },
+    "17": {
+      "0": "Deponun arkasında bu kadar büyük bir mağara mı varmış… Ben küçücük bir yer sanıyordum.",
+      "1": "…Hım, neden kimse bana buradan hiç bahsetmedi?",
+      "2": "Yoksa ablam taşınırken burayı fark etmedi mi?",
+      "3": "Hım… Üstelik Patchy'nin taşıma büyüsünde böyle bir aksaklık çıkmamalıydı; birazdan gidip ona sorayım."
+    },
+    "18": {
+      "0": "……",
+      "1": "Bir tane daha… Sen kimsin?",
+      "2": "…… (Tuhaf fısıltılar)",
+      "3": "Hiç anlamıyorum…",
+      "4": "Sakın sen de acıktım deme…?",
+      "5": "Benim… yemek… yemem… gerek…",
+      "6": "……"
+    },
+    "19": {
+      "0": "Bu bıçak fena değilmiş; <color=red>o şeyi</color> halletmek için işe yarayabilir.",
+      "1": "Şey, affedersin… bunu alabilir miyim?",
+      "2": "Yi… yecek…",
+      "3": "İtirazı yok gibi… Kabul etti sayıyorum."
+    },
+    "20": {
+      "0": "…Görünüşe göre bu açıklık dışarı çıkıyor; ama ablamın izni olmadan çıkmasam iyi olur."
+    },
+    "21": {
+      "0": "…Yi… yecek kokusu.",
+      "1": "Ne diyorsun sen…? Üzerimde hiç yiyecek yok ki.",
+      "2": "……",
+      "3": "…Ka… rt…"
+    },
+    "22": {
+      "0": "Elime oturan iyi bir bıçak gerek.",
+      "1": "Hım……",
+      "2": "Belki depoda vardır? Dün gittiğim <color=red>depoya</color> bir bakmalıyım."
+    },
+    "23": {
+      "0": "Dün geceki hikâye sizin hikâyeniz için ilham verdi mi, Küçük Hanım?",
+      "1": "Hım… fena değildi galiba?",
+      "2": "Hikâye epey hoşuma gitti ama içimde hep bir yerlerde bir tuhaflık olduğu hissi var.",
+      "3": "Kömür tüccarları neden hiç doymuyor ki? İnsanlar arasındaki bitmek bilmeyen çatışmalar kasabayı da çöküşe sürükledi…",
+      "4": "Külcük son Kömür Şövalyesi olarak hayatta kaldı; geleceğin daha iyi olacağına inanıyorum. En azından insanlar kömür tüccarlarından ders almış olmalı…",
+      "5": "Bu yazarın eserleri hep böyledir; tuhaf ve gerçekçi. Bu hikâyeyi beğendiğinize sevindim…"
+    },
+    "24": {
+      "0": "Bu arada, Patchouli Hanım sizinle konuşmak istediğini söyledi; bugün vaktiniz olursa lütfen kütüphaneye uğrayın.",
+      "1": "Madem son aldığınız kitapların hepsini bitirdiniz, birkaç <color=red>uyku öncesi hikâye</color> alıp getirmek için onunla konuşabilirsiniz.",
+      "2": "Anladım."
+    },
+    "25": {
+      "0": "Düşününce, dünkü hikâye gerçekten de güzeldi.",
+      "1": "Gerçi yazar bu hikâyeyi yüz yıl önce yazmış; neyse ki ablam taşınırken bu hikâyeleri de yanımıza almış.",
+      "2": "Acaba ben ne zaman böyle güzel bir hikâye yazabileceğim?"
+    },
+    "26": {
+      "0": "Bu arada şu ayna çok uzun zamandır kullanılmamış gibi; üstü toz bağlamış… Bugün bir bez bulup temizlesem iyi olur.",
+      "1": "Bunun için hizmetçi kızı yormaya gerek yok."
+    },
+    "27": {
+      "0": "Ablamın portresi; taşıma büyüsünden sonra tamamen toz içinde kalmış.",
+      "1": "Görünüşe göre taşınma işi gerçekten çok yoğun geçmiş… hizmetçi kızın temizlik yapmaya bile vakti olmamış.",
+      "2": "Birazdan bez bulunca burayı da aradan çıkarıp silerim."
+    },
+    "28": {
+      "0": "Kütüphaneye giden yol. Acaba bugün hangi hikâye kitabını alsam ki?"
+    },
+    "29": {
+      "0": "Buradan çıkınca Ana Kule'nin zirvesine varılıyor; kitapları aldıktan sonra çıkıp biraz hava almak istiyorum.",
+      "1": "Köprü koridordan yeni evimizin çevresindeki manzara görünüyor olmalı… gerçi bakmaya değer pek bir şey yoktur herhâlde…"
+    },
+    "30": {
+      "0": "Oh… Nihayet bu konakta canlı biriyle karşılaştım!",
+      "1": "Ta-daa! Gensokyo'nun en sevilen gazetecisi — Aya Shameimaru'yla bir röportaja ne dersiniz?",
+      "2": "Sevimli vampir hanımefendi?",
+      "3": "Rö… pör… taj da ne? Örme işi falan mı?",
+      "4": "Röportaj dediğim, ben soru soracağım, sen cevaplayacaksın. Dur bakayım…"
+    },
+    "31": {
+      "0": "Hım… <color=red>not kalemimi</color> kaybetmişim galiba.",
+      "1": "Biraz daha arayayım, bekle…"
+    },
+    "32": {
+      "0": "Aa, bu dolma kalem ba-bana mı?!",
+      "1": "Görünüşe göre en doğru kararı vermişsin~ Gerçi dürüst bir gazeteci rüşvetle satın alınamaz ama… benim not kalemim de tam kaybolmuştu.",
+      "2": "Neler diyorsun sen……"
+    },
+    "33": {
+      "0": "İyi akşamlar, Flan.",
+      "1": "Hım, iyi akşamlar… Şey, taşınma işleri yolunda gitti mi? Ortalık biraz karışık görünüyor da.",
+      "2": "Evet, birkaç ufak aksilik çıktı. Ama merak etme, Sakuya ilgilenmeye gitti bile.",
+      "3": "Ayrıca bana bir iyilik yapabilir misin? Koakuma yine nereye kayboldu bilmiyorum. Benim de önce şu yığılmış kitapları kontrol etmem gerek.",
+      "4": "…Ne iyiliği?",
+      "5": "<color=red>Kule zirvesindeki köprü koridorun ucunda</color> <color=red>küçük bir oda</color> var. Sanırım birkaç kitap hâlâ buraya taşınmadı; onları bana getirmeni istiyorum.",
+      "6": "Ha, bir de ablanı rahatsız etmemeni öneririm; şu an önemli bir işle meşgul.",
+      "7": "Peki…"
+    },
+    "34": {
+      "0": "Hım… burada bir sürü ıvır zıvır yığılmış.",
+      "1": "……",
+      "2": "Biraz vakit ayırıp işe yarar bir şeyler var mı diye baksam iyi olacak."
+    },
+    "35": {
+      "0": "Çok tozlu… Burası insanı boğacak gibi.",
+      "1": "Bu eşyaların arasında Patchy'nin istediği şeyler de olmalı; bir arayıp bakayım."
+    },
+    "36": {
+      "0": "Bu kitaplar mı?",
+      "1": "Evet. Zahmet oldu, Flan.",
+      "2": "İşte uslu bir çocuğa ödül! Bu <color=red>İlham</color>'ları benimle bir sürü şey karşılığında takas edebilirsin.",
+      "3": "Teşekkürler… Bu arada başka kitap var mı? Geçen sefer aldıklarımın hepsini bitirdim…",
+      "4": "Bir düşüneyim… Şu taraftaki kitaplıkta istediğin kitap olabilir."
+    },
+    "37": {
+      "0": "İyi akşamlar, Flan.",
+      "1": "Hım, iyi akşamlar… Şey, taşınma işleri yolunda gitti mi? Ortalık biraz karışık görünüyor da.",
+      "2": "Evet, birkaç ufak aksilik çıktı. Ama merak etme, Sakuya ilgilenmeye gitti bile.",
+      "3": "Ayrıca bana bir iyilik yapabilir misin? Koakuma yine nereye kayboldu bilmiyorum. Benim de önce şu yığılmış kitapları kontrol etmem gerek.",
+      "4": "…Bu kitaplar mı?",
+      "5": "…Bu kitaplara ihtiyacım olduğunu nereden bildin?",
+      "6": "Neyse, bunlar uslu bir çocuğa ödül! Bu <color=red>İlham</color>'ları benimle bir sürü şey karşılığında takas edebilirsin.",
+      "7": "Teşekkürler… Bu arada başka kitap var mı? Geçen sefer aldıklarımın hepsini bitirdim…",
+      "8": "Bir düşüneyim… Şu taraftaki kitaplıkta istediğin kitap olabilir."
+    },
+    "38": {
+      "0": "Sanırım… Patchy şu taraftaki kitaplığı kastediyordu…",
+      "1": "Görünüşe göre aramak için yine biraz vakit harcamam gerekecek."
+    },
+    "39": {
+      "0": "Dışarı çıkan büyük kapı. Şu an dışarı çıkmaya bir gerek yok…"
+    },
+    "40": {
+      "0": "Olmuyor, açılmıyor. Bu kapı içeriden kilitlenmiş gibi…"
+    },
+    "41": {
+      "0": "……Kim var orada?",
+      "1": "Me-merhaba?",
+      "2": "……"
+    },
+    "42": {
+      "0": "Buradan aşağı inince de Lobi'ye gidiliyor. Hım… nasıl desem…",
+      "1": "Aşağısı eşyalarla tıkanmış gibi görünüyor; Sakuyalar taşınma eşyalarını hâlâ toplayamamış…",
+      "2": "En iyisi <color=red>yarın</color> tekrar gelip bakayım…"
+    },
+    "43": {
+      "0": "Bu pencereden pek bir şey görünmüyor. İlerideki köprü koridor hava almak için daha uygun olabilir."
+    },
+    "44": {
+      "0": "Bugün yine bir sürü serbest zamanım arttı… Neyse ki ilgimi çeken bir kitap buldum.",
+      "1": "Neyse, güzelce dinlenme vakti. Gündüz uyandığımda hikâyeyi yazmaya devam etmem gerek."
+    },
+    "45": {
+      "0": "Vay canına! Harika bir röportaj oldu; yarın okurların tepkisini görmek için sabırsızlanıyorum!",
+      "1": "Her şey yolunda giderse yarın akşam gazetede etkisini görebilirsin.",
+      "2": "Çok heyecanlıyım~☆",
+      "3": "……"
+    },
+    "46": {
+      "0": "Bu gecenin hikâye kitabına karar verdiniz mi?",
+      "1": "Yoksa önce halletmeniz gereken bir iş mi var, Flan Hanım?"
+    },
+    "47": {
+      "0": "Bu gece bu hikâye kitabını okumaya karar verdiniz mi?",
+      "1": "Ben hazırım."
+    },
+    "48": {
+      "0": "Görünüşe göre… taşınma yeni bittiği için ortalık hâlâ epey yoğun.",
+      "1": "Kütüphanenin her yerinde dağınık kitaplar var. Bu arada Koakuma nereye gitti?"
+    },
+    "49": {
+      "0": "Hihi, dünkü hikâyeyi çok sevdim… Gerçi destansı bir macera sayılmazdı ama yine de kötü büyücünün elinden bir ülkeyi kurtardık.",
+      "1": "…Hım, ama dürüst olmak gerekirse yine de bir yerlerde bir tuhaflık var gibi hissediyorum.",
+      "2": "Hikâye ne intikam üzerine ne de gerçekten adalet üzerine… Sanki biraz pişmanlıkla örülü bir kader gibi. Sanırım ablam bu hikâyeyi daha çok severdi.",
+      "3": "Neyse, yine de fena değildi; romanıma ekleyebileceğim güzel bir fikir buldum gibi."
+    },
+    "50": {
+      "0": "Hizmetçi kız nerede? Nereye gitti acaba, bir arayıp bakayım."
+    },
+    "51": {
+      "0": "Doğru ya, dün bu aynayı temizleyecektim; tamamen aklımdan çıkmış…"
+    },
+    "52": {
+      "0": "Merhaba…? Bugün nasılsın?",
+      "1": "…… (Hiçbir tepki vermeden sadece sana bakıyor)"
+    },
+    "53": {
+      "0": "…Aç…",
+      "1": "Sanırım… kesin bunları istiyorsundur…",
+      "2": "… (Gözlerini elindeki kartlara dikmiş)"
+    },
+    "54": {
+      "0": "İyi akşamlar Patchy!",
+      "1": "Hım, iyi akşamlar. Dün geceki hikâye nasıldı?",
+      "2": "Fena değildi… Bu arada hizmetçi kızın nereye gittiğini gördün mü?",
+      "3": "……",
+      "4": "Patchy?",
+      "5": "…… (Bir şeyler düşünüyor)",
+      "6": "Patchouli?",
+      "7": "Hım…? Bilmiyorum. Şey, görmedim…",
+      "8": "Peki… o zaman başka yerlere bakayım."
+    },
+    "55": {
+      "0": "İyi akşamlar! Gizemli Turta Hanım!",
+      "1": "Benim adım Flan…",
+      "2": "Tamam tamam~ Vampir Flan Hanım! Dünkü haberin yankılarını görmek ister misin~",
+      "3": "İstemiyorum… İşim var…",
+      "4": "Yapma ama Flancığım, dünkü gazete övgü yağmuruna tutuldu~☆",
+      "5": "…Peki, tamam."
+    },
+    "56": {
+      "0": "Vay canına, nasıl olmuş?! Bu tam anlamıyla büyük bir haber!",
+      "1": "Çok sıkıcı…",
+      "2": "Böyle dersen üzülürüm ama Flancığım :(",
+      "3": "…Peki, tamam… Aslında düşündüğüm kadar da… şey, sıkıcı değilmiş.",
+      "4": "Hıhıhı, Flancığım da pek seçiciymiş.",
+      "5": "Al bakalım, bu benden küçük bir hediye! Ama sakın bu kadarıyla kalacak sanma, tamam mı? Asıl büüüyük bir karşılık hâlâ hazırlanıyor.",
+      "6": "……"
+    },
+    "57": {
+      "0": "(Bu gece de burada… İçeri nasıl girdi, o gazeteciyle aynı şekilde mi…?)",
+      "1": "Merhaba…?",
+      "2": "……",
+      "3": "(Olmaz, dikkatini çekecek bir şeye ihtiyacım var)"
+    },
+    "58": {
+      "0": "(Hâlâ burada… Acaba bununla ilgilenir mi?)",
+      "1": "*Tahta flütü çıkarıp müziğe eşlik etmeyi dener"
+    },
+    "59": {
+      "0": "Ortadan kaybolmuş gibi… Ne çabuk gitti.",
+      "1": "Yere bir şey bırakmış… Hediye kutusuna benziyor?"
+    },
+    "60": {
+      "0": "*Sessizce uzaklara bakar",
+      "1": "Ne güzel…",
+      "2": "Taşınmadan önce dışarıdaki fabrikalarla ve ışıklarla kıyaslanınca burası çok daha sessiz…",
+      "3": "Dün hava almaya çıkmıştım ama bütün dikkatim ona kaymıştı…",
+      "4": "(Derin nefes alır) Oh… Gerçi buradaki insanlarla arkadaş olmak kolay gibi görünüyor.",
+      "5": "Umarım ablam da çekincelerini bir kenara bırakır…"
+    },
+    "61": {
+      "0": "Koridordaki eşyalar kaldırılmış gibi görünüyor.",
+      "1": "Bu günlerde Sakuya'yı hiç görmedim; nerede neyle uğraşıyor acaba…"
+    },
+    "62": {
+      "0": "Uzun salonun öbür ucuna çıkan merdiven… Buradan çıkınca uzun salonun diğer tarafına ulaşılıyor."
+    },
+    "63": {
+      "0": "Depo odası… Kapısı açık; içerisi henüz el atılmamış ıvır zıvırla dolu gibi görünüyor."
+    },
+    "64": {
+      "0": "Toz içinde kalmış bir portre… Geçerken silip temizlesem mi?"
+    },
+    "65": {
+      "0": "Oh… Nihayet bitti. Burada ne kadar büyük bir tablo varmış; eskiden evimizde bu kadar büyük bir portre var mıydı ki?",
+      "1": "Tatlı şey… yine karşılaştık.",
+      "2": "…Yine mi? …Sen gerçekten kimsin?",
+      "3": "Hahaha, ben onun bir parçasıyım; gücüm ondan geliyor.",
+      "4": "O… O kim? Ablam mı?",
+      "5": "Tıpkı senin o arkadaşların gibi.",
+      "6": "……?",
+      "7": "Hiç anlamıyorum…",
+      "8": "O aynayı araştır, bütün cevapları orada bulacaksın. Önemli olan kalbinin sesine kulak vermek.",
+      "9": "…Odamdaki o aynayı mı kastediyorsun?",
+      "10": "Yine görüşeceğiz… tatlı şey.",
+      "11": "Daha demin buradaki insanlarla iyi anlaşılır diye övmüştüm… Hiçbir şey anlamıyorum…",
+      "12": "Buradakilerin hepsi böyle anlaşılmaz laflar etmeyi mi seviyor…"
+    },
+    "66": {
+      "0": "Yukarı çıkınca ablamın olduğu yer.",
+      "1": "O hep çok katıdır; her an patlamaya hazır gibi bir tavır takınır. Dürüst olmak gerekirse onunla muhatap olmayı pek sevmiyorum…",
+      "2": "Taşınma yeni bittiği için şimdi kesin çok meşguldür… Hem Patchy de onu rahatsız etmememi söyledi; yukarı çıkıp azar işitmeye hiç niyetim yok…",
+      "3": "(Ablamın yanında kendimi hep ürkek bir kuş gibi hissediyorum… hım…)"
+    },
+    "67": {
+      "0": "Bakayım… bu kapı sadece sıkışmış gibi? Biraz temizleyince öbür taraftan açılabilir."
+    },
+    "68": {
+      "0": "Kapı sımsıkı kapalı; hizmetçi kız da dışarı çıkmışa benzemiyor…"
+    },
+    "69": {
+      "0": "…Az önceki şeyler de neydi?",
+      "1": "Çok karanlık… Bugün ne oluyor böyle, dışarıda sağanak yağıyor gibi…",
+      "2": "Üstelik hizmetçi kız da yok; gidip onu arasam mı?"
+    },
+    "70": {
+      "0": "…Daha önce burada bir ayna yok muydu?",
+      "1": "Ablam kaldırmış olabilir mi?"
+    },
+    "71": {
+      "0": "Nedenini bilmiyorum ama hikâyemi tamamlamak için yepyeni bir ilham gelmiş gibi hissediyorum.",
+      "1": "Bugün bitirmeye çalışayım; yarın bunu ablama göstermek istiyorum!"
+    },
+    "72": {
+      "0": "Olmuyor, yeniden kilitlenmiş; bu eski anahtar işe yaramıyor gibi."
+    },
+    "73": {
+      "0": "Olmuyor, kulenin üst kısmı da kilitlenmiş gibi; bu pek normal görünmüyor."
+    },
+    "74": {
+      "0": "Bu kapı neredeyse hiç itilmiyor; sanki yine ağır bir şey önünü tıkamış…"
+    },
+    "75": {
+      "0": "Patchy nereye gitti? Ablam mı çağırdı acaba? Hım… pek anlaşılmıyor.",
+      "1": "Bu arada bu eşyalara kendim de bir göz atabilirim…"
+    },
+    "76": {
+      "0": "Görünüşe göre o gazeteci bugün gelmemiş… Yağmur bu kadar şiddetliyken… umarım başına bir şey gelmemiştir."
+    },
+    "77": {
+      "0": "Dışarıda yağmur çok şiddetli… Çıkmam gerekirse şemsiyemi mutlaka yanıma almalıyım."
+    },
+    "78": {
+      "0": "Hizmetçi kızı hiçbir yerde görmedim; yoksa tek başına dışarı mı çıktı?",
+      "1": "Bu yeni eve daha yeni taşındık; ya geçen seferki gibi bir tehlikeyle karşılaşırsa… Onu bulmaya gitmeliyim."
+    },
+    "79": {
+      "0": "İlk kez evden dışarı fırladım… Ne de olsa hizmetçi kız için; ablam herhâlde çok kızmaz, değil mi…",
+      "1": "Neyse! Hizmetçi kızı bulmak daha önemli; yeter ki bir tehlikeyle karşılaşmasın."
+    },
+    "80": {
+      "0": "Bu havuz yosun tutmuş; kimsenin temizlemeye gerçekten vakti yok gibi.",
+      "1": "Umarım Sakuya her şeye yetişebilir…"
+    },
+    "81": {
+      "0": "Bu ağaç çok tuhaf görünüyor… Küreğin yanına da bir not sıkıştırılmış.",
+      "1": "Üzerindeki yazılar yağmurdan ıslanmış; sanki bu toprak yığınını kazmamı söylüyor…",
+      "2": "İzleniyormuşum gibi bir his var… Biraz… içime sinmiyor. Neyse, kazıp bakalım."
+    },
+    "82": {
+      "0": "Hizmetçi kız?! Sen neden buradasın?! İyi misin?",
+      "1": "……"
+    },
+    "83": {
+      "0": "…Başım ağrıyor. Be-ben nasıl buraya geldim?",
+      "1": "Az önce… dışarıda değil miydim? Bayılmışım galiba… Üstelik saate bakılırsa serbest zamanım da geçmiş.",
+      "2": "Yatağıma bu günlüğü kim bırakmış acaba…",
+      "3": "Birazdan okumayı denesem mi?"
+    },
+    "84": {
+      "0": "Patchy, iyi akşamlar!",
+      "1": "İyi akşamlar; bugün pek neşeli görünüyorsun Flan. Güzel bir şey mi oldu?",
+      "2": "Yok… sadece çoktandır yazmak istediğim bir romanı sonunda bitirdim!",
+      "3": "Güzel bir hikâyeye benziyor, bana da gösterir misin?",
+      "4": "Hım…… şimdilik olmaz! Bunu önce ablama göstermek istiyorum!",
+      "5": "Peki, peki."
+    },
+    "85": {
+      "0": "…O gazeteci bugün de gelmemiş gibi.",
+      "1": "Umarım başına bir şey gelmemiştir…",
+      "2": "Hım. Neyse…"
+    },
+    "86": {
+      "0": "Görünüşe göre o da yok. Ama… başkalarının kendisini görmemesini sağlayabildiğini söylememiş miydi?",
+      "1": "…Hım, belki başka bir yerde oynuyordur? O yeteneği gerçekten…"
+    },
+    "87": {
+      "0": "…Bugün dışarı çıkmaya gerek yok.",
+      "1": "En iyisi önce yazdığım hikâyeyi ablama göstereyim!"
+    },
+    "88": {
+      "0": "Dürüst olmak gerekirse biraz gerginim; uzun zamandır ablamın yanına tek başıma gitmemiştim.",
+      "1": "……",
+      "2": "Yoksa… vaz mı geçsem?",
+      "3": "Olmaz, bunun için çok uzun zamandır hazırlandım."
+    },
+    "89": {
+      "0": "Flan? Ne oldu, ablan yeni bir şeyler araştırmakla meşgul.",
+      "1": "Şey… be-ben yeni bir roman yazdım, bakmak ister misin abla?",
+      "2": "Olur, bir bakayım.",
+      "3": "……",
+      "4": "……",
+      "5": "…Nasıl olmuş?",
+      "6": "Bunları yazmayı sana kim öğretti?",
+      "7": "…Be-ben kendim yazdım.",
+      "8": "Bunları yazmayı sana kim öğretti?",
+      "9": "…Bil…miyorum.",
+      "10": "……"
+    },
+    "90": {
+      "0": "Neden… neden hep böyle davranıyorsun?",
+      "1": "…Sözümü dinle Flan, odana dön.",
+      "2": "Artık senin dilindeki o \"Flan\" olmak istemiyorum… Abla, her gün odamda seni bekleyip durmanın bana ne kadar acı verdiğini biliyor musun?",
+      "3": "Kaç gün geçti hatırlamıyorum bile; sen hep, ama hep bana \"sözümü dinle, sözümü dinle\" diyorsun.",
+      "4": "Çoktandır kendim gibi hissetmiyorum… Sanki… sanki bu evin bir uzantısı gibiyim.",
+      "5": "……",
+      "6": "Abla, gidiyorum.",
+      "7": "…Nereye gitmek istiyorsun? Dışarıdaki insanlar çok tehlikeli! Buradan ayrılmana izin vermiyorum!",
+      "8": "……",
+      "9": "Söyledim.",
+      "10": "Buradan çıkmana izin yok!"
+    }
+  }
+}

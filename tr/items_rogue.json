@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "pack": "items_rogue",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "keyItems": {
+    "61": {
+      "name": "Sıradan Kart Paketi",
+      "description": "Sıradan bir kart paketi."
+    },
+    "62": {
+      "name": "Kan Kart Paketi",
+      "description": "Sürekli taze kan sızan bir kart paketi."
+    },
+    "63": {
+      "name": "Kan Ek Paketi",
+      "description": "Taze kan sızan küçük bir kart paketi."
+    },
+    "64": {
+      "name": "Zar Kart Paketi",
+      "description": "İçine birkaç zar tıkıştırılmış bir kart paketi."
+    },
+    "65": {
+      "name": "Zar Ek Paketi",
+      "description": "İçine birkaç zar tıkıştırılmış küçük bir kart paketi."
+    },
+    "66": {
+      "name": "Çağrı Kart Paketi",
+      "description": "Serap çağrılarının yankılandığı bir kart paketi."
+    },
+    "67": {
+      "name": "Çağrı Ek Paketi",
+      "description": "Serap çağrılarının yankılandığı küçük bir kart paketi."
+    },
+    "68": {
+      "name": "Mini Sıradan Paket",
+      "description": "Son derece sıradan, küçük bir kart paketi."
+    },
+    "69": {
+      "name": "Mini Nadir Paket",
+      "description": "Oldukça sıra dışı, küçük bir kart paketi."
+    },
+    "70": {
+      "name": "Mini Ateş Böceği Paketi",
+      "description": "Ateş böceği ışığıyla titreşen küçük bir kart paketi."
+    },
+    "71": {
+      "name": "Meyve Kart Paketi",
+      "description": "Taze ve lezzetli görünen bir meyve kart paketi."
+    },
+    "72": {
+      "name": "Işıltılı Peri Paketi",
+      "description": "Çok parıltılı! >3<"
+    },
+    "73": {
+      "name": "Kasvetli Peri Paketi",
+      "description": "Çok kasvetli… TvT"
+    },
+    "74": {
+      "name": "Bambu Sake Paketi",
+      "description": "Yumuşak içimli bir bambu sake paketi; sarhoş olmamaya dikkat!"
+    },
+    "75": {
+      "name": "Bozuk Sake Paketi",
+      "description": "Tavşanların bile yanından kaçtığı kokuşmuş bambu sakesi."
+    },
+    "76": {
+      "name": "Eczacı Kart Paketi",
+      "description": "Söylentiye göre Ay'daki bir eczacının hazırladığı kart paketi."
+    },
+    "77": {
+      "name": "Çatlak Kadeh",
+      "description": "Her 3 kart oynandığında rastgele bir müttefike 4 Fiziksel Zırh verir."
+    },
+    "78": {
+      "name": "Derin Orman Meyvesi",
+      "description": "Savaş başında 1 Enerji kazanırsın."
+    },
+    "79": {
+      "name": "Bambu Ormanı Özeli",
+      "description": "Tur sonunda Can yüzdesi en düşük müttefike 3 Can yeniler."
+    },
+    "80": {
+      "name": "Uçan Kafa",
+      "description": "Her kart oynandığında 1 yük biriktirir. Tur sonunda tüm yükleri harcayarak rastgele bir düşmana o kadar fiziksel hasar verir."
+    },
+    "81": {
+      "name": "Kırık Cep Saati",
+      "description": "Desteni her karıştırdığında tüm düşmanlara 2 fiziksel hasar verir."
+    },
+    "82": {
+      "name": "Şanslı Havuç",
+      "description": "Bir düşman bir müttefike olumsuz etki uyguladığında o müttefik rastgele bir olumlu etki kazanır."
+    },
+    "83": {
+      "name": "Solmuş Şişe",
+      "description": "1 adet \"Parıldayan İksir\" kazanırsın."
+    },
+    "84": {
+      "name": "Av Tuzağı",
+      "description": "1. turun sonunda tüm düşmanlara müttefik sayısı kadar fiziksel hasar verir."
+    },
+    "85": {
+      "name": "Büyücü Piposu",
+      "description": "Her 6 kart oynandığında 1 Enerji yeniler."
+    },
+    "86": {
+      "name": "Kuru Dal Ruleti",
+      "description": "Her 3 turda 1 fazladan kart çekersin."
+    },
+    "87": {
+      "name": "Kombo Hançeri",
+      "description": "Her 2 saldırı kartı oynandığında 1 kart çekersin."
+    },
+    "88": {
+      "name": "Kaba Dokuma Eldiven",
+      "description": "Tüm zırh kazanımları +1."
+    },
+    "89": {
+      "name": "Yıpranmış Borazan",
+      "description": "Her tur sonunda Fiziksel Zırhı olmayan müttefikler 4 Fiziksel Zırh kazanır."
+    },
+    "90": {
+      "name": "Kan Çivisi",
+      "description": "Verilen tüm hasarlar +1."
+    },
+    "91": {
+      "name": "Kara Tılsım",
+      "description": "Bir düşmana her olumsuz etki uyguladığında o düşman 1 etki Güçsüzlük kazanır."
+    },
+    "92": {
+      "name": "Sözleşme Taşı",
+      "description": "Her tur sonunda en az 1 Enerjin kaldıysa sonraki tur 1 Enerji kazanır ve 1 fazladan kart çekersin."
+    },
+    "93": {
+      "name": "Vampir Sözleşmesi",
+      "description": "Her savaşta verdiğin ilk hasar \"Can Çalma\" kazanır."
+    },
+    "94": {
+      "name": "Büyücü Muskası",
+      "description": "Savaşın 1. turunun başında rastgele bir müttefik 8 Fiziksel Zırh kazanır."
+    },
+    "95": {
+      "name": "Büyücü Kolyesi",
+      "description": "Savaşın 2. turunun başında tüm müttefikler 5 Fiziksel Zırh kazanır."
+    },
+    "96": {
+      "name": "Büyücü Kristali",
+      "description": "Savaşın 3. turunun başında tüm müttefikler 9 Fiziksel Zırh kazanır."
+    },
+    "97": {
+      "name": "Kristal Kesesi",
+      "description": "Bu eşya alındığında 3 Kristal kazandırır."
+    },
+    "98": {
+      "name": "Pirinç Krakeri",
+      "description": "Bu eşya alındığında tüm takımın Canını %50 yeniler."
+    },
+    "99": {
+      "name": "Mantar Enerjisi!",
+      "description": "Savaş başında 1 Enerji kazanırsın."
+    },
+    "100": {
+      "name": "Özel Meyve",
+      "description": "Sonraki 3 savaşın başında tüm takım 4 Can yeniler."
+    },
+    "101": {
+      "name": "Delilik Dokunuşu",
+      "description": "Bilinmeyene açılır; sonraki savaşın başlangıç Enerjisi -2."
+    },
+    "102": {
+      "name": "Kayıp Yol",
+      "description": "Sonraki 2 savaşın başında eline 1 adet \"Kayıp Yol\" ekler."
+    },
+    "103": {
+      "name": "Güven",
+      "description": "Sonraki 2 savaşın başında eline 1 adet \"Güven\" ekler."
+    },
+    "104": {
+      "name": "Merak",
+      "description": "Sonraki 2 savaşın başında eline 1 adet \"Merak\" ekler."
+    },
+    "105": {
+      "name": "Gizli Yara",
+      "description": "Her savaşın başında eline 1 adet \"Gizli Yara\" ekler."
+    },
+    "106": {
+      "name": "Delilik!",
+      "description": "Sonraki savaşın başlangıç Enerjisi -3."
+    },
+    "107": {
+      "name": "Odaklanmış Zihin",
+      "description": "Sonraki savaşın başında 3 Enerji kazanırsın."
+    },
+    "109": {
+      "name": "Tılsım",
+      "description": "Başlangıçtan itibaren taşınır. Flan'ın azami Canı +15."
+    },
+    "110": {
+      "name": "Koakuma Kart Paketi",
+      "description": "İçinde 1'er adet \"Uzatma Mührü\" ve \"İblis Anlaşması\" bulunur."
+    },
+    "111": {
+      "name": "Momiji Kart Paketi",
+      "description": "İçinde 1'er adet \"Kuduz Isırık\" ve \"Durugörü\" bulunur."
+    },
+    "112": {
+      "name": "Fincanın Dibindeki Çay",
+      "description": "Zaferde, bu savaşta Kan Arzusu kartlarına harcanan Canın yarısını yaralı müttefiklere rastgele geri kazandırır (çağrılar hariç)."
+    },
+    "113": {
+      "name": "Kızıl Sis Şişesi",
+      "description": "Bir Kan Arzusu kartıyla Can kaybedildiğinde tüm takım 2 Fiziksel Zırh kazanır."
+    },
+    "114": {
+      "name": "Kalp",
+      "description": "İçgüdü. Takım, Kan Arzusu kartlarının bedelini Can ile ödediğinde, her kart bu savaşta verilen tüm hasarları +1 artırır (en fazla +3)."
+    },
+    "115": {
+      "name": "Kızıl Tılsım",
+      "description": "Her savaş zaferinden sonra Flan 3 Can yeniler."
+    },
+    "116": {
+      "name": "Kutsal Kazıma",
+      "description": "Savaş başında tüm takım 2 Can kaybeder ve 1 Enerji kazanır."
+    },
+    "117": {
+      "name": "Çan Böceği",
+      "description": "2. turun başında 2 kart çekersin."
+    }
+  },
+  "consumerItems": {}
+}

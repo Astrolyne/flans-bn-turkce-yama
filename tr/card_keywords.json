@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "pack": "card_keywords",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "keywords": {
+    "0": {
+      "word": "Sağlık",
+      "info": "Sarı değer, takımın Sağlık özelliğinin yarısıdır."
+    },
+    "1": {
+      "word": "Kuvvet",
+      "info": "Sarı değer, takımın Kuvvet özelliğinin yarısıdır."
+    },
+    "2": {
+      "word": "Zekâ",
+      "info": "Sarı değer, takımın Zekâ özelliğinin yarısıdır."
+    },
+    "3": {
+      "word": "Liderlik",
+      "info": "Sarı değer, takımın Liderlik özelliğinin yarısıdır."
+    },
+    "4": {
+      "word": "Mühendislik",
+      "info": "Sarı değer, takımın Mühendislik özelliğinin yarısıdır."
+    },
+    "5": {
+      "word": "Okült",
+      "info": "Sarı değer, takımın Okült özelliğinin yarısıdır."
+    },
+    "6": {
+      "word": "Savunmasız",
+      "info": "Alınan hasar %30 artar."
+    },
+    "7": {
+      "word": "Kışkırtma",
+      "info": "Düşmanlar yalnız Kışkırtma altındaki hedefleri seçebilir."
+    },
+    "8": {
+      "word": "Fiziksel Direnç",
+      "info": "Alınan fiziksel hasar %30 azalır."
+    },
+    "9": {
+      "word": "Büyü Direnci",
+      "info": "Alınan büyü hasarı %30 azalır."
+    },
+    "10": {
+      "word": "Tüm Özellikler",
+      "info": "Sarı değer, takımın Tüm Özellikler toplamının yarısıdır."
+    },
+    "11": {
+      "word": "Kalkan",
+      "info": "Tek bir hasar vuruşunu önler (doğrudan Can kaybı hariç). Darbe aldığında veya tur başında 1 azalır."
+    },
+    "12": {
+      "word": "Çağrı",
+      "info": "Çağrılan birimlerin özellikleri takımınkine göre belirlenir."
+    },
+    "13": {
+      "word": "Öfke",
+      "info": "Kuvvet iki katına çıkar; alınan hasar %25 artar."
+    },
+    "14": {
+      "word": "Sersemletme",
+      "info": "Hedefin turunu atlatır. Üst üste birikmez."
+    },
+    "15": {
+      "word": "Geçici Yakma",
+      "info": "Bu savaş boyunca tüketilir; savaş bitince desteye döner."
+    },
+    "16": {
+      "word": "Yakma",
+      "info": "Bu bölüm boyunca tüketilir; bölüm bitince desteye döner."
+    },
+    "17": {
+      "word": "Parazit",
+      "info": "Her tur etkisinin yarısını (en az 1) ve o kadar Can kaybeder; uygulayan o kadar iyileşir."
+    },
+    "18": {
+      "word": "Durdurma",
+      "info": "Dost birimlerin sağladığı özellik bonuslarını geçici olarak devre dışı bırakır."
+    },
+    "19": {
+      "word": "İyileştirme Artışı",
+      "info": "Alınan Can iyileştirmesini %50 artırır."
+    },
+    "20": {
+      "word": "Kurtarma",
+      "info": "Düşen bir dost birimi 1 Can ile yeniden savaşa döndürür."
+    },
+    "21": {
+      "word": "Cinnet",
+      "info": "Alınan hasar %100 artar."
+    },
+    "22": {
+      "word": "Yenilenme",
+      "info": "Tur sonunda etki sayısı kadar Can yeniler, ardından 1 azalır."
+    },
+    "23": {
+      "word": "Kanama",
+      "info": "Tur başında etki sayısı kadar Can kaybeder, ardından 1 azalır."
+    },
+    "24": {
+      "word": "Zehirlenme",
+      "info": "Tur sonunda etki sayısı kadar Can kaybeder, ardından 1 azalır."
+    },
+    "25": {
+      "word": "Güçlü",
+      "info": "Düşmanın tüm hasarını %30 artırır; dostlarda etkisizdir."
+    },
+    "26": {
+      "word": "Kan Arzusu",
+      "info": "Enerji yerine Flan'ın Canı harcanır; yetmezse kalanını diğer takım üyeleri karşılar."
+    },
+    "27": {
+      "word": "Fiziksel Zırh",
+      "info": "Belirtilen kadar fiziksel hasarı önler; tur başında sıfırlanır."
+    },
+    "28": {
+      "word": "Güçsüzlük",
+      "info": "Her etki verilen hasarı 1 azaltır; tur sonunda sıfırlanır."
+    },
+    "29": {
+      "word": "Zar",
+      "info": "nDy: n adet y yüzlü zar atılır; sonuçlar toplanır."
+    },
+    "30": {
+      "word": "Avantaj Zarı",
+      "info": "Bir zar atışında iki zar atılır ve en iyi sonuç alınır."
+    },
+    "31": {
+      "word": "Güç",
+      "info": "Savaş boyunca aktif kalan kalıcı etki."
+    },
+    "32": {
+      "word": "Kırılgan",
+      "info": "Kazanılan fiziksel ve büyü zırhı %30 azalır."
+    },
+    "33": {
+      "word": "Can Çalma",
+      "info": "Verilen hasar kadar Can yeniler; öncelik Flan'dadır."
+    },
+    "34": {
+      "word": "İçgüdü",
+      "info": "Desteye eklenemez. Her savaşın başında Güç olarak kendiliğinden oynanır."
+    },
+    "35": {
+      "word": "Kalıcı Yakma",
+      "info": "Oynandığında bu oyundan kalıcı olarak kaldırılır; geri alınamaz."
+    }
+  },
+  "usedCondition": "Koşul",
+  "usedConditionInfo": [
+    "Yalnızca Enerji 0 iken kullanılabilir."
+  ]
+}

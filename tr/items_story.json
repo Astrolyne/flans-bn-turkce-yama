@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "pack": "items_story",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "consumerItems": {
+    "0": {
+      "name": "Altın",
+      "description": "Ticarette kullanılır."
+    },
+    "1": {
+      "name": "Kristal",
+      "description": "Kart yükseltmekte kullanılır."
+    },
+    "2": {
+      "name": "Çekirdek",
+      "description": "Karakter yükseltmekte kullanılır."
+    },
+    "3": {
+      "name": "İlham",
+      "description": "Patchouli'nin dükkânında kullanılır."
+    },
+    "4": {
+      "name": "Harika İlham",
+      "description": "Flan'ın hikâye kitabında kullanılır."
+    }
+  },
+  "keyItems": {
+    "0": {
+      "name": "Depo Anahtarı",
+      "description": "Depoya açılan anahtar."
+    },
+    "1": {
+      "name": "\"Küllerin Kalbi\"",
+      "description": "Uyumadan önce okunan çok önemli bir kitap."
+    },
+    "2": {
+      "name": "Temel Kart Paketi",
+      "description": "Bazı temel kartları içeren bir kart paketi."
+    },
+    "3": {
+      "name": "Flan'ın Kart Paketi A",
+      "description": "Flan'a ait özel bir kart paketi."
+    },
+    "4": {
+      "name": "Ayna Kart Paketi?",
+      "description": "Gizemli bir ayna kart paketi."
+    },
+    "7": {
+      "name": "Kömür Kovası",
+      "description": "İçinde bir ruhun yaşadığı kömür kovası."
+    },
+    "8": {
+      "name": "Green'in Küreği",
+      "description": "Eski ama özel bir kürek."
+    },
+    "9": {
+      "name": "Kömür İşçisi Tılsımı",
+      "description": "Büyü yayan bir tılsım."
+    },
+    "10": {
+      "name": "Gizemli Paket",
+      "description": "Özel bir paket."
+    },
+    "11": {
+      "name": "Külcük'ün Kart Paketi",
+      "description": "Kömür Şövalyesi'ne ait kart paketi."
+    },
+    "12": {
+      "name": "Oyuncak Kart Paketi",
+      "description": "Üzerinde oyuncak ayı pençesi izi bulunan bir kart paketi."
+    },
+    "13": {
+      "name": "Özel Tohum",
+      "description": "Gizemli, özel bir tohum."
+    },
+    "14": {
+      "name": "Gizemli Anahtar",
+      "description": "Ne işe yaradığı bilinmeyen bir anahtar."
+    },
+    "15": {
+      "name": "Küçük Şifa Kart Paketi",
+      "description": "3 adet Şifa ve 1 adet Gizemli İksir içeren küçük bir kart paketi."
+    },
+    "16": {
+      "name": "Özel Mücevher",
+      "description": "Eşkenar dörtgen biçiminde özel bir mücevher."
+    },
+    "17": {
+      "name": "Küçük Sıradan Kart Paketi",
+      "description": "Son derece sıradan, küçük bir kart paketi."
+    },
+    "18": {
+      "name": "Cep Kart Paketi",
+      "description": "Küçücük, mini bir kart paketi."
+    },
+    "19": {
+      "name": "Oyuncak Ayı",
+      "description": "Özel bir oyuncak ayı."
+    },
+    "20": {
+      "name": "Büyülü Yüzük",
+      "description": "Büyü yayan bir yüzük."
+    },
+    "21": {
+      "name": "Küllerin Kalbi",
+      "description": "Sıcaklıkla atan bir kalp."
+    },
+    "22": {
+      "name": "Kül Kart Paketi",
+      "description": "Alev alev yanan değerli bir kart paketi."
+    },
+    "23": {
+      "name": "Küçük Çiçek Kart Paketi",
+      "description": "Çiçeklerle kaplı bir kart paketi."
+    },
+    "24": {
+      "name": "Kayıp Bölüm A",
+      "description": "'Şifa' kartının iyileştirme miktarı 3 artar."
+    },
+    "25": {
+      "name": "Enerji Kristali",
+      "description": "Işınlanma kristalleriyle yolculuk etmeyi sağlar."
+    },
+    "26": {
+      "name": "Et Bıçağı",
+      "description": "Şeyleri kolayca kesip açabilen keskin bir bıçak."
+    },
+    "27": {
+      "name": "Kömürdere Haritası",
+      "description": "Çamura bulanmış bir Kömürdere haritası."
+    },
+    "28": {
+      "name": "Kristal Kolye",
+      "description": "Hikâye sırasında hareket hızını %25 artırır."
+    },
+    "29": {
+      "name": "İblis Kart Paketi I",
+      "description": "İblislere ait bir kart paketi."
+    },
+    "30": {
+      "name": "Dolma Kalem",
+      "description": "Zarif bir dolma kalem; hatırı sayılır bir hediye olmaya fazlasıyla yeter."
+    },
+    "31": {
+      "name": "Temizlik Bezi",
+      "description": "İdare eder görünen bir bez; ne çok güzel ne de berbat."
+    },
+    "32": {
+      "name": "Bir Yığın Kitap",
+      "description": "Tuhaf bir kitap yığını; hepsi karmaşık şeylerle dolu, bakmaya değecek bir şey yok."
+    },
+    "33": {
+      "name": "\"Kılıç Dövümü\"",
+      "description": "Uyumadan önce okunan çok önemli bir kitap."
+    },
+    "34": {
+      "name": "Kiler Anahtarı",
+      "description": "Paslanmış demir bir anahtar."
+    },
+    "35": {
+      "name": "Tuple",
+      "description": "Hayır, bunu görmemen gerekiyordu."
+    },
+    "36": {
+      "name": "Mendil",
+      "description": "Eskimiş bir mendil."
+    },
+    "37": {
+      "name": "Tayf Kart Paketi",
+      "description": "Sisi ve tayfları mühürleyen bir kart paketi."
+    },
+    "38": {
+      "name": "Karga Kart Paketi",
+      "description": "Karga kart paketi; sanki seni izliyor."
+    },
+    "39": {
+      "name": "Şehre Giriş İzni",
+      "description": "Kraliyet mührünü taşıyan giriş izni."
+    },
+    "40": {
+      "name": "Saray Giriş İzni",
+      "description": "Saraya giriş çıkış belgesi."
+    },
+    "41": {
+      "name": "Demircinin Notları",
+      "description": "İçinde bir şeyler kayıtlı olan bir mektup."
+    },
+    "42": {
+      "name": "Ruh Kılıcı",
+      "description": "Kan ve ışık saçan keskin bir kılıç."
+    },
+    "43": {
+      "name": "Hızlı Kese",
+      "description": "İstediğin an erişilebilen taşınabilir bir kese."
+    },
+    "44": {
+      "name": "Demircinin Haritası",
+      "description": "Krallık bölgelerini gösteren bir harita."
+    },
+    "45": {
+      "name": "Mücevher Kart Paketi",
+      "description": "Nadir mücevherlerle bezeli küçük bir kart paketi."
+    },
+    "46": {
+      "name": "Esrarengiz Paket",
+      "description": "Bir başka özel paket."
+    },
+    "47": {
+      "name": "Kayıp Bölüm B",
+      "description": "'Şifa' kartının iyileştirme miktarı 4 artar."
+    },
+    "48": {
+      "name": "Arzu Kart Paketi",
+      "description": "Her an yozlaşmanın eşiğindeki bir kart paketi."
+    },
+    "49": {
+      "name": "Tahta Flüt",
+      "description": "İnce işçilikle yapılmış bir tahta flüt."
+    },
+    "50": {
+      "name": "Koishi Kart Paketi",
+      "description": "Koishi'nin hediye ettiği özel kart paketi."
+    },
+    "51": {
+      "name": "Röportaj Kart Paketi",
+      "description": "Ünlü gazeteciden gelen kart paketi!"
+    },
+    "52": {
+      "name": "Miyav Kart Paketi",
+      "description": "Bir kukla kart paketi; içinde bir de zar varmış gibi görünüyor."
+    },
+    "53": {
+      "name": "Eşkenar Dörtgen Kristal",
+      "description": "Soğuk bir hava yayan eşkenar dörtgen biçiminde enerji kristali."
+    },
+    "54": {
+      "name": "Kare Kristal",
+      "description": "Soğuk bir hava yayan kare biçiminde enerji kristali."
+    },
+    "55": {
+      "name": "Hizmetçi Günlüğü",
+      "description": "Çamura bulanmış eski bir günlük."
+    },
+    "56": {
+      "name": "Yün Kart Paketi",
+      "description": "Yün kart paketi!"
+    },
+    "57": {
+      "name": "Ayna Kart Paketi",
+      "description": "Aynanın derinliklerine gömülmüş bir kart paketi."
+    },
+    "58": {
+      "name": "Kayıp Bölüm C",
+      "description": "'Şifa' kartının iyileştirme miktarı 4 artar."
+    },
+    "59": {
+      "name": "Küçük Dikiş Seti",
+      "description": "Hızlı Kese kapasitesi +2."
+    },
+    "60": {
+      "name": "Hizmetçi Kart Paketi",
+      "description": "İçinde geçmiş çağların umutlarını ve ruhlarını barındıran bir kart paketi."
+    }
+  }
+}

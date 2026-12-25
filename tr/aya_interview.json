@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "pack": "aya_interview",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "interviews": {
+    "0": {
+      "0": "<color=red>Bunbunmaru</color>'nun özel röportaj kanalına hoş geldiniz!"
+    },
+    "1": {
+      "0": "Şimdi sizlere son günlerin büyük olayı — <color=red>göl kenarındaki kızıl konak</color> hakkında özel röportajımızı sunuyoruz! Karşımızdaki bu hanımefendi, Bunbun'un ilk karşılaştığı kişi!"
+    },
+    "2": {
+      "0": "Hıhıhı, bu sevimli hanımefendiye nasıl hitap edebilirim acaba?"
+    },
+    "3": {
+      "0": "1. Şey… Flan",
+      "1": "2. …Patates?",
+      "2": "3. ……Yorum yok."
+    },
+    "4": {
+      "0": "Vay canına! Ne kadar sevimli bir isim! Peki Flan Hanım, Gensokyo'ya <color=red>nereden</color> geldiniz?"
+    },
+    "5": {
+      "0": "Patates mi…? Öhöm, öhöm (boğazını temizler). Peki Patates Hanım, Gensokyo'ya <color=red>nereden</color> geldiniz?"
+    },
+    "6": {
+      "0": "Gizemli havası olan sevimli bir kız! Hıhıhı, bu sefer kesin büyük haber! Peki Gizem Hanım, Gensokyo'ya <color=red>nereden</color> geldiniz?"
+    },
+    "7": {
+      "0": "1. Birkaç kez taşındık… En çok kaldığımız yer, hım… galiba Clajot?",
+      "1": "2. …Turta",
+      "2": "3. Oldukça soğuk bir yerden…"
+    },
+    "8": {
+      "0": "Cl… ne? Neyse, dış dünyadan bir yere benziyor… Peki, bir yabancı daha."
+    },
+    "9": {
+      "0": "Turta mı? Turta'dan gelen sevimli bir hanımefendi… Dış dünya şimdilerde pek acayip."
+    },
+    "10": {
+      "0": "Gün yüzü görmeyen, uçsuz bucaksız, dondurucu bir kış!!! Bu harika! Yarın okurların surat ifadesini görmek için şimdiden sabırsızlanıyorum!"
+    },
+    "11": {
+      "0": "Şimdi gelelim bu röportajın asıl kısmına: Gensokyo'ya gelmenizdeki amaç ne, <color=red>yapacağınız bir şey</color> var mı?!"
+    },
+    "12": {
+      "0": "1. Herhâlde sadece yaşamak için başka bir güvenli yer bulduk…?",
+      "1": "2. Dünyayı yönetmek.",
+      "2": "3. …Bilmiyorum… Bunu ablama sorman gerek."
+    },
+    "13": {
+      "0": "Kulağa çok sıradan geliyor… Bundan hiç büyük haber çıkmaz ki!"
+    },
+    "14": {
+      "0": "Aa? Bu çok ilginç, kesinlikle gazeteye koymalıyım… Dur bakalım…"
+    },
+    "15": {
+      "0": "Vay canına! Sizin gibi sevimli bir hanımefendi daha mı varmış meğer! Bakalım bunu nasıl yazsam…"
+    },
+    "16": {
+      "0": "Tamam! Sanırım bu kadarı yeterli, bu son derece gizli bir <color=red>özel röportaj</color>. Yayınlamak için sabırsızlanıyorum!"
+    },
+    "17": {
+      "0": "Son olarak özel bir soru daha sorabilir miyim? Herhangi bir dileğiniz var mı?"
+    },
+    "18": {
+      "0": "…Ah, bunu gazeteye yazmayacağım; sadece o <color=red>dolma kalem</color> için teşekkür etmek istedim…"
+    },
+    "19": {
+      "0": "1. …Güzel hikâyeler yazabilmeyi diliyorum…",
+      "1": "2. …Aslında dışarı çıkıp etrafı görmek istiyorum; her gece serbest zamanımız çok az, yapacak bir şey de pek yok.",
+      "2": "3. Dilek mi…? Umarım burada ablamı rahatsız edecek bir tehlike çıkmaz…"
+    },
+    "20": {
+      "0": "Tamamdır tamamdır, hediyemi dört gözle bekle!"
+    }
+  },
+  "news": {
+    "0": "Son günlerde Sisli Göl'ün kıyısında devasa, kızıl bir konak yoktan belirdi. Halk, içeride uğursuzluk getirecek korkunç bir iblisin yaşadığını düşünüyor.\n\nDaha fazla gerçek için Bunbunmaru'yu takip edin.",
+    "1": "Son günlerde Sisli Göl'ün kıyısında devasa, kızıl bir konak yoktan belirdi. Halk, içeride uğursuzluk getirecek korkunç bir iblisin yaşadığını düşünüyor.\nOysa özel muhabir Aya Shameimaru içeride büyük bir sırrı ortaya çıkardı! Kızıl konakta süper güzel bir genç kız yaşıyor: ***** Hanım!\n\nGelişmeler için takipte kalın!",
+    "2": "Özel muhabir Aya Shameimaru bildiriyor!\nSöylentilere göre Sisli Göl kıyısında beliren konakta bir iblis varmış! Muhabirimizin derinlemesine araştırması bunun tamamen asılsız olduğunu ortaya koydu.\nKızıl konakta yaşayan kişi sevimli ***** Hanım! Kendisi dış dünyadaki Clajot'tan — tuhaf, tehlikeli ve kadim bir şehirden geliyor!\n\nÖzel muhabirimiz olayı izlemeye devam ediyor.",
+    "3": "Özel muhabir Aya Shameimaru bildiriyor!\nSöylentilere göre Sisli Göl kıyısında beliren konakta bir iblis varmış! Muhabirimizin derinlemesine araştırması bunun tamamen asılsız olduğunu ortaya koydu.\nKızıl konakta yaşayan kişi sevimli ***** Hanım! Kendisi dış dünyadaki Turta diyarından geliyor. Güvenilir bilgilere göre dış dünyada büyük bir Yiyecek Olayı patlak verdi!\n\nÖzel muhabirimiz olayı izlemeye devam ediyor.",
+    "4": "Özel muhabir Aya Shameimaru bildiriyor!\nSöylentilere göre Sisli Göl kıyısında beliren konakta bir iblis varmış! Muhabirimizin derinlemesine araştırması bunun tamamen asılsız olduğunu ortaya koydu.\nKızıl konakta yaşayan kişi sevimli ***** Hanım! Kendisi gün yüzü görmeyen Buz ve Kar Krallığı'ndan geliyor; insanlar orada güç bela hayatta kalıyor!\n\nÖzel muhabirimiz olayı izlemeye devam ediyor.",
+    "5": "Bunbun Özel Haberi!!!\nKızıl konakta her şey güvenli! İçeriden tuhaf bir hava yayılsa da söylentilerdeki iblisten eser yok.\nKızıl konakta yaşayan kişi sevimli ***** Hanım! Kendisi konağın tüm silahlı gücünü seferber edip bütün Gensokyo'yu yönetmeye hazırlanıyor! (Muhabir yalnızca bildiriyor)\n\nDaha fazla gerçek için Bunbunmaru'yu takip edin.",
+    "6": "Bunbun Özel Haberi!!!\nKızıl konakta her şey güvenli! İçeriden tuhaf bir hava yayılsa da söylentilerdeki iblisten eser yok.\nKızıl konakta yaşayan kişi sevimli ***** Hanım! Kendisi konağın tüm silahlı gücünü seferber edip bütün Gensokyo'yu yönetmeye hazırlanıyor! (Muhabir yalnızca bildiriyor)\n\nDaha fazla gerçek için Bunbunmaru'yu takip edin.",
+    "7": "Bunbun Özel Haberi!!!\nKızıl konakta her şey güvenli! İçeriden tuhaf bir hava yayılsa da söylentilerdeki iblisten eser yok.\nKızıl konakta yaşayan kişi sevimli ***** Hanım! Kendisi ve ablası, konağa misafir olarak gelen herkesi sıcak bir şekilde karşılıyor! (Özel muhabir garanti vermez)\n\nDaha fazla gerçek için Bunbunmaru'yu takip edin.",
+    "8": "Flan",
+    "9": "Patates",
+    "10": "Gizem"
+  }
+}

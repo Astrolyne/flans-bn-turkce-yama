@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "pack": "scene_names",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "deputy": {
+    "-1": "Kızıl Şeytan Konağı - \"Derinlikler\"",
+    "0": "Kızıl Şeytan Konağı - Flandre'nin Yatak Odası",
+    "1": "Kızıl Şeytan Konağı - Yeraltı Koridoru",
+    "2": "Kızıl Şeytan Konağı - Küçük Depo",
+    "3": "??? - Mağara Geçidi",
+    "4": "??? - Gizemli Mağara",
+    "5": "Kızıl Şeytan Konağı - Yeraltı Galerisi",
+    "6": "Kızıl Şeytan Konağı - Kütüphane",
+    "7": "Kızıl Şeytan Konağı - Giriş Salonu",
+    "8": "Kızıl Şeytan Konağı - Ana Kule Zirvesi",
+    "9": "Kızıl Şeytan Konağı - Konak Köprüsü",
+    "10": "Kızıl Şeytan Konağı - Yan Kule Zirvesi",
+    "11": "Kızıl Şeytan Konağı - Gizli Bölme",
+    "12": "Kızıl Şeytan Konağı - Sağ Salon",
+    "13": "Kızıl Şeytan Konağı - Yeraltı Koridoru",
+    "14": "Kızıl Şeytan Konağı - Tozlu Depo",
+    "15": "Kızıl Şeytan Konağı - Ana Salon",
+    "16": "Kızıl Şeytan Konağı - Ay Işığı Bahçesi",
+    "17": "Kızıl Şeytan Konağı - Lobi"
+  },
+  "chapter01": {
+    "0": "Yaban - Mezarlık",
+    "1": "Yaban - Sık Orman",
+    "2": "Harabe Kulübe - Oturma Odası",
+    "3": "Harabe Kulübe - Kiler",
+    "4": "Harabe Kulübe - Yatak Odası",
+    "5": "Eski Şehir Dışı - Çorak Arazi",
+    "6": "Eski Şehir - Ara Sokak",
+    "7": "Eski Şehir - Güney Mahallesi",
+    "8": "Eski Şehir Dışı - Patika",
+    "9": "Eski Şehir Dışı - Meyhane",
+    "10": "Eski Şehir - Eski Saray",
+    "11": "Zindan - Bodrum 1. Kat",
+    "12": "Zindan - Bodrum 2. Kat",
+    "13": "Zindan - Dip Kat",
+    "14": "Eski Şehir - Kraliyet Sarayı",
+    "15": "Eski Şehir - Saray"
+  },
+  "chapter03": {}
+}

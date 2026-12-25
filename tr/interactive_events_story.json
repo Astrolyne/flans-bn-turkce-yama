@@ -1,0 +1,2492 @@
+{
+  "meta": {
+    "pack": "interactive_events_story",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "events": {
+    "0": {
+      "0": {
+        "text": "Gezgin, karların arasına gömülmüş bir kömür kovası buldu. Bu hikâyede her kömür kovasının yalnızca kendisine ait bir kömür işçisi vardır… Öyleyse bunun burada olmaması gerekirdi. Sahibi nereye gitti acaba?",
+        "choices": {
+          "choice1": "1. Dokun"
+        }
+      },
+      "1": {
+        "text": "Kömür kovasının içindeki ruh inanılır gibi değil ama hâlâ yaşıyor; yine de senden belirgin biçimde çekinip direndiğini hissedebiliyorsun. Herhâlde kömür işçilerinden biri olmadığın içindir?",
+        "choices": {
+          "choice1": "1. Zorla yanına al",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "2": {
+        "text": "Onu zorla yanına almaya kalkıştın ama Kömür Kovası Ruhu sandığından çok daha inatçı çıktı. Anlaşılan aranızda kaçınılmaz bir savaş kopacak.",
+        "choices": {
+          "choice1": "1. Savaşa gir"
+        }
+      }
+    },
+    "1": {
+      "0": {
+        "text": "Önünde köhne bir ahşap kulübe yükseliyor. İçgüdülerin, bu ormanda böylesine tek başına duran bir yapının olmaması gerektiğini fısıldıyor. Böyle dondurucu bir soğukta insanların bir arada yaşaması gerekmez miydi?",
+        "choices": {
+          "choice1": "1. Kulübeyi incele"
+        }
+      },
+      "1": {
+        "text": "Ahşap kapı aralık duruyor; hafifçe itmek açılmasına yeter. Hım… Bence içeri girip bir baksan çok iyi olur…",
+        "choices": {
+          "choice1": "1. Kulübeye gir",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "2": {
+      "0": {
+        "text": "Halının ortasında bir kız büzülmüş yatıyor. Kulübenin şöminesi hâlâ ılık bir kor yayıyor; çevredeki eşyalarda ise neredeyse hiç kullanım izi yok. Belki de ona burada neler olduğunu sormalısın.",
+        "choices": {
+          "choice1": "1. Çocuğa yaklaş"
+        }
+      },
+      "1": {
+        "text": "Kız, göğsüne bir şeyi sımsıkı bastırıyor ve tek kelime etmiyor; yine de gözlerindeki korkuyu rahatça okuyabiliyorsun…",
+        "choices": {
+          "choice1": "1. Neler olduğunu sor",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "2": {
+        "text": "Kız, elindekine şaşkınlıkla baktı — bu, babasının demir küreğiydi! Koyu kırmızı halının üzerine çaresizce yığıldı; titreyen bir sesle dudaklarından \"Baba… ağabey…\" sözleri dökülüyordu. Doğrusunu söylemek gerekirse, ona yardım etmemiz gerektiğini düşünüyorum.",
+        "choices": {
+          "choice1": "1. Kömür kovasını ver"
+        }
+      },
+      "3": {
+        "text": "Yoldan topladığın kömür kovasını uzattın. Kömür Kovası Ruhu, ona böylesine… sıradan bir sahip bulduğuna güçlükle inanabiliyordu. Kendi yazgısının kötücül bir kocakarı ya da Kara-Ciğer Grim gibi acımasız bir kapitalist olacağını sanmıştı hep.",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "4": {
+        "text": "Kız ile kömür kovası, akıl almaz bir biçimde havaya yükseldi; tıpkı bir tür deve süvarisi gibi… ıı, ya da belki süzülen bir cadıya daha çok benziyordu. Kız kendisi de bu duruma biraz şaşırsa da artık kayıp babasını aramak için seninle yola çıkmaya yetecek kadar kararlı.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "3": {
+      "0": {
+        "text": "Karların arasında göze çarpan, belirgin bir toprak tümseği var; ama epey sıkı dövülüp sertleştirilmiş… Hım, bunun için bir küreğe ihtiyacın olabilir.",
+        "choices": {
+          "choice1": "1. Tümseği kaz",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Çatır, çutur… Tümseği azar azar kazıp açtın; içinden talihsiz birinin cesedi çıktı. Bence ölü birinin bu altınlara pek ihtiyacı kalmamıştır — şu gizemli pakete de elbette.",
+        "choices": {
+          "choice1": "1. Eşyaları al"
+        }
+      }
+    },
+    "4": {
+      "0": {
+        "text": "Karların içinde pek de sıradan olmayan bir… ıı, demir kürek buldun… Bunun özel bir kürek olduğu apaçık ortada.",
+        "choices": {
+          "choice1": "1. Küreği incele"
+        }
+      },
+      "1": {
+        "text": "Küreğin sapına \"GW\" harfleri kazınmış ve üzerinde koyu kırmızı kan izleri var. Sanki biri onu telaşla buraya bırakıp kaçmış; tipi bile bu aceleci kaçışın izlerini henüz örtememiş.",
+        "choices": {
+          "choice1": "1. Küreği al"
+        }
+      }
+    },
+    "5": {
+      "0": {
+        "text": "Kasabaya giden bir makine. Gezgin ona uzanıp dokunmayı denedi ama makineden en ufak bir tepki gelmedi…",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Kapının yanında bir uyarı kazılı: Kasabaya girmek için kömür işçisi kimliğini kanıtlaman şart. Üstelik bu aletin çıkaracağı gürültünün kesinlikle vahşi hayvanları buraya çekeceğinden eminsin.",
+        "choices": {
+          "choice1": "1. Belgeyi yerleştir",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "2": {
+        "text": "Gezgin, tılsımı dikkatle makineye yerleştirdi. Makinenin bakır borularından, sanki bir Nixie tüpü labirentine dökülür gibi gizemli bir sıvı aktı. Ardından makine birden gürleyerek çalışmaya başladı. Çalıştığından eminsin de… doğru düzgün mü çalışıyor, orası pek belli değil.",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "3": {
+        "text": "Makine gürültüyle sarsılarak işlerken Külcük korkuyla arkana sindi. Gezginimizin fark etmediği bir şey vardı: Sanki dehşet verici bir varlık yaklaşıyormuş gibi, ormanın içinden hayvanların telaşlı çığlıkları yükselmeye başladı.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "6": {
+      "0": {
+        "text": "Makinenin çalışması biraz zaman aldı; görünüşü de pek güven vermiyor doğrusu… Yine de ona inanabilirsin, herhâlde hata yapıp seni tuhaf bir yere fırlatmaz.",
+        "choices": {
+          "choice1": "1. Makineye gir"
+        }
+      }
+    },
+    "7": {
+      "0": {
+        "text": "Şöminenin çıtırtısı kulübenin içinde yankılanıyor. Bu ses aslında sıcaklığın simgesi olmalıydı ama ayaz rüzgârı bu köhne kulübenin bütün ısısını çoktan çekip almış…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "8": {
+      "0": {
+        "text": "Ormanın fısıltıları eşliğinde dallar durmadan titredi; gezginin gözleri önünde dev ağaç köklerinden sökülüp ayağa kalktı. Anlaşılan burada dönenler sanıldığından çok daha karmaşık.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "9": {
+      "0": {
+        "text": "Karların üzerinde bir mektup yatıyor. Mühründe bir su samuru işareti var; belli ki birileri savaş kargaşasından yararlanıp gizlice bir şey aşırmış.",
+        "choices": {
+          "choice1": "1. Mektubu aç"
+        }
+      },
+      "1": {
+        "text": "Gezgin mektubu dikkatle inceledi. İçinden sıradan bir kâğıt yerine kartviziti andıran sert bir kart çıktı. Üzerinde yalnızca tek bir cümle yazılıydı: \"Dikkat! Birileri bu hikâyeyi yok ediyor.\"",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "10": {
+      "0": {
+        "text": "Terk edilmiş bir kamp. Kalın kar tabakasına rağmen içerideki dağınıklık ve kargaşa bir bakışta seçiliyor.",
+        "choices": {
+          "choice1": "1. Kampı incele"
+        }
+      },
+      "1": {
+        "text": "Kampta bazı aletler bırakılıp gidilmiş; elbet bir sebebi var. Sonuçta… herhâlde baştan aşağı pas tutmuş bir aleti yanına almak istemezsin… Yön tabelasının gösterdiği ileride ise pek az kişinin yaşadığı izlenimi veren küçük bir kasaba seçiliyor. Külcük orası hakkında bir şeyler biliyor olabilir.",
+        "choices": {
+          "choice1": "1. Külcük'e sor"
+        }
+      },
+      "2": {
+        "text": "Kız, çekinerek konuşmaya başladı. Küçükken babasıyla birlikte büyükbabasının evine taşınmışlar. Babası her gün uzun saatler boyunca dışarı çıkarmış; kimi zaman on küsur saat, kimi zaman günlerce…",
+        "choices": {
+          "choice1": "1. Daha fazla ayrıntı sor",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "3": {
+        "text": "Kasabalılar babasına ve onun gibilere \"Küller\" dermiş. Kışın hiç bitmediği bu dünyada kömür en kıymetli kaynakmış; Küller ise o kömürü yer altından çıkarmaktan sorumluymuş.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "11": {
+      "0": {
+        "text": "Ormanın içinde gömülü bir sandık var; kamptakiler onu bilerek burada bırakmış gibi… Neyse, boş ver; zaten artık buna ihtiyaçları kalmadı.",
+        "choices": {
+          "choice1": "1. Sandığı aç"
+        }
+      }
+    },
+    "12": {
+      "0": {
+        "text": "Kuru bir ağacın salıncağında bir kız oturuyor. Bu sana çok tuhaf geldi; burası onun bulunması gereken bir yer gibi durmuyor.",
+        "choices": {
+          "choice1": "1. Kızı gözlemle",
+          "choice2": "2. Ailesini sor"
+        }
+      },
+      "1": {
+        "text": "Kız tek kelime etmedi. Yıpranmış bir oyuncak bebeği göğsüne sımsıkı bastırıyor; o bebeğin içinden belli belirsiz bir yaşam kıpırtısı hissediyorsun.",
+        "choices": {
+          "choice1": "1. Ailesini sor"
+        }
+      },
+      "2": {
+        "text": "Kızın usulca başını iki yana salladığını gördün. Nerede yaşadığını sormaya devam etmek istedin ama kız yüzünü atkısına gömdü; belli ki daha fazla soru yanıtlamak istemiyor.",
+        "choices": {
+          "choice1": "1. Kızı gözlemle"
+        }
+      },
+      "3": {
+        "text": "Kızın usulca başını iki yana salladığını gördün. Nerede yaşadığını sormaya devam etmek istedin ama kız yüzünü atkısına gömdü; belli ki daha fazla soru yanıtlamak istemiyor.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      },
+      "4": {
+        "text": "Kız tek kelime etmedi. Yıpranmış bir oyuncak bebeği göğsüne sımsıkı bastırıyor; o bebeğin içinden belli belirsiz bir yaşam kıpırtısı hissediyorsun.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "13": {
+      "0": {
+        "text": "Mezarlığın tam ortasında aceleyle kazılmış bir mezar var; önüne solmuş bir demet çiçek bırakılmış… İçgüdülerin, bu mezar taşının bambaşka olduğunu söylüyor.",
+        "choices": {
+          "choice1": "1. Mezar taşını incele"
+        }
+      },
+      "1": {
+        "text": "Mezar taşı, iki basit tahtadan ibaret; yine de köşesinde resmî birkaç satır yazı kazılı. Çürüyüp silindikleri için çoğu okunmuyor ama en sonda göze çarpan bir \"G\" harfi hâlâ seçilebiliyor.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "14": {
+      "0": {
+        "text": "Yerinden kımıldamayan koca bir kapı yolu kesmiş. Sormaya kalksan bile Külcük başını sallayarak çoktan yanıtını verdi…",
+        "choices": {
+          "choice1": "1. Seslenmeyi dene"
+        }
+      },
+      "1": {
+        "text": "Ağaçlardan dökülen kar yığınlarının patırtısını bile duydun ama kapının ardında çıt çıkmadı. Üstelik bu kapı zaten bu taraftan açılabilecek bir kapıya da benzemiyor.",
+        "choices": {
+          "choice1": "1. Geri dön"
+        }
+      }
+    },
+    "15": {
+      "0": {
+        "text": "Kasabanın ortasına bir haç dikilmiş; üzerindeki ceset çoktan kuru bir iskelete dönüşmüş. Külcük titreyerek anlattı: Birkaç yıl önce buradan ayrıldığında, burası hâlâ huzurlu ve sade bir kasabaymış…",
+        "choices": {
+          "choice1": "1. Ayrıntı sor"
+        }
+      },
+      "1": {
+        "text": "Daha önce de anlattığı gibi, kasabadakilerin çoğu Küller denen kömür işçileriymiş; geri kalanlar çoğunlukla marangoz ve avcıymış… Elbette kömürü toplayıp ticaretini yapan toprak sahibi tüccarlar da varmış; içlerinde en ünlüsü Grim'miş…",
+        "choices": {
+          "choice1": "1. Çevreyi araştır"
+        }
+      },
+      "2": {
+        "text": "Bu haçla belli ki birileri ilgileniyor — ama kim? Böyle tipi altında terk edilmiş bir kasabaya gelip kim buna bakar ki? Topraktan yükselen hafif buharı görünce kesinlikle emin oldun: belki buraya bazı özel tohumlar ekilebilir.",
+        "choices": {
+          "choice1": "1. Tohumu ek",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "3": {
+        "text": "Toprağı kolayca havalandırıp elindeki tohumu ektin. Gerçi bu cesedin kime ait olduğunu hâlâ bilmiyoruz…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "16": {
+      "0": {
+        "text": "Kuru bir ağaca asılı yarım bir ceset gördün. Soğuk yüzünden beklediğin o mide bulandırıcı koku yayılmıyor ama geçmiş çürümenin izleri yine de içini ürpertiyor.",
+        "choices": {
+          "choice1": "1. Cesedi incele",
+          "choice2": "2. Çevreyi kontrol et"
+        }
+      },
+      "1": {
+        "text": "Cesedin üzerindeki giysiler Külcük gibi Küller'in giydiklerine benzemiyor; daha çok kasabanın diğer sakinlerinden birine ait gibi… Kasaba terk edilmeden önce mutlaka büyük bir felaket yaşanmış olmalı. Belki bu ipucuyla Külcük'ün babasını bulabiliriz.",
+        "choices": {
+          "choice1": "1. Çevreyi kontrol et"
+        }
+      },
+      "2": {
+        "text": "Külcük'ü arkana alıp çevreyi dikkatle araştırdın. Cesedin altındaki kar yığınında belirgin bir kabarıklık fark ettin… İçinde küçük bir kese saklıydı; bunca zamandır kimsenin gözüne çarpmadan burada yatmış olması inanılır gibi değil.",
+        "choices": {
+          "choice1": "1. Cesedi incele"
+        }
+      },
+      "3": {
+        "text": "Külcük'ü arkana alıp çevreyi dikkatle araştırdın. Cesedin altındaki kar yığınında belirgin bir kabarıklık fark ettin… İçinde küçük bir kese saklıydı; bunca zamandır kimsenin gözüne çarpmadan burada yatmış olması inanılır gibi değil.",
+        "choices": {
+          "choice1": "1. Keseyi alıp uzaklaş"
+        }
+      },
+      "4": {
+        "text": "Cesedin üzerindeki giysiler Külcük gibi Küller'in giydiklerine benzemiyor; daha çok kasabanın diğer sakinlerinden birine ait gibi… Kasaba terk edilmeden önce mutlaka büyük bir felaket yaşanmış olmalı. Belki bu ipucuyla Külcük'ün babasını bulabiliriz.",
+        "choices": {
+          "choice1": "1. Keseyi alıp uzaklaş"
+        }
+      }
+    },
+    "17": {
+      "0": {
+        "text": "Önünde hafif yaşam izleri taşıyan bir ev duruyor; kapısının önündeki karlar iki yana kürenmiş. Umarım ev sahibi konuşulabilir biridir…",
+        "choices": {
+          "choice1": "1. Kapıyı çal",
+          "choice2": "2. Doğrudan içeri gir"
+        }
+      },
+      "1": {
+        "text": "\"Tak, tak, tak…\" Gezgin kibarca kapıyı çaldı. Kısa bir sessizliğin ardından içeriden bir öksürük yükseldi; bu herhâlde içeri girebileceğine dair bir onay sayılırdı. Külcük'le birlikte içeri girdiğinde, tezgâhın önündeki sandalyede oturan bir deri bir kemik bir ihtiyar gördün…",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      },
+      "2": {
+        "text": "\"Gıcır…\" Gezgin o eski ahşap kapıyı doğrudan itip açtı. Karşısında dehşete kapılmış bir ihtiyar buldu; adam senin gelişine öylesine şaşırmıştı ki sanki burada hiç olmamalıydın…",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "18": {
+      "0": {
+        "text": "Mezarlıkta parıldayan bir anahtar gözüne çarptı. İnanılmaz derecede iyi korunmuş; belli ki bir yerlerde mutlaka işe yarayacak.",
+        "choices": {
+          "choice1": "1. Anahtarı al"
+        }
+      }
+    },
+    "19": {
+      "0": {
+        "text": "……",
+        "choices": {
+          "choice1": "1. Merhaba?",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Tezgâhın ardındaki ihtiyar boğazını temizledi; bakışları ara ara Külcük'e kayıyordu. Yanında bir Kömür Şövalyesi — üstelik küçücük bir kız — bulunmasına epey şaşırmış görünüyordu.",
+        "choices": {
+          "choice1": "1. Burada ne oldu?",
+          "choice2": "2. Külcük'ün babası nerede?"
+        }
+      },
+      "2": {
+        "text": "İhtiyar bir an donakaldı… Bir şeyler söyleyecek gibi olup yutkunduğunu açıkça fark ettin. Burada neler yaşandığını anlatmaya hiç niyeti yoktu.",
+        "choices": {
+          "choice1": "1. Külcük'ün babası nerede?"
+        }
+      },
+      "3": {
+        "text": "\"Green mi…!?\" İhtiyar, Külcük'e şaşkınlıkla baktı; gözlerinde derin bir anlam vardı… \"Eğer gerçekten Green'i bulmak istiyorsan… git Kara-Ciğer'i bul.\"",
+        "choices": {
+          "choice1": "1. Burada ne oldu?"
+        }
+      },
+      "4": {
+        "text": "\"Green mi…!?\" İhtiyar, Külcük'e şaşkınlıkla baktı; gözlerinde derin bir anlam vardı… \"Eğer gerçekten Green'i bulmak istiyorsan… git Kara-Ciğer'i bul.\"",
+        "choices": {
+          "choice1": "1. Kasabanın kapısı kilitli"
+        }
+      },
+      "5": {
+        "text": "İhtiyar bir an donakaldı… Bir şeyler söyleyecek gibi olup yutkunduğunu açıkça fark ettin. Burada neler yaşandığını anlatmaya hiç niyeti yoktu.",
+        "choices": {
+          "choice1": "1. Kasabanın kapısı kilitli"
+        }
+      },
+      "6": {
+        "text": "İhtiyar masada duran gizemli anahtarı eline aldı… \"Arka bahçenin derinliklerinde bir kömür madeni var; sonu Kara-Ciğer'in avlusuna çıkar… Ne demek istediğimi anladın mı?\"",
+        "choices": {
+          "choice1": "1. Anladım…"
+        }
+      }
+    },
+    "20": {
+      "0": {
+        "text": "Gezgin ve Külcük göze çarpan bir mağara ağzı buldu; ihtiyarın sözünü ettiği maden girişi burası olmalıydı… Ancak ağır bir demir kapı girişi kilitli tutuyordu ve çevrede son zamanlara ait hiçbir iz yoktu.",
+        "choices": {
+          "choice1": "1. Anahtarı kullan",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Demir kapı gıcırdayarak açıldığında, önünde bir sürü terk edilmiş alet belirdi: paslı kazmalar, kırık madenci fenerleri ve madenin derinliklerine inen bir merdiven…",
+        "choices": {
+          "choice1": "1. Madene in"
+        }
+      }
+    },
+    "21": {
+      "0": {
+        "text": "Karların ortasında parçalanmış bir robot yatıyor. Çevredeki izlere bakılırsa… ona yaklaşmak hâlâ epey riskli.",
+        "choices": {
+          "choice1": "1. Robota yaklaş",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Gezgin yakından incelemek için sokulduğunda, robotun bakır borularında o geçittekiyle aynı sıvı akmaya başladı. Robot birden fırlayıp doğruldu; gevşeyen parçaları yere saçılmış olsa da cızırdayan bu düşmana karşı hazırlıklı olmalısın.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "22": {
+      "0": {
+        "text": "Bu harap kasabaya adım attığında gezginin gözleri karların arasında hareket eden birkaç gölgeye takıldı. Onları fark ettin… elbette açlıktan kıvranan onlar da seni fark etti.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "23": {
+      "0": {
+        "text": "Madende ilerledikçe gezgin ve Külcük daha aşağıya inen bir açıklık keşfetti.",
+        "choices": {
+          "choice1": "1. Merdivenden in"
+        }
+      },
+      "1": {
+        "text": "Merdiven hiç de sandığın kadar sağlam değil; zaman onu çoktan çürütüp bitirmiş. Pürüzlü, boğuk bir gıcırtıyla uyarı veriyor…",
+        "choices": {
+          "choice1": "1. Daha derine in"
+        }
+      },
+      "2": {
+        "text": "…Birdenbire ipin kopma sesi duyuldu ve bir anda karanlığın içine düştün.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      }
+    },
+    "24": {
+      "0": {
+        "text": "Karanlık mağaradan su sesi yankılanıyor. Hemen yanındaki çıkıntıda parlayan bir değerli taş var; belli ki mutlaka bir işe yarayacak.",
+        "choices": {
+          "choice1": "1. Taşı al",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Sudan tuhaf bir şıpırtı yükseldi; arkandaki Külcük, suyun içinden tırmanan boğulmuş bir madenci fark etti… Boğulmuş ceset bir anda üzerinize atıldı, savaşa hazırlan!",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "25": {
+      "0": {
+        "text": "Derinlerdeki taş duvar dikkatini çekti; üzerindeki eşkenar dörtgen oyuk kesinlikle doğal değil. Buraya bir şey yerleştirilmesi gerektiğinden eminsin.",
+        "choices": {
+          "choice1": "1. Taşı yerleştir",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "\"Güm…\" Bir gürültünün ardından önünde gizli bir oda açılıverdi.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "26": {
+      "0": {
+        "text": "Gizli odada bir iskelet, birkaç taş ve bir kol var. Aradığın yerin tam olarak burası olduğundan emin olabilirsin.",
+        "choices": {
+          "choice1": "1. Kolu çek"
+        }
+      },
+      "1": {
+        "text": "\"Gümbür…\" Maden tünellerinde yankılanan sesi duydun; kilitli kalmış tüm kapılar açıldı…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "27": {
+      "0": {
+        "text": "Karanlıkta tuhaf bir taş duvar buldun; ayak izleri tam duvarın önünde kesiliyor. Yakınlarda onu açmanın bir yolu mutlaka vardır.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "28": {
+      "0": {
+        "text": "Külcük'le gergin bir arayışın ardından nihayet yukarı çıkan gizli bir merdiven buldunuz…",
+        "choices": {
+          "choice1": "1. Merdivene tırman"
+        }
+      }
+    },
+    "29": {
+      "0": {
+        "text": "Tünelden hafif tıkırtılar geliyor. Burada kesinlikle yalnız olmadığınızdan — senden ve Külcük'ten başka birileri olduğundan — eminsin…",
+        "choices": {
+          "choice1": "1. Dikkatle araştır"
+        }
+      },
+      "1": {
+        "text": "Külcük gergince eteğinden çekiştiriyor; kömür kovası bile huzursuzca kıpırdanıyor… İlerlerken köşedeki iskelet birden üzerinize saldırdı!",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "30": {
+      "0": {
+        "text": "Ooo, bir hazine sandığı! Külcük sevinçle ona doğru koştu; hareketlerinde bu boğucu mağaraya hiç ait olmayan bir ışık vardı… Evet, hiçbir şey bir sandık kadar moral yükseltmez.",
+        "choices": {
+          "choice1": "1. Sandığı aç"
+        }
+      }
+    },
+    "31": {
+      "0": {
+        "text": "Sımsıkı kapalı bir demir kapı; anlaşılan ardında yüzeye çıkan uzun merdiven var… O ihtiyarın anlatmaya yanaşmadığı bir sır saklı burada.",
+        "choices": {
+          "choice1": "1. Çevreyi incele"
+        }
+      },
+      "1": {
+        "text": "Külcük'le telaş içinde çevreyi aradınız ama demir kapının düzeneği tamamen parçalanmış gibi duruyor…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "32": {
+      "0": {
+        "text": "Madenin ortasında bekleyen bir güvenlik robotu gelişini taradı ve hemen ardından devasa bir enerji saldırısı fırlattı.",
+        "choices": {
+          "choice1": "1. Kaçın!"
+        }
+      },
+      "1": {
+        "text": "(Zar sesi) İçgüdüsel olarak Külcük'ü yere itip yatırdın; kömür kovası da yuvarlanıp düştü. Bu ani saldırı tamamen beklenmedikti…",
+        "choices": {
+          "choice1": "1. Robotu incele"
+        }
+      },
+      "2": {
+        "text": "Güvenlik robotu kopuk mekanik kolunu sürüklüyordu; az önceki saldırı sol kolunu tamamen hurdaya çevirmişti… Yine de tekrar tekrar \"Madencileri temizle… Madencileri temizle…\" diye anons geçmeyi sürdürüyordu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "33": {
+      "0": {
+        "text": "Külcük'le madenin üst katına tırmandığınızda geniş alan ve çok daha ferah hava bir anda içini rahatlattı.",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Etrafa bazı eşyalar saçılmış. O ürkütücü iskelet biraz göz korkutsa da hemen yanındaki küçük kesede epey güzel şeyler var gibi…",
+        "choices": {
+          "choice1": "1. Keseyi aç"
+        }
+      }
+    },
+    "34": {
+      "0": {
+        "text": "Madene adım attığında her yanda saçılmış aletler ve kırık dökük eşyalar gördün; bu darmadağınık manzara seni yine de epey şaşırttı.",
+        "choices": {
+          "choice1": "1. Çevreyi araştır"
+        }
+      },
+      "1": {
+        "text": "Külcük'le birlikte etrafı karıştırdıktan sonra bakışlarınız maden arabasının yanındaki küçük kesede durdu. Sahipsiz olmalı… en azından şimdilik.",
+        "choices": {
+          "choice1": "1. Keseyi aç"
+        }
+      }
+    },
+    "35": {
+      "0": {
+        "text": "Madenin ortası terk edilmiş eşyalarla dolu; köşelerde insan kemikleri bile görünüyor. Külcük eteğini çekiştiriyor; belli ki buranın ağır havası ona biraz fazla geliyor.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "36": {
+      "0": {
+        "text": "Kendine geldiğinde madenin derinliklerine düşmüştün bile. Uçan kömür kovasının üstündeki Külcük endişeyle seni çekiştiriyordu… Neyse ki buradaki zemin gevşek kumlu topraktı da düşüşün sana pek zararı dokunmadı.",
+        "choices": {
+          "choice1": "1. Çevreyi incele"
+        }
+      },
+      "1": {
+        "text": "Havada nemli bir koku var, kulaklarında da tuhaf bir çınlama yankılanıyor; burası kesinlikle sıradan değil… Ne olursa olsun hem Külcük'ü hem kendini korumalısın.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "37": {
+      "0": {
+        "text": "Gezgin merdivene yaklaştı; yukarıda sanki kar beyazı bir açıklık gördün.",
+        "choices": {
+          "choice1": "1. Merdivene tırman"
+        }
+      },
+      "1": {
+        "text": "Yeniden karlı araziye çıktığınızda Külcük büzüldü ve o görkemli evi — Grim'in malikânesini — işaret etti. Uğuldayan kuzey rüzgârının ortasında ne kadar da davetkâr görünüyordu.",
+        "choices": {
+          "choice1": "1. Malikâneye yaklaş"
+        }
+      },
+      "2": {
+        "text": "Yol boyunca ormanda saçılmış aletler ve köhne bir depo fark ettin… Üstelik malikânede de son zamanlara ait herhangi bir yaşam izi yoktu.",
+        "choices": {
+          "choice1": "1. Kapıyı çalmayı dene"
+        }
+      },
+      "3": {
+        "text": "Yoklamak için kapıyı çaldın — bir saniye, iki saniye… Yanıt olarak yalnızca ölüm sessizliği geldi. Ne olursa olsun, Külcük'le birlikte kapıyı itip içeri girdin.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "38": {
+      "0": {
+        "text": "Pencerenin önünde durdun; Külcük eteğini çekiştiriyor. Dışarıda harap kasaba uzanıyor… Biliyorsun, biz gezginlerin hikâyesi artık sona yaklaşıyor.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      }
+    },
+    "39": {
+      "0": {
+        "text": "Açılamayan bir kapı; nereye açıldığı bilinmiyor.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "40": {
+      "0": {
+        "text": "Koridorun sonunda ateş ışığı titriyor; ilerisi Grim'in çalışma odası. Ne var ki kasabadaki her işaret, Külcük'ün babasını bu kadar kolay bulamayacağını söylüyor…",
+        "choices": {
+          "choice1": "1. Odaya gir"
+        }
+      }
+    },
+    "41": {
+      "0": {
+        "text": "Odanın ortasında heykel gibi duran bir şövalye var; zırhına \"Green\" adı kazınmış…",
+        "choices": {
+          "choice1": "1. Şövalyeyi incele"
+        }
+      },
+      "1": {
+        "text": "Şövalyede canlı bir insana dair en ufak bir nefes yok; bir heykel gibi öylece dikiliyor… Külcük'ten taşan o derin hayal kırıklığını hissedebiliyorsun ama ağzından tek kelime çıkmıyor; senden bir şeyler yapmanı bekliyor.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "2": {
+        "text": "Yer altından boğuk bir uğultu yükseldi… Bir baş dönmesi sinir uçlarına dokundu, odadaki ışıklar çılgınca dans etmeye başladı. Bu tuhaflıkların ortasında, odanın ortasındaki şövalye birden kıvranarak hareketlendi.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "42": {
+      "0": {
+        "text": "Odanın köşesinde ince işçilikli bir sandık duruyor; içinde önemli bir şeyler saklandığına kuşku yok.",
+        "choices": {
+          "choice1": "1. Sandığı aç"
+        }
+      },
+      "1": {
+        "text": "Sandığın içinde bir oyuncak ayı yatıyor. Ondan tanıdık bir his yayılıyor; o aşina yaşam kıpırtısı seni sanki köyün mezarlığına doğru çekiyor…",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "43": {
+      "0": {
+        "text": "Yıkık bir heykel; açılmış avucu sanki senden bir şey istiyor…",
+        "choices": {
+          "choice1": "1. Yüzüğü bırak",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Yüzüğü avucuna koyduğun anda havadaki büyü titredi; duvarın ardından aşağıya inen bir geçit açıldı. Evin altında kimseye açıklanamayacak sırlar gizliymiş…",
+        "choices": {
+          "choice1": "1. Geçitten in, takımı büyüyle iyileştir (tüm karakterler +15 Can)"
+        }
+      }
+    },
+    "44": {
+      "0": {
+        "text": "Odanın içinde dar bir geçit var. Yoklayıp araştırınca doğrudan kasabanın ön kapısına çıktığını gördün.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "45": {
+      "0": {
+        "text": "Kız, getirdiğin oyuncak ayıya inanamayan gözlerle baktı. İki oyuncak arasındaki tınıyı neredeyse elle tutabiliyorsun; sanki bir an sonra avucundan kurtulup fırlayacakmış gibi…",
+        "choices": {
+          "choice1": "1. Oyuncak ayıyı uzat"
+        }
+      },
+      "1": {
+        "text": "Oyuncak ayıyı eline aldığı anda bütün mezarlık fısıldaşmaya başladı sanki… Birkaç an sonra salıncakta yalnızca capcanlı bir oyuncak ayı asker kalmıştı.",
+        "choices": {
+          "choice1": "1. Soru sormayı dene"
+        }
+      },
+      "2": {
+        "text": "Büyünün etkisiyle oyuncak ayı uzak dağlardan geldiğini, bir zamanlar acılı bir evde yaşadığını söyledi; daha fazlasını o da hatırlamıyordu.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "46": {
+      "0": {
+        "text": "Başıboş gezinen bir hayalet birden belirdi; onun o hayaletimsi varlığının içinde büyü yayan bir yüzük saklıydı. Kulakları sağır eden bir çığlık kopardı — belli ki yolunu kesmeye kararlı.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "47": {
+      "0": {
+        "text": "Geçitte derinlere indikçe karanlığın içinden bir bebek ağlaması yükseldi… Havada nem ve kan kokusu vardı; bu ortam Külcük için biraz ağır olabilirdi.",
+        "choices": {
+          "choice1": "1. Keşfe devam et"
+        }
+      },
+      "1": {
+        "text": "Gezgin, karanlıkta yere saçılmış mumlar, parçalanmış cesetler ve bodrumun ortasında dev bir büyü çemberi gördü. Çemberin merkezindeki ceset akıl almaz bir biçimde kıvrılıp bükülmüştü; bu zavallı adam, Kara-Ciğer'in ta kendisi olmalıydı…",
+        "choices": {
+          "choice1": "1. Çembere yaklaş"
+        }
+      },
+      "2": {
+        "text": "Merkeze yaklaşmaya yeltendiğin anda gövdesine bağlı bebek birden ağlamaya başladı; beş köşeli yıldız kan kırmızısı bir ışık saçtı. Davetsiz misafirler geldi.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "48": {
+      "0": {
+        "text": "Yer altındaki gizli geçitten geçerek tuhaf bir avluya çıktın. Karşında tanıdık biri vardı… daha doğrusu donmuş bir ceset. \"Green\" — Külcük'ün babası, gerçek bir Kömür Şövalyesi… Külcük yere yığıldı, gözleri babasına mıhlanıp kaldı. Bir şeyler söylemek istedin ama buz gibi kış rüzgârı o anki bütün sesleri alıp götürdü.",
+        "choices": {
+          "choice1": "1. Külcük'ün omzuna dokun"
+        }
+      },
+      "1": {
+        "text": "Külcük'ün güçlü görünmeye çalıştığını hemen anlıyorsun; ama yaşlarla buğulanan gözleri kendisini kandıramıyor. Böylesine ağır bir acıyı kaldıramıyor, artık nereden geldiğini bir daha soramayacak olmayı kabullenemiyordu… Külcük'ü sımsıkı kucaklayıp teselli ettin. Bir süre sonra çevreyi incelerken kömür kovasının yanında sıkışmış eski bir günlük buldun…",
+        "choices": {
+          "choice1": "1. Günlüğü aç"
+        }
+      },
+      "2": {
+        "text": "\"5 Ocak. Kömür kovamda çoktandır tek bir zerre kül bile kalmadı. Halkım ve çocuğum için Grim'den — şu en büyük kömür tüccarından — yardım istemek zorundayım… O bizim için gökyüzünün altındaki güneş gibidir. Bunu yapmak zorundayım… İster kuru bir iskelet gibi açlıktan kıvranarak yalvarayım, ister bedenimin başka bir parçasını vereyim…\"",
+        "choices": {
+          "choice1": "1. Okumaya devam et"
+        }
+      },
+      "3": {
+        "text": "\"6 Ocak. Eski dostumu, kömür kovamı yanıma aldım; gerçi o da kupkuru bir deve gibi cılızlaştı artık. Biriciğimle vedalaştım. Her zamanki gibi sağ salim dönebilmeyi umuyorum…\"",
+        "choices": {
+          "choice1": "1. Okumaya devam et"
+        }
+      },
+      "4": {
+        "text": "\"İşçilerin kömürü de çoktan bitti. Bu kasaba mahvoldu. Son çareye başvurmadıkça bu kışı atlatmamızın gerçekten hiçbir yolu yok…\"",
+        "choices": {
+          "choice1": "1. Okumaya devam et"
+        }
+      },
+      "5": {
+        "text": "\"…görürsen… lütfen… gurur duyduğum bu kalbi… al… kızımı… kurtar…\"",
+        "choices": {
+          "choice1": "1. Donmuş cesedi incele"
+        }
+      },
+      "6": {
+        "text": "Son satırlar alabildiğine karalanmıştı ama ne demek istediğini yine de anlayabiliyordun. Donmuş cesedin göğsünde hâlâ canlı gibi atan bir kalp asılıydı; hiç yorulmadan çarpıp duruyordu. Kömür Şövalyesi'nin gurur duyduğu kalp bu olsa gerekti.",
+        "choices": {
+          "choice1": "1. Kalbi al"
+        }
+      },
+      "7": {
+        "text": "Green'in son arzusunu yerine getirmek, Külcük için en büyük teselliydi. Artık onu eve götürme vakti geldi.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "49": {
+      "0": {
+        "text": "Kuru ağacın dalları arasındaki her şey ayazın bir parçasına dönüşmüş. Ama akıl almaz bir biçimde taze, yemyeşil bir yaprak gördün; bu küçücük yaprağın nasıl bir cesaret taşıdığını hayal bile edemiyorsun…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "50": {
+      "0": {
+        "text": "Devasa bir sandık; karmaşık yapısına bakılırsa hiç de sıradan bir şey değil.",
+        "choices": {
+          "choice1": "1. Sandığı aç",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Sandığın dört bir yanından altın renkli bir ışık akıyordu; onu kolaylıkla açtın… Biliyorsun, hikâye sona ermek üzere…",
+        "choices": {
+          "choice1": "1. Eşyayı al"
+        }
+      }
+    },
+    "51": {
+      "0": {
+        "text": "Gözlerinin önü karardı… Gezginimiz bu hikâyeden ayrılıp derin bir uykuya daldı.",
+        "choices": {
+          "choice1": "1. Hikâyeyi bitir",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "52": {
+      "0": {
+        "text": "Bu harap kasabaya geri döndüğünde, bütün yolculuk kısa bir öykü kadar çabuk geçmiş gibi geldi… Külcük eteğini çekiştirdi. Ormandaki o kulübeye melek gibi birinin dalacağını hiç hayal etmemişti; o an kaderine çoktan razı olduğunu düşünüyordu. Belki de bu bir mucizeydi.",
+        "choices": {
+          "choice1": "1. \"Mucize falan yok.\"",
+          "choice2": "2. Yanağını dürt"
+        }
+      },
+      "1": {
+        "text": "\"Hiçbir zaman mucize diye bir şey olmadı; mucizeler yalnızca dikenlerin arasından güçlükle açılır, yol olmayan yerlerde çiğnene çiğnene var edilir.\" Bunları söylerken Külcük'ün yanağını dürttün; arkandaki oyuncak ayı da onaylar gibi başını sallıyordu…",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "2": {
+        "text": "Külcük başını eğip dalgın dalgın düşündü. Bu gecenin gökyüzü ne kadar güzel olacak, herkesi ısıtan, çıtırdayan o şömine nasıl yanacak, yarın nereye gidecek… Hikâye hangi yöne akacak?",
+        "choices": {
+          "choice1": "1. Başını okşa"
+        }
+      },
+      "3": {
+        "text": "Külcük'ün küçük başını usulca okşadın. Eve dönme vakti geldi.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "53": {
+      "0": {
+        "text": "İlk tohumu toprağa gömdüğünde, sanki tek bir kıvılcım çakmış gibi haçın yanındaki karlar azar azar erimeye başladı. Ama o sıcaklık çok geçmeden söndü; tek bir tohum kesinlikle yetmez… Burası çok daha fazla gizemli tohum istiyor.",
+        "choices": {
+          "choice1": "1. Tohumu ek",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "54": {
+      "0": {
+        "text": "İkinci tohumun ekilmesiyle birlikte, çorak toprağa yaşam üflenmiş gibi birer birer filizler baş verdi; sevinçle ayaz rüzgârına karşı kıpırdanıyorlardı.",
+        "choices": {
+          "choice1": "1. Gözlemle"
+        }
+      },
+      "1": {
+        "text": "Buna rağmen iskeletin çivilendiği haç hâlâ biraz ürkütücüydü; ama dibinde kazılı silik yazılar fark ettin. İnanılır gibi değil ama bu \"Bay İskelet\" zamanında saygı gören biriymiş anlaşılan — belki de Külcük gibi bir Kömür Şövalyesi'ydi.",
+        "choices": {
+          "choice1": "1. Tohumu ek",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "55": {
+      "0": {
+        "text": "Son tohum da toprağa bırakıldığında, filizlerden yepyeni bir yaşam gücü fışkırdı ve yerden canlı çiçekler açtı. Ne zaman ortaya çıktığını anlamadın ama yerde bir çiçek tacı duruyordu; sanki sana sunulmuş bir armağan gibi.",
+        "choices": {
+          "choice1": "1. Çiçek tacını al"
+        }
+      }
+    },
+    "56": {
+      "0": {
+        "text": "Grim'in cesedi içler acısı bir hâldeydi; üzerinden kızıl renkli, ne olduğu belirsiz bir sıvı sızıyordu. Az önceki çarpık uzuvlarla kanlı bebeği yeniden hatırlayınca, mide bulantısı ve baş dönmesi son dayanma sınırını zorladı…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "57": {
+      "0": {
+        "text": "Havayı yoğun bir sis sarmış. Gezginimiz bu kez kadim bir ülkeye geldi. Uzun yıllar önce burada büyük bir sarsıntı yaşanmış; zalim kralın başı tebaası tarafından vurulmuş ve halk gerçek özgürlüğüne kavuşmuştu.",
+        "choices": {
+          "choice1": "1. Devam et"
+        }
+      },
+      "1": {
+        "text": "Ne var ki şimdilerde uzak diyarlardan gelen bir büyücü kralın cesedini diriltmiş; bu topraklar yeniden onun gölgesinin altında eziliyor.",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "2": {
+        "text": "Önünde ıssız bir orman uzanıyor; etrafta tek tük mezarlar dağılmış. Uzaklarda ise cılız bir yerleşim izi seçiliyor.",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      }
+    },
+    "58": {
+      "0": {
+        "text": "Gezgin ıssız bir mezarlığa vardı. Merkezinde bir görünüp bir kaybolan bir tayf süzülüyordu; gözleri kapalıydı, sanki birinin gelişini bekliyordu.",
+        "choices": {
+          "choice1": "1. Tayf'a yaklaş"
+        }
+      },
+      "1": {
+        "text": "Tayf başını eğmiş, uyuyormuş gibi duruyordu; gezginin yaklaşmasına hiçbir tepki vermedi.",
+        "choices": {
+          "choice1": "1. Tayf'ı uyandırmayı dene"
+        }
+      },
+      "2": {
+        "text": "Uykulu gözlerini araladı; sanki çok uzun süredir burada uyuyormuş gibiydi. Şaşkın ve ne yapacağını bilemez hâlinden hafızasını yitirdiğini hemen anladın. Anılarını geri kazanmasına yardım edecek bir şeyler bulmalısın.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "59": {
+      "0": {
+        "text": "Tayf beklemekten yorulmuş gibiydi; kollarını uzatıp gerinirken yarıda seni gördü. Telaşla küçük ellerini toparlayıp doğruldu; gelişini dört gözle beklediği belliydi.",
+        "choices": {
+          "choice1": "1. Mendili uzat",
+          "choice2": "2. Geri dön"
+        }
+      },
+      "1": {
+        "text": "Uzatılan mendili aldı. O hep şaşkın, sis perdesinin ardındaymış gibi duran gözlerinde birden cılız bir ışık parladı… Tıpkı… hım… bulutların arasından zar zor sızan sabah güneşinin ilk ince huzmesi gibi.",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "2": {
+        "text": "Başını eğdi ve o kaba, eski kumaş parçasını usulca, çok usulca okşadı. Gezgine evini hatırladığını söyledi: avludaki saman yığınını, annesinin saç uçlarını ve yastığının yanına sakladığı malt şekerini.",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "3": {
+        "text": "Kısacık bir anlığına hiç de bir tayfa benzemedi; sanki… hafızasını yitirip kaybolmuş küçücük bir kızdı. Sessizce onu izledin. Tayf giderek sakinleşti ve anılarını geri bulmasına yardım etmen için sana yalvardı…",
+        "choices": {
+          "choice1": "1. Görevi kabul et"
+        }
+      }
+    },
+    "60": {
+      "0": {
+        "text": "Karanlık bir koruluğu geçtikten sonra önünde harap bir ev belirdi. Çoktan yıkılıp çökmeye yüz tutmuştu ama yine de buranın araştırmaya değer olduğuna inanıyorsun.",
+        "choices": {
+          "choice1": "1. Eve gir"
+        }
+      }
+    },
+    "61": {
+      "0": {
+        "text": "Eski bir tablo gördün. Pas içindeki çerçevesi, bu evin ne kadar eski olduğunu bir kez daha doğruluyor.",
+        "choices": {
+          "choice1": "1. Tabloyu incele"
+        }
+      },
+      "1": {
+        "text": "Tabloda bir kız, bir deri bir kemik bir demirciye yaslanmış; demircinin koluna ise sade giyimli bir kadın girmiş. Kızın yüzü sana tanıdık geldi. Kuşkusuz burası o Tayf'ın eviydi.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "62": {
+      "0": {
+        "text": "Zavallı bir iskelet; tablodakilerden hangisi olduğunu kestiremiyorsun. Sandalyeye yaslanmış duruyor; ardında derin, karanlık bir oda uzanıyor. Aradığın yanıtın orada olduğunu tahmin edebiliyorsun.",
+        "choices": {
+          "choice1": "1. Derinliğe bak"
+        }
+      },
+      "1": {
+        "text": "Odanın derinliklerinde sade bir yatak odası gizli; kapısı ardına kadar açık ve içerideki karanlık sanki gezginin adını fısıldıyor.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "63": {
+      "0": {
+        "text": "Yatak odası alabildiğine boş düzenlenmiş; ama o boşluğun içinde bile tuhaf bir sıkışıklık hissediliyor.",
+        "choices": {
+          "choice1": "1. Odayı gözlemle"
+        }
+      },
+      "1": {
+        "text": "Geniş bir yatak tam ortada duruyor; hemen yanında ise özel bir mendil bırakılmış. Bunun sıradan bir şey olmadığını hissedebiliyorsun.",
+        "choices": {
+          "choice1": "1. Mendili al"
+        }
+      },
+      "2": {
+        "text": "Yatağın yanındaki mendili aldın. Üzerinde biraz toz olsa da biçimi ve dokusu… Belli ki aradığın şey tam olarak bu.",
+        "choices": {
+          "choice1": "1. Odayı keşfetmeye devam et"
+        }
+      },
+      "3": {
+        "text": "Araştırman sırasında köşeye düşmüş eski bir tablo buldun; tabloda kız ile demirci babası resmedilmişti. Sonuca varabilirsin artık: burası o kızın yatak odası.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "64": {
+      "0": {
+        "text": "Sen ve tayf kız koyu mavi parıldayan bu kristale yaklaştığınızda, havada bir şeyin kıpırdanıp biçim kazandığını hissettin. Kısa bir an sonra kristal özel bir anıyı gözler önüne serdi.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "65": {
+      "0": {
+        "text": "Kristal dağılıp sönerken Tayf hâlâ dalgın dalgın düşünüyordu. Daha fazla ayrıntı hatırlamasına yardım etmeyi denedin ama boş bir vadide yürüyormuş gibi yalnızca bir seyirci olduğunu söyledi.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      },
+      "1": {
+        "text": "Tayf odada bir o yana bir bu yana bakındı; bir şeyleri kaldırmayı, bir sayfayı çevirmeyi denedi. Ama bedeni sandalyenin içinden geçip gitti, küçük elleri tek bir sayfa bile çeviremedi…",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "2": {
+        "text": "Bir süre sonra Tayf telaşla sana işaret etti. Ses çıkaramasa da bir şey bulduğu apaçık ortadaydı… Tuhaf bir köşeye saklanmış bir anahtar.",
+        "choices": {
+          "choice1": "1. Anahtarı al"
+        }
+      }
+    },
+    "66": {
+      "0": {
+        "text": "Loş bir odaya vardın; burası bir… depo gibi görünüyor. İçerisi türlü ıvır zıvırla dolu: kimisi demircilik için, kimisi günlük yaşam için…",
+        "choices": {
+          "choice1": "1. Odayı araştır"
+        }
+      },
+      "1": {
+        "text": "Her yer eşyayla dolu olsa da dikkat çeken eski bir tezgâh gözüne çarptı. Tezgâh şaşırtıcı derecede temizdi; toz dışında üzerinde yalnızca basit bir harita vardı… Bu depo için fazlasıyla uyumsuz duruyordu.",
+        "choices": {
+          "choice1": "1. Haritayı al"
+        }
+      },
+      "2": {
+        "text": "Haritanın tozunu silkeledin; üzerinde başkentin yönü kabaca çizilmişti. Evin sahibine — o demirciye — ait olmalıydı. Aklına bir soru takıldı: az önceki anıda olduğu gibi, burada neler yaşandı…? Demirci nereye gitti?",
+        "choices": {
+          "choice1": "1. Tayf kıza sor"
+        }
+      },
+      "3": {
+        "text": "Tayf bir şeyler mırıldandı ama gezginimiz tek bir sözcük bile anlayamadı. O da çaresizce elleriyle bir şeyler anlatmaya çalışıyordu…",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "4": {
+        "text": "Kısa bir mahcup sessizlik… Anlaşılan başkente gitmemiz gerekecek. Neyse ki gezginimiz az önce o kritik haritayı elde etti.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "67": {
+      "0": {
+        "text": "Sık bir orman. Yerde eski bir patikadan kalma izler aradın ama yosun ve otlarla kaplı zeminde hiçbir belirti yoktu… Kuşkusuz bir haritaya ihtiyacın var.",
+        "choices": {
+          "choice1": "1. Haritaya bak",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Haritayı açınca yakındaki şehrin işaretlenmiş olduğunu gördün. Bunun yaşlı demircinin haritası olduğu belliydi; kenarındaki notlarda kral için eşsiz keskinlikte bir kılıç dövmesi gerektiği yazıyordu…",
+        "choices": {
+          "choice1": "1. Tayf kıza sor"
+        }
+      },
+      "2": {
+        "text": "Tayf, gözleri parlayarak haritada şehrin merkezinde bir noktayı işaret etti. Orada yeni bir anı bulabileceğinden emindi ama bunca yıldan sonra yerin hâlâ eski hâlinde olup olmayacağını garanti edemiyordu.",
+        "choices": {
+          "choice1": "1. Şehre doğru yola çık"
+        }
+      }
+    },
+    "68": {
+      "0": {
+        "text": "Ufuk çizgisinde hayal meyal bir şehir belirdi; hedefin orası olmalı… Doğrusu, az önce Tayf'la ormanda dolanıp durmaktansa önündeki bu düz ova çok daha hoşuna gidecektir.",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Uzaklardan yırtıcı bir uluma yükseldi. Sesin geldiği yöne baktığında kırık bir at arabası… ve çıldırmış bir grup köylü gördün.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "69": {
+      "0": {
+        "text": "Kalabalığa yavaşça sokuldun ve birden insanların arasından yerde yatan bir tüccara gözün takıldı. Elbette tüccar da seni fark etti; başını yere vura vura yalvarıyordu. Belli ki ona yardım etmenin karşılığı güzel olacak.",
+        "choices": {
+          "choice1": "1. Sessizce yaklaş"
+        }
+      },
+      "1": {
+        "text": "Parmak uçlarına basarak adım adım ilerledin ve elverişli bir konum buldun. Buradan sağlam bir üstünlük kurabileceğine inanıyorsun.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!",
+          "choice2": "2. Daha da yaklaş"
+        }
+      },
+      "2": {
+        "text": "Avcı içgüdün, ileride bir yerin baştan çıkarıcı bir koku yaydığını söylüyor; avın boğazına dayalı keskin bir bıçak gibi, hiçbir avcının görmezden gelemeyeceği bir nokta. Dikkatle yer değiştirdin. Tayf'a gelince… o bunlara hiç aldırmıyor, her an hazır.",
+        "choices": {
+          "choice1": "1. Savaş!",
+          "choice2": "2. Daha da yaklaş…?"
+        }
+      },
+      "3": {
+        "text": "Kusursuz bir konum bulmak için biraz daha sokulmayı denedin — varsa tabii, karşıdaki herkesi tek hamlede indirebileceğin bir yer. Ne yazık ki çıldırmış köylüler çıkardığın sesi duydu…",
+        "choices": {
+          "choice1": "1. Iı… ekmek ister misiniz? Sadece 50 mark",
+          "choice2": "2. \"Hey… at arabasının üstünde bir fil var!\""
+        }
+      }
+    },
+    "70": {
+      "0": {
+        "text": "Çıldırmış köylüleri püskürttüğünde önünde bitkin düşmüş bir tüccar yatıyordu… Soluk soluğa, uzak kasabalardan geldiğini ve o büyük karışıklıktan beri yıllardır buraya ayak basmadığını anlattı.",
+        "choices": {
+          "choice1": "1. Ayrıntı sor"
+        }
+      },
+      "1": {
+        "text": "Tüccar başını kaşıdı; bu, son yıllarda buraya ilk dönüşüymüş. Eskiden zalim bir kral hüküm sürdüğü için ticaret yapmak neredeyse imkânsızmış, bu yüzden önceden buraya gelmeyi hiç düşünmezmiş.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "2": {
+        "text": "Birkaç yıl önce krallıkta büyük bir değişim yaşandığını duymuş ama kendisiyle arkadaşları yine de ortalığın durulmasını bekliyorlarmış…",
+        "choices": {
+          "choice1": "1. Tayf kızı gözlemle"
+        }
+      },
+      "3": {
+        "text": "Tayf etrafta süzülüp dursa da yüzündeki hafif değişimi yine de yakaladın… Hayattayken bunların bir parçası olduğundan kuşkulanıyorsun ama her şey hâlâ bir muamma.",
+        "choices": {
+          "choice1": "1. Tüccara bak"
+        }
+      },
+      "4": {
+        "text": "Eşyalarını uzun uzun karıştırdıktan sonra nihayet sana vermek istediği şeyi buldu: bir Şehre Giriş İzni. Mallarının tamamı telef olduğundan sana verecek başka bir şeyi kalmamıştı; hem burası düşündüğü kadar güvenli de görünmüyordu, memleketine dönmeye karar verdi.",
+        "choices": {
+          "choice1": "1. Giriş iznini al"
+        }
+      }
+    },
+    "71": {
+      "0": {
+        "text": "Ovadaki patika boyunca ıssız bir kır manzarasıyla karşılaştınız; buralardaki köylüler de pek normal görünmüyordu. Tayf onlara baktığında tuhaf bir şey seçti: Gözlerine yansıyan köylülerin üzerinde koyu kırmızı, incecik bir iplik tutunuyordu…",
+        "choices": {
+          "choice1": "1. Yola devam et"
+        }
+      },
+      "1": {
+        "text": "Bakışlarını yeniden ilerideki şehre çevirdin; Tayf'ın arada sırada yaptığı yaramazlıklar eşliğinde çok geçmeden şehir kapısına vardınız… Kapıda giriş çıkışı denetleyen iki muhafız bekliyordu.",
+        "choices": {
+          "choice1": "1. İzni uzat"
+        }
+      },
+      "2": {
+        "text": "Muhafızlar seni tepeden tırnağa süzdü, ara sıra bakışarak işaret ettiler… Elbette Tayf'ın birinin bayrağını kapmaya çalışmasına bile en ufak bir tepki vermediler.",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "3": {
+        "text": "Sonunda Tayf hayal kırıklığıyla yanına uçup geldi; üzgünce sokulup teselli aradı. Sen ise hiçbir tepki vermedin — ne de olsa şu an mümkün olduğunca sıradan bir insan gibi görünmeye çalışıyordun… Muhafızlar izni alıp bir süre beklettikten sonra nihayet ağır şehir kapısını açtı.",
+        "choices": {
+          "choice1": "1. Şehre gir"
+        }
+      }
+    },
+    "72": {
+      "0": {
+        "text": "Hikâyedeki o şehre gerçekten adım attığında, buranın havasının gerçekten de ıssız ve tuhaf olduğunu fark ettin…",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Sokaklarda pek kimse yoktu. Gelip geçenler gezgini tuhaf bakışlarla süzüyordu; havada korku, açgözlülük ve hatta tahakküm kokusu bile duyabiliyordun.",
+        "choices": {
+          "choice1": "1. Gidecek yer ara"
+        }
+      },
+      "2": {
+        "text": "Yol kenarında kapıları kapalı bir meyhane duruyordu ama içeriden meyhanelere özgü o gürültüden eser yoktu… Yine de ne olursa olsun bir meyhane; içeride göz atmaya değer pek çok şey olmalı.",
+        "choices": {
+          "choice1": "1. Meyhaneye gir"
+        }
+      }
+    },
+    "73": {
+      "0": {
+        "text": "Önünde yıpranmış bir ilan panosu duruyor; yanında birkaç köylü dikiliyor. Az önceki çıldırmış köylülere benziyorlar ama her nasılsa hiçbir şey yapmıyor, yalnızca sana bakıyorlar…",
+        "choices": {
+          "choice1": "1. İlan panosunu oku"
+        }
+      },
+      "1": {
+        "text": "\"Kral rahatsızlanmıştır. Saray bugünden itibaren kapalıdır; giriş yalnızca belge ile yapılır.\" İlan panosunda yalnızca bu kadarı yazılıydı. Anlaşılan kralı görmek için bir belge gerekecek…",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "74": {
+      "0": {
+        "text": "Gezgin meyhaneye adım atar atmaz tezgâhın ardındaki hancı yarıya kadar uzanıp sana işaret etti. İçerisi gerçekten de tahmin ettiğin kadar ıssızdı; yalnızca köşede zil zurna sarhoş bir ihtiyar oturuyordu.",
+        "choices": {
+          "choice1": "1. Meyhaneyi incele"
+        }
+      },
+      "1": {
+        "text": "Tayf hiçbir şeye dokunamasa da merakından vazgeçmeden oyalanıyordu — özellikle de hancının iki yana sarkan bıyığı ilgisini çekmişti. Bakışlarını çevirdiğinde meyhane kötü yönetiliyormuş izlenimi verdi; düzenli sayılabilirdi ama buradaki her şeyde tuhaf bir \"yıllanmışlık\" kokusu vardı.",
+        "choices": {
+          "choice1": "1. Hancıyla konuş"
+        }
+      },
+      "2": {
+        "text": "Hancı bir yandan iki yana sarkan bıyığını sıvazlarken bir yandan anlattı: Komşu şehirden gelmiş, bazı işlerini halletmek için burada meyhane açmış ama bu lanet yerin insanları eğlenmeyi bile bilmiyormuş; neredeyse iflas edecekmiş.",
+        "choices": {
+          "choice1": "1. Kralı sor"
+        }
+      },
+      "3": {
+        "text": "Kraldan söz ettiğin anda hancıyı adeta canından edecek gibi korkuttun… Birden atılıp ağzını kapattı; bu hem Tayf'ı hem gezgini yerinden sıçrattı. Parmağını dudaklarına götürüp \"Şşş\" işareti yapınca mecburen ağzını kapalı tuttun.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "75": {
+      "0": {
+        "text": "Bir süre sonra hancı biraz daha yaklaşmanı işaret etti… Fısıltıyla anlattı: Kral öldükten sonra aslında her şey iyiye gidiyormuş ama nereden çıktığı belirsiz bir <color=red>yaşlı büyücü</color> kralı diriltmiş… Buradaki köylüler yeniden büyülenmiş gibi davranmaya başlamış, her şey yine kötüye sarmış.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "1": {
+        "text": "Hancı ne yapacağını bilmediğini söyledi. Şehirden çıkmak için denetimden geçmek gerekiyormuş, kendisi gibi yabancıların belgelerinin süresi çoktan dolmuş; eve dönmek artık imkânsızmış… Bu lanet olası yerde öylece ölümü bekliyormuş.",
+        "choices": {
+          "choice1": "1. Yardım edebileceğini belirt"
+        }
+      },
+      "2": {
+        "text": "Hancı başını iki yana salladı; çıkış belgeleri imkânsızdı. Ama o kralın işini bitirmek istiyorsan, kendisinde kralın huzuruna çıkmaya yarayan bir <color=red>belge</color> gerçekten de varmış. Yalnızca…",
+        "choices": {
+          "choice1": "1. Devam etmesini işaret et"
+        }
+      },
+      "3": {
+        "text": "Tayf'la dikkat kesilip anlatmaya devam etmesini işaret ettiniz. Hancı iç çekti, birkaç saniye volta attı; belli ki tereddüt ediyordu… Anlatacaklarının doğruluğundan emin değildi ama söylediğine göre kral ölmeden önce demiri tereyağı gibi kesen, hiçbir şeyin dayanamadığı <color=red>ilahi bir kılıç</color> varmış ve kralın ölümü de onunla ilgiliymiş.",
+        "choices": {
+          "choice1": "1. Devam etmesini işaret et"
+        }
+      },
+      "4": {
+        "text": "Kral bir zamanlar eski sarayın altına büyük bir ocak kurdurmuş, yaşlı bir demirci de o kılıcı dövmüş… Eğer <color=red>eski sarayda</color> bir şeyler bulabilirsen, hancı yapmak istediğin şeyi denemen için <color=red>o belgeyi</color> sana vermeye razıymış.",
+        "choices": {
+          "choice1": "1. Görevi kabul et"
+        }
+      }
+    },
+    "76": {
+      "0": {
+        "text": "Meyhanenin köşesinde tek müşteri oturuyor — zil zurna sarhoş bir ihtiyar. Tayf bile ona yaklaşırken burnunu tutmak zorunda kalıyor.",
+        "choices": {
+          "choice1": "1. Konuşmayı dene"
+        }
+      },
+      "1": {
+        "text": "\"Hık… Yeni bir yüz mü? Hıh… şu döşeme aralıklarındaki fare yavrularını bile tanırım ben… S-sen nereden çıktın bakalım?\"",
+        "choices": {
+          "choice1": "1. \"Sen kimsin?\""
+        }
+      },
+      "2": {
+        "text": "\"Ben mi!?… Hık, bu krallığın en sar-sar-sarhoş… en yüce insanını tanımıyor musun?\" İhtiyar boş kupasını savurdu; ağzından ekşi bir içki kokusu yayıldı…",
+        "choices": {
+          "choice1": "1. Burnunu tutup ne sattığını sor"
+        }
+      },
+      "3": {
+        "text": "\"H-eh, laftan anlıyorsun ufaklık. O lanet olası yaşlı büyücü olmasaydı, sarayda oturan ben olurdum! Pöh, gitmeye bile tenezzül etmem.\" Elini sallayıp kupasını tazelemeni işaret etti.",
+        "choices": {
+          "choice1": "1. Kupasını doldur"
+        }
+      },
+      "4": {
+        "text": "\"Aferin, iş biliyorsun… hık. Sana… sakladığım hazineyi göstereceğim.\" Başı sallanırken gizemli bir ifade takınmaya çalıştı ama sen ağzını açmaya kalmadan masaya yığılıp uyuyakaldı.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "77": {
+      "0": {
+        "text": "Şehrin güney semtinde yürürken Tayf bir şey fark etmiş gibi tekrar tekrar seni bir köşeye doğru çekmeye çalıştı…",
+        "choices": {
+          "choice1": "1. Köşeye bak"
+        }
+      },
+      "1": {
+        "text": "Köşede bir kitabe yükseliyordu; üzerinde eski saraya dair kayıtlar vardı. Anlaşılan bu patika boyunca yürürsen eski sarayın kalıntılarına ulaşabileceksin.",
+        "choices": {
+          "choice1": "1. Eski sarayı ara"
+        }
+      },
+      "2": {
+        "text": "Karanlık ve dar sokaktan yürümeye başladın; ileride gözleri kör eden bir beyazlık vardı… Güneş ışığına karşı başını eğip yürürken, çılgınca el sallayan Tayf kızı ve… yolu kesen haydutları hiç fark etmedin.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "78": {
+      "0": {
+        "text": "Güney semtinin merkezinde devasa bir çeşme yükseliyor; arkasındaki caddenin sonunda ise yeni saraylar diziliyor…",
+        "choices": {
+          "choice1": "1. Saraya doğru yürü"
+        }
+      },
+      "1": {
+        "text": "Sarayın kapısında ağır zırhlı bir çift muhafız dikiliyor; cansız gözleri gezgine kilitlenmiş durumda… Bir tür belge olmadan seni içeri bırakmayacakları kesin.",
+        "choices": {
+          "choice1": "1. Belgeyi göster",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "2": {
+        "text": "Belgeyi uzattığında muhafız, ipleri çekilen bir kukla gibi mekanik biçimde uzanıp aldı. Bir an sonra solgun dudakları seğirerek boğuk ve pis kokulu bir şeyler mırıldandı; tek kelimesini bile anlamadın ama iyi haber şu ki artık saraya girebilirsin.",
+        "choices": {
+          "choice1": "1. Yeni saraya gir"
+        }
+      }
+    },
+    "79": {
+      "0": {
+        "text": "Çok geçmeden ileride şehrin güney kapısını gördün… Kayıtlı geçiş iznin olduğuna göre muhafızlar tek başına şehirden çıkmana engel olmaz herhâlde. Ama surların dışında ilgini çekecek pek bir şey yok; tabii… Tayf'ın bir fikri yoksa.",
+        "choices": {
+          "choice1": "1. Tayf kıza sor"
+        }
+      },
+      "1": {
+        "text": "Tayf düşünceli düşünceli süzüldü; sanki bir şeyler seziyordu. Sana dokunamasa da şehir surlarının dışındaki bir noktaya gitmen için ısrarla çekiştiriyordu…",
+        "choices": {
+          "choice1": "1. Tayf kızı izle"
+        }
+      },
+      "2": {
+        "text": "Muhafızlar tam da tahmin ettiğin gibi seni hiç durdurmadı… Böylece Tayf'ın peşinden giderek güney kapısının dışındaki çorak bir araziye ulaştın.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "80": {
+      "0": {
+        "text": "Tayf'ı uzun süre izledikten sonra nihayet tek başına duran bir ağacın önünde durdunuz… Soluk mavi bir kristal daha. Tayf'ı buraya çeken şey bu olsa gerekti…",
+        "choices": {
+          "choice1": "1. Kristali incele"
+        }
+      },
+      "1": {
+        "text": "Sen ve Tayf anı parçasına yaklaştığınızda gölgelerden aç yırtıcılar fırladı; Tayf bile kurt sürüsünün pususunu fark edememişti. Neyse ki gezginimiz yana sıçrayıp alfa kurdun saldırısından kıl payı kurtuldu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "81": {
+      "0": {
+        "text": "O kara kurtları yendikten sonra nihayet bu anı parçasına güven içinde bakabiliyordunuz. Tayf kızın ilk kez dokunduğu zamanki gibi, havada yine bir şeylerin belirgin biçimde kıpırdandığı hissediliyordu…",
+        "choices": {
+          "choice1": "1. Anıyı izle"
+        }
+      }
+    },
+    "82": {
+      "0": {
+        "text": "Nihayet eski saraya ulaştın. Bu kadim yapı çoktan harabeye dönmüştü; içinde geçmişten pek çok kalıntı… ve elbette pek çok tehlike barınıyordu.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "83": {
+      "0": {
+        "text": "Saray salonu örümcek ağlarıyla kaplıydı. Tayf karanlığın içinde bir şey olduğunu işaret ediyordu… Sen duraksadığın anda gölgelerden dev bir kurt örümceği fırladı; seni yuvasına sürükleyebileceğinden pek emin görünüyordu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "84": {
+      "0": {
+        "text": "Sarayın alt katına açılan ahşap kapıyı itip açtığında Tayf içgüdüsel olarak arkana saklandı… Keskin sezgilerin ileride tehlike kokusu aldığını söylüyordu.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "85": {
+      "0": {
+        "text": "İleride yerde şüpheli bir ceset yatıyordu. Yavaşça yaklaştın; Tayf'la onu tam inceleyecekken yakındaki bir yarıktan hafif sesler geldiğini duyar gibi oldun…",
+        "choices": {
+          "choice1": "1. Hazırlıklı ol"
+        }
+      },
+      "1": {
+        "text": "Ses giderek yaklaştı; birbirini ezen, kargaşa içinde kaynaşan bir kemirgen sürüsü olduğunu anladın — çok, ama çok fazlaydılar… Yarıktan fırladıklarında ona yaklaşmamış olmana şükrettin.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "86": {
+      "0": {
+        "text": "Önündeki fare sürüsünü hallettikten sonra cesedi dikkatle incelemeye başladın… Kemiklerinin arasına uzun bir kılıç saplanmıştı, yerde de gizemli birkaç küçük eşya saçılıydı.",
+        "choices": {
+          "choice1": "1. Eşyaları incele"
+        }
+      },
+      "1": {
+        "text": "Tozların arasına paslanıp çürümüş bir hançer karışmıştı; onu tanıdın. Sıradan bir avcı eline oturan düzgün bir bıçak seçer, körelene dek kullanır, sonra böylece bir kenara atardı; ama burası pek de bir avcının uğrayacağı bir yere benzemiyordu…",
+        "choices": {
+          "choice1": "1. Çevreyi araştır"
+        }
+      },
+      "2": {
+        "text": "Etrafı işaret edip Tayf'ı dikkatli olması için uyardın. İzleri titizlikle inceledikçe birkaç şüpheli ipucu bir alt katı işaret ediyordu…",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "87": {
+      "0": {
+        "text": "Önünde birden küçük bir kamp belirdi; meğer burada çıldırmış bir haydut çetesi yaşıyormuş. Tayf'ın varlığını sezebiliyor gibiydiler; beyinlerini bir şey çekip burkuyormuşçasına acı dolu çığlıklarla üzerinize atıldılar…",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "88": {
+      "0": {
+        "text": "Kampta epey kıymetli eşya sıralanmış; belli ki hepsi talihsiz ruhlardan geriye kalanlar. Her neyse, bunlar sana kesinlikle çok yarayacak.",
+        "choices": {
+          "choice1": "1. Sandıkları ara"
+        }
+      }
+    },
+    "89": {
+      "0": {
+        "text": "Geniş salonun tam ortasında dev bir ergitme ocağı duruyor; içinde hâlâ birkaç kor tütüyor, belli ki o haydutlar da buraya uğramış. Ama şimdi önemli olan bu değil: Önünde demirciye ait koyu mavi bir anı kristali süzülüyor. Tayf pek heyecanlı; bunun çok önemli bir şey olduğu açık.",
+        "choices": {
+          "choice1": "1. Anıyı izle"
+        }
+      }
+    },
+    "90": {
+      "0": {
+        "text": "Anının içinde kritik bir ayrıntı yakaladın: yaşlı demirci, göze çarpmayan bir mektubu ocağın köşesine sıkıştırmıştı. Bu, düğümü çözecek anahtar olabilir ama bulmak için bir süre… araman gerekebilir.",
+        "choices": {
+          "choice1": "1. Mektubu ara"
+        }
+      },
+      "1": {
+        "text": "Bir süre aradıktan sonra mektubu buldun; üzerinde o ilahi kılıçla ilgili bilgiler yazılıydı. İçinden bir ses, bunu Tayf'a söylememenin en doğru seçim olduğunu fısıldadı.",
+        "choices": {
+          "choice1": "1. Mektubu sakla"
+        }
+      },
+      "2": {
+        "text": "Mektubu dikkatle cebine koydun. Hancı buna ilgi duyacaktır; en azından sana yardım edeceğinden emin olabilirsin.",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      }
+    },
+    "91": {
+      "0": {
+        "text": "Tayf'la ara sokaktan geçip şehrin merkezine döndüğünüzde… meydan akıl almaz derecede sessizdi. Kalabalık ortadan kaybolmuştu; yalnızca bir ağacın tepesinde tek bir karga tünemiş, kan kırmızısı gözlerini Tayf'a dikmişti…",
+        "choices": {
+          "choice1": "1. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Bakışları tüylerini ürpertti. Adımlarını hızlandırıp uzaklaşmak üzereydin ki arkandan \"Gaak!\" diye sert bir feryat yükseldi. Karga iki kanat çırpışıyla omzuna konuverdi; belli ki takımına katılmaya kesin kararlıydı.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "92": {
+      "0": {
+        "text": "Meyhane yine ıssızdı. Hancı geri döndüğünü görünce gözlerinde umutla korkunun birbirine karıştığı bir parıltı belirdi…",
+        "choices": {
+          "choice1": "1. Mektubu uzat"
+        }
+      },
+      "1": {
+        "text": "Derinlerdeki ocaktan çıkardığın mektubu dikkatle aldı; hızlıca göz gezdirdikten sonra zaten asık olan yüzü bembeyaz kesildi…",
+        "choices": {
+          "choice1": "1. Hancıya sor"
+        }
+      },
+      "2": {
+        "text": "Hancı başını ellerinin arasına alıp tezgâha yığıldı; sözlerini toparlamasını bekledin. Bir süre sonra mırıldanarak anlattı: yaşlı demirci bir zamanlar biri dişi, biri erkek iki ilahi kılıç dövmüş; kahraman erkek kılıçla kralı öldürmüş olsa da şimdi erkek kılıcın izine rastlanmıyormuş.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "3": {
+        "text": "Uzun bir sessizliğin ardından hancı, titreyen elleriyle kraliyet arması taşıyan soğuk bir nişan uzattı.",
+        "choices": {
+          "choice1": "1. Nişanı al"
+        }
+      }
+    },
+    "93": {
+      "0": {
+        "text": "O zil zurna sarhoş ihtiyar hâlâ köşede büzülmüş oturuyordu; yanından geçerken başını hızla kaldırdı. Sallana sallana, o lanet büyücünün ruh birleştirme ayini yaptığını ve bir şey yapacaksan elini çabuk tutman gerektiğini söyledi.",
+        "choices": {
+          "choice1": "1. Hemen uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Tam dönerken ihtiyar kısık sesle seslendi: Büyücü ne kadar güçlü olursa olsun yenmenin bir yolu mutlaka varmış. Eğer biraz ruh yakalayabilirsen, sen de keskin bir silah dövüp belki o büyücüyü alt edebilirmişsin.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "94": {
+      "0": {
+        "text": "Yeni saraya adım attınız. Dışarıdaki sert muhafızların aksine, saray önündeki meydanı kan ve tuhaf bir koku sarmıştı. Meydanın ortasında kaynayan dev bir kazan duruyor; önünde ise tarifi imkânsız, bir araya yamalanmış dev bir et yığını kıpırdanıyordu…",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "Kazanın önündeki et yığını gelişinizi sezmiş gibi hızla şişti; kulakları sağır eden bir kükreme kopararak sendeleyip üzerinize yürüdü.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "95": {
+      "0": {
+        "text": "Zorlu bir savaşın ardından o dev kazanın önüne geldin… Burada son anı kristali süzülüyordu; sanki kaderin bir oyunu gibi tüm bunlar gözlerinin önüne serilmişti.",
+        "choices": {
+          "choice1": "1. Anıyı izle"
+        }
+      }
+    },
+    "96": {
+      "0": {
+        "text": "Anı sona erdiğinde sessizce Tayf'a baktın. Kazanın içinde hâlâ bir parça büyü gücü kalmıştı. Tayf hiçbir şey söylemeden ona doğru süzüldü; sanki çoktan bir karar vermişti.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      }
+    },
+    "97": {
+      "0": {
+        "text": "Çok geçmeden kazanın içinden koyu kızıl bir kılıç yükseldi. Zaten kasvetli olan sarayın önünde öylesine dikkat çekiyordu ki… Omzundaki karga \"gaak, gaak\" diye ötüp bu sorumluluğu üstlenmen için seni acele ettiriyordu.",
+        "choices": {
+          "choice1": "1. Kılıcı al"
+        }
+      }
+    },
+    "98": {
+      "0": {
+        "text": "Sarayın içine gerçekten adım attığında, kırmızı örtünün üzerinde başsız bir gövde dikiliyordu. Arkasındaki tahtta ise kötücül bir büyücü oturuyor, asasını savurarak bağırıp çağırıyordu.",
+        "choices": {
+          "choice1": "1. …",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Büyücünün kötücül iradesi krallığın her bir sakininin içine işlemişti. Sayısız ruhtan hiçbir silahın delemediği bir zırh dövmüştü; burayı kötülüğün diyarına dönüştürmek üzereydi.",
+        "choices": {
+          "choice1": "1. Kılıcı çek"
+        }
+      },
+      "2": {
+        "text": "Büyücü sana şaşkınlıkla baktı; kendi etkisi altındayken hangi adil ruhun kılıca dönüşmeye razı olabileceğini bir türlü aklı almıyordu. Başsız Kral'a sana saldırmasını emretti; ama sen kabzayı sımsıkı kavradın. Koyu kızıl kılıç göz kamaştıran bir ışık saçtı; ışık Kara Sis'i delip doğruca büyücüye ulaştı.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "3": {
+        "text": "Büyücünün gurur duyduğu o kötücül zırh büyük bir gürültüyle parçalandı; içinden taşan haksızlığa uğramış ruhlar bedenini kemirmeye başladı. Kara Sis'in korumasını yitiren Başsız Kral ise son çılgınlığına kapıldı…",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "99": {
+      "0": {
+        "text": "Nihayet, çetin bir savaşın ardından büyücü ve onun yaratığı alt edildi; haksızlığa uğramış ruhlar özgürlüğüne kavuştu ve hikâye sona yaklaştı…",
+        "choices": {
+          "choice1": "1. Hikâyeyi bitir",
+          "choice2": "2. Uzaklaş"
+        }
+      }
+    },
+    "100": {
+      "0": {
+        "text": "Kısa bir sersemliğin ardından bedeninin gevşeyip yere yığıldığını hissettin; ama altında aşina olduğun yatak odası döşemesi değil, seni kendine doğru çekip tutan gizemli bir sıvı vardı. Miden altüst olduktan sonra önündeki manzaraya yabancılık ve korkuyla baktın.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "1": {
+        "text": "O iblisin dediği gibi, aynanın içinde bir sır gizliydi. İblisin sözünü ettiği \"o\"nun kim olabileceğini düşünmeden edemedin. Bunu düşünürken zihninden ne olduğunu seçemediğin tuhaf düşünceler geçti; bu seni tıpkı romanlarda çıldıran insanlar gibi allak bullak etti.",
+        "choices": {
+          "choice1": "1. Kaynağını belirle"
+        }
+      },
+      "2": {
+        "text": "…Onları ayırt edemiyorsun. Geçen günlerde evini \"Gensokyo\" denen bu yere taşıdığından beri tuhaflıklar ardı ardına yaşanıyor. Birinin bunda parmağı mı var? Bilmiyorsun; bu konuları bugüne dek hiç kimseyle konuşmadın.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "101": {
+      "0": {
+        "text": "Bu yeri keşfetmeyi denedin. Önünde bir kamp belirdi; kamp ateşinin yanında terk edilmiş bir Nekomata el kuklası bile yatıyordu.",
+        "choices": {
+          "choice1": "1. Kampa yaklaş"
+        }
+      },
+      "1": {
+        "text": "Kampa yaklaştığında Nekomata el kuklası gıcırdayarak ses çıkardı; üzerindeki \"Dalga\" yazılı künye çın çın sallandı… Bir oyuncak kuklanın neden ses çıkarabildiğini anlamıyorsun ama sana karşı kötü bir niyeti yok gibi; hatta yoldaşın olmak için güçlü bir istek gösteriyor.",
+        "choices": {
+          "choice1": "1. Kuklayı yanına al"
+        }
+      }
+    },
+    "102": {
+      "0": {
+        "text": "Bu uçsuz bucaksız sazlıktan geçmeye çalıştığında, ileriden ürpertici bir varlık yükseldi — belki de yüreğinde korktuğun o belirsiz şey. Tuhaf bir histi; zihnini toplayıp onu tanımaya ya da alt etmeye çalıştın ama o bir kara sis yığını gibiydi: Düşüncelerini ne zaman odaklarsan şekli dağılıp gidiyordu…",
+        "choices": {
+          "choice1": "1. Var gücünle düşün"
+        }
+      },
+      "1": {
+        "text": "Tüm benliğinle düşünmeye çalıştın; önündeki Kara Sis de tıpkı düşüncelerin gibi bükülüp kıvrılıyordu. Ondan mı korkuyorsun? Hayır… belki de yalnızca \"denemenin\" bile yenilgi olmasından, ya da \"korkunun\" kendisinden korkuyorsun. Kara Sis'in alaycı kahkahasını duyar gibisin; şu an kendini onun suç ortağı gibi, sazlığın içindeki o kişiye saldırırken hissediyorsun…",
+        "choices": {
+          "choice1": "1. Düşünmeye devam et"
+        }
+      },
+      "2": {
+        "text": "Düşüncelerin sıçrarken zihninde incecik izler fark ettin. Kara Sis, koca ve bulanık bir gölgenin arkasına saklanıp seninle alay ediyormuş gibiydi; sanki aralarında binbir türlü bağ uzanıyordu… Aklının içindekilerin gözünün önünde nasıl belirebildiğini bilmiyorsun ama buranın hiç sıradan olmadığından eminsin.",
+        "choices": {
+          "choice1": "1. Denemeye devam et"
+        }
+      },
+      "3": {
+        "text": "Birer birer… Kara Sis'in alaylarını görmezden gelerek o dev gölgeyle arasındaki bağları koparmaya çalıştın. Buna senin mi yoksa başkalarının mı göz yumduğunu bilmiyordun ama Kara Sis'in bu şekilde beslenerek kurduğu bağlar şaşırtıcı derecede sağlamdı… Uzun bir çekişmenin ardından sonunda Kara Sis'in kaçış yolunu kestin; Kara Sis de boğuluyormuş gibi son saldırısını üzerine savurdu.",
+        "choices": {
+          "choice1": "1. Savaş"
+        }
+      }
+    },
+    "103": {
+      "0": {
+        "text": "Cılız bir ışık yayan devasa, buz gibi bir kristal. Daha önce buna benzer bir şey hiç görmedin; buranın çekirdeği gibi duruyor ama bundan emin olamıyorsun.",
+        "choices": {
+          "choice1": "1. Buradan ayrıl"
+        }
+      }
+    },
+    "104": {
+      "0": {
+        "text": "Önündeki iki taş sütunun ortasında özel oyuklar var. Buraya bir şey konulabileceğinden eminsin — belki de dışarıdaki o dev kristale benzer bir şey? O kristalden bir parça koparmayı denemiştin ama akıl almaz derecede sertti.",
+        "choices": {
+          "choice1": "1. Eşkenar dörtgen parçayı yerleştir",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "1": {
+        "text": "Eşkenar dörtgen parçayı bıraktığında sağdaki taş sütun sessizce aşağı indi; geriye yalnızca soldaki sütun kaldı.",
+        "choices": {
+          "choice1": "1. Kare parçayı yerleştir",
+          "choice2": "2. Uzaklaş"
+        }
+      },
+      "2": {
+        "text": "Diğer sütun da inince önünde Kara Sis'in içinde bir ev belirdi. Titreyip biçim değiştiriyordu: Bir an dev bir neon bina, bir an bir harabe yığını, bir an ormanın içinde bir kulübe… Neyse ki sana karşı pek bir düşmanlığı yok gibiydi.",
+        "choices": {
+          "choice1": "1. Eve gir"
+        }
+      }
+    },
+    "105": {
+      "0": {
+        "text": "Bir köy harabesi. Yıkıntılar sanki adımlarını bir yere doğru yönlendiriyordu… Kara Sis'in aksine burası sana düpedüz yabancı geliyordu.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "106": {
+      "0": {
+        "text": "Yol, yıpranmış ama henüz yıkılmamış bir evin önünde son buldu. Kapısı ardına kadar açıktı; havadaki düşünceler sanki seni içeri doğru itiyordu.",
+        "choices": {
+          "choice1": "1. Eve gir"
+        }
+      }
+    },
+    "107": {
+      "0": {
+        "text": "İçerisi sandığın kadar küçük değil ama alabildiğine boş. Saçılmış mobilyalar geçmiş bir şiddetin izlerini taşıyor. Çevreye göz gezdirdin; gitmeye değer tek yer yukarı çıkan merdiven gibi duruyor.",
+        "choices": {
+          "choice1": "1. Yukarı çık"
+        }
+      },
+      "1": {
+        "text": "Merdivenin önünde durduğunda bir küme kara sis yolunu kesti ve insan biçimine büründü: bir deri bir kemik bir kadın. Düşmanlık göstermiyordu ama bedeniyle yukarı çıkmana engel oluyordu.",
+        "choices": {
+          "choice1": "1. Konuşmayı dene"
+        }
+      },
+      "2": {
+        "text": "Kadın hiçbir tepki vermedi; ama hemen ardından yüzüne dehşet çöktü. Kara Sis karmakarışık biçimde yeniden toplandı ve sonunda kadın çıldırmış gibi seni evden kovmaya kalkıştı…",
+        "choices": {
+          "choice1": "1. Savaş"
+        }
+      }
+    },
+    "108": {
+      "0": {
+        "text": "Yukarı çıktın… ama burada hayal ettiğin gibi bir sır gizli değildi. Ortadaki tek bir yatağın dışında oda bomboştu.",
+        "choices": {
+          "choice1": "1. Gözlemle"
+        }
+      },
+      "1": {
+        "text": "Yatağın üzerinde eşkenar dörtgen bir kristal parçası ve aceleyle karalanmış bir mektup yatıyordu. Bir çocuğun annesinden özür dileyip babasını aramaya gitmek istediğini anlattığı satırlardı; anlaşılan anne, çocuğunun babasıyla aynı yoldan yürümesini hiç istemiyordu…",
+        "choices": {
+          "choice1": "1. Eşkenar dörtgen parçayı al"
+        }
+      }
+    },
+    "109": {
+      "0": {
+        "text": "Kuklanın rehberliğinde bir ormanın derinliklerine vardın… Hâlâ gıcırdayıp duruyordu ama yerden tuhaf bir his yayıldı; sanki bir şey seni ayaklarından tutup yerin derinliklerine doğru çekiyordu…",
+        "choices": {
+          "choice1": "1. Kurtulmaya çalış"
+        }
+      },
+      "1": {
+        "text": "Neyse ki zamanında davrandın ve ayaklarını çekip kurtarabildin. Çok geçmeden yerden kara çamura benzer yaratıklar birer birer yükseldi…",
+        "choices": {
+          "choice1": "1. Savaş"
+        }
+      }
+    },
+    "110": {
+      "0": {
+        "text": "Önünde tuhaf bir kulübe belirdi. Kukla seni içeri götürmeyi çok istiyordu ama garip olan şu ki etrafta kilidi açacak hiçbir yol — hiçbir anahtar ya da düzenek — görünmüyordu.",
+        "choices": {
+          "choice1": "1. Demir kapıyı incele"
+        }
+      },
+      "1": {
+        "text": "Kulübenin demir kapısı önünde donakaldın. Başından bir dönme geçti; sanki bir çelişkiyi andıran tuhaf bir his düşüncelerini tarıyordu. Az sonra demir kapı çıt çıkarmadan açılıverdi.",
+        "choices": {
+          "choice1": "1. Kulübeye gir"
+        }
+      }
+    },
+    "111": {
+      "0": {
+        "text": "Kulübenin içi sade düzenlenmiş. Köşede bir… su samuru mu gördün? Masanın başında oturmuş bir kitabın sayfalarını çeviriyor, masanın üstünde ise başka bir el kuklası duruyor… Şaşkınsın ama burada konuşabileceğin tek canlı o olsa gerek.",
+        "choices": {
+          "choice1": "1. Su samuruna sor"
+        }
+      },
+      "1": {
+        "text": "Su samuru sandalyeye yaslandı ve oturmanı işaret etti. Bu işler üç beş kelimeyle anlatılacak türden değildi.",
+        "choices": {
+          "choice1": "1. \"Sen kimsin?\""
+        }
+      },
+      "2": {
+        "text": "Su samuru şaşkınlıkla kendini gösterdi. Anlattığına göre bir dostuna verdiği sözü tutmak için çok uzun süredir burada bekliyormuş; senin mutlaka geleceğinden eminmiş… Bunu söylerken senin Nekomata el kuklana göz kırptı.",
+        "choices": {
+          "choice1": "1. \"Burası neresi?\""
+        }
+      },
+      "3": {
+        "text": "Su samuru gerinip kendi kendine konuşur gibi anlatmaya koyuldu: \"Araştırma açısından bakarsak… kuramsal olarak bu dünyaya giren bireyin etkisi illa var olmak zorunda değil ama geriye dönük varoluşa izin verilir; sonra bu dünyanın etkileme eğilimini nasıl tanımlayıp işleyeceğimiz meselesi gelir… Ha doğru, burası neresi mi dedin? Kesin konuşmak gerekirse, o günlüğün etkisi altındaki zihninin geçmiş İç İmparatorluğu. Gerçi şimdiki hâlinle anlamazsın; neyse, kısaca… düşüncelerin gibi say işte.\"",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "4": {
+        "text": "Su samuru hâlâ kendi kendine mırıldanıp duruyordu. Odada büyük bir ayna da durduğunu fark ettin; sanki görünmez bir büyü seni kendine çekiyormuş gibiydi. Düşüncelerinin içinde neden bir ayna olsun ki? Ya da bu oda? Birisi zihnine mi sızdı? Bunu düşünmek başını ağrıtmaya başladı…",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "5": {
+        "text": "Su samuru rahatsızlığını fark etti. \"Merak etme, araştırmaya göre buna sızma denemez… Daha çok… uyuyan bir sürüngen beynine fıkra anlatmak gibi? Her ne kadar…\" Sözünü bitiremeden kendi benzetmesine katıla katıla gülmeye başladı… Neden güldüğünü de dediğini de pek anlamadın ama anlaşılan bütün bunlarda kötü bir niyet yoktu…?",
+        "choices": {
+          "choice1": "1. Yardım istemeyi dene"
+        }
+      },
+      "6": {
+        "text": "Su samuru bir an düşündü. \"Kötü bir niyeti yok. Ama bunların dışında sana daha fazla yardım edemem. Daha fazlasını öğrenmek istiyorsan beni başka bir yerde bulman gerekecek… Ne demek istediğimi anladın mı? Oradaki malum kişi.\" Böyle deyip elini salladı, avucuna kare bir kristal parçası sıkıştırdı ve yine notlarına gömüldü.",
+        "choices": {
+          "choice1": "1. Kare parçayı al"
+        }
+      }
+    },
+    "112": {
+      "0": {
+        "text": "Seni kuşkuya düşüren o aynanın önüne döndün. Aynanın önünde o çok tanıdık yüz öylece duruyordu; kimi zaman sana yabancı geliyordu. Kaşının seğirdiğini sandın, kendi kaşını kaldırmayı denedin. Evet, ters giden bir şey yoktu. Ayna yalnızca aynadır; başka ne olabilir ki?",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "1": {
+        "text": "…Öylece duruyordu; kâh yüzünü yokluyor, kâh bedenini çeviriyordu. Bunu neden yaptığını kendisi de bilmiyordu; sanki bir şey ona öyle yapmasını emrediyordu — belki de önceden bu aynanın sıradan olmadığını düşündüğündendi. Ne kadar geçti, yedi sekiz dakika mı? Yoksa otuz dakika mı? Bilinmez. Doğrusu, kendisine biraz yabancılaşmaya başlamıştı; sanki… üçüncü bir kişinin gözünden, aynanın önünde duran bir kızı izliyormuş gibi.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "2": {
+        "text": "Dalgınlık içinde, aynada tanıdık bir iblis suretinin belirdiğini gördü. İblis kısaca bir şeyler söyledi; o kız ise önce öfkelendi, sonra şaşırdı, en sonunda korku içinde kaçıp gitti.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "3": {
+        "text": "Bu akıl almaz bir şeydi. Gözlerini kırptı; sanki zaman geri akmış gibi kız yeniden dalgın dalgın aynanın önünde dikiliyordu. Bu kez aynanın içinde kızıl bir suret belirdi. Bunun ne olduğunu çok iyi biliyordu; ve odasının aslında bir bodrumu olmadığını da çok iyi biliyordu.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "4": {
+        "text": "Derin bir nefes alıp gözlerini yeniden açtı. Kızın aynaya tutunduğunu, aynanın öteki tarafında ise mavi bir suretin bağlandığını gördü. Bunları yavaş yavaş kavramaya başlamıştı ama içine kuşkular düştü: Bu güç gerçekten sandığı gibi miydi? Peki ya amacı neydi?",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "5": {
+        "text": "Kendini hazırlayıp bir kez daha bakmak istedi. Gözlerini açtı ama ne kızı gördü ne de aynayı; karşısında yalnızca mor bir suret vardı. Suret ona bir şeyler söylemek için çaresizce tutunuyordu — onu yutacakmış gibi bir çılgınlıkla… Bulanık bakışlarının arasından, kendisinin yatakta sıçrayıp sersemce doğrulduğunu gördü.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "6": {
+        "text": "Uzun bir süre sonra… gözlerini açtın. Bu boş kulübede şaşkın şaşkın dikiliyordun; önünde yalnızca kafanı karıştıran o ayna vardı. Odadaki su samuru da çoktan gitmişti… Belki de gidip onu aramalısın?",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "113": {
+      "0": {
+        "text": "Kara Sis'in içindeki eve adım attığında sis kendiliğinden biçim kazandı: bir an babasını özleyen bir çocuk, bir sonraki an kendini kanıtlamış bir gökbilimciydi. Sana karşı içgüdüsel bir düşmanlık yayıyordu…",
+        "choices": {
+          "choice1": "1. Savaş"
+        }
+      }
+    },
+    "114": {
+      "0": {
+        "text": "Önündeki masada eski bir… gramofon duruyor; dışarıdaki dünyadayken evde duranlara benziyor. Eski görünse de tanıdığın türde bir gramofon gibi değil…",
+        "choices": {
+          "choice1": "1. İncele"
+        }
+      },
+      "1": {
+        "text": "Gramofon bu boş mekânda cızırdayarak çalışmaya başladı; hemen kapattın. Doğrusu kimsenin bunu fark etmemiş olmasına sevinmelisin… Masanın bir kenarında bir kutu ve… bir not mu duruyor?",
+        "choices": {
+          "choice1": "1. Notu oku"
+        }
+      },
+      "2": {
+        "text": "\"Muggle, albümlerine iyi sahip çık.\" …Su samurunun yakın bir dostundan kalmış gibi duruyor. Dikkat çeken şey ise içinde gözüne tanıdık gelen bir işaret bulman…",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "3": {
+        "text": "Bir el izi. Aldığın o gizemli paketin üzerindekiyle birebir aynı. Ne tuhaf; bu da \"o\"nun gücü mü? Bilmene imkân yok. Ama en azından şimdilik bu albümleri alıp dinleyebileceğinden eminsin.",
+        "choices": {
+          "choice1": "1. Onayla"
+        }
+      }
+    },
+    "115": {
+      "0": {
+        "text": "Birinci sayfa. Günlüğün sahibi bir periymiş gibi görünüyor; kendi gündelik işlerini not etmiş. Savaşın ortasında bir \"malikâneye\" hizmetçi olarak başvurmuş.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "\"Malikâne\"nin sahibi ne kadar gizemli olsa da işi yine de almış — savaş zamanında akıl alacak iş değil. Ne var ki görevi, çok içine kapanık olduğu söylenen bir çocuğa bakmakmış; üstesinden gelebilmeyi umuyordu…",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "116": {
+      "0": {
+        "text": "Gerçekten de son derece içine kapanık bir çocukmuş. \"Malikânenin\" sahibi pek de büyük görünmese bile her zaman yetişkin gibi kasıla kasıla davranıyormuş.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Çok şey denediğini ama çocuğun hep sessiz kaldığını, kimi zaman yalnızca kaçamak bakışlarla ve baş sallamayla anlaştığını yazmış… Bunlar bir çocukta olması gereken şeyler değilmiş.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "2": {
+        "text": "Bazen çocuğun ablası geldiğinde çocuğun yüzünde bir gülümseme görebiliyormuş; bunun kasıtlı olup olmadığından bile şüphe etmiş ama malikânenin \"sahibi\" işinin yalnızca çocuğun gündelik bakımını üstlenmek olduğunu söylemiş…",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "117": {
+      "0": {
+        "text": "Nihayet uzun, çok uzun denemelerin ardından çocuğun dokuma işlerine ilgi duyduğunu fark etmiş; gerçi ortaya hep tuhaf, birbirine dolanmış oyuncaklar çıkarıyormuş.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Ama çocuğu hiç bu kadar mutlu görmemiş. Kendi el becerisi pek parlak sayılmasa da eskiden yaptığı gündelik el işleri bir çocuğa eşlik etmeye yetiyormuş. En azından çocuğun böyle sürüp gitmesini istemiyormuş.",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "118": {
+      "0": {
+        "text": "Ne kadar zaman geçtiğini bilmeden, çocuğun dışarı çıkmaya karşı tuhaf bir korku duyduğunu fark etmiş. Çocuk kapıdan bir adım atmaktansa bütün gün odada onunla oyuncak örmeyi yeğliyormuş…",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Çocuğu kimin bu hâle getirdiğine akıl erdiremiyormuş ama bunu değiştirmek için bir şeyler yapmak istiyormuş. Ne tesadüf ki son zamanlarda çocuk onun getirdiği hikâye kitaplarına ilgi duymaya başlamış; gerçi… kendisi hep ağır, anlaşılması güç romanlar okurmuş.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "2": {
+        "text": "Çocuğun hikâye kitaplarındaki dünyalara bu denli kapılacağını hiç beklemiyormuş. Başta hevesi çabuk söner sanmış ama çocuk kendi hikâyelerini yazmaya bile kalkışmış. Gerçi yazdıkları epey çocukça geliyormuş ona.",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "119": {
+      "0": {
+        "text": "Tehlike sonunda buraya da sıçramış. Dışarıdaki avcılar \"malikâneye\" dalmış; ancak o gün buradakilerin sıradan olmadığını anlamış. Meğer burada bir vampir ailesi yaşıyormuş; hep hissettiği o tuhaflığın sebebi buymuş demek…",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Ama ne önemi vardı ki? Ne zamandan beri bilinmez, bu çocuğa güzelce bakmak istemeye başlamıştı. En azından geleceği biraz daha iyi olsun istiyordu — en azından eskisinden iyi.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "2": {
+        "text": "Avcılar gümüş kılıçlar, ateşli tüfekler ve haçlarla \"malikâneye\" dalınca her yanı kan kokusu sarmış. Odalara girip aynaları paramparça etmişler; o da saldırılarına siper olmuş, sonunda baş hizmetçi ile bir büyücü yardıma yetişene dek direnmiş…",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "120": {
+      "0": {
+        "text": "Saldırıda ölümcül yaralar almış; belki de pek zamanı kalmamış. Çocuğun bu manzarayı görmesini istememiş; yalnızca çok uzaklara gittiğini bilmesini arzulamış.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Biraz sonra mı, yoksa yarın mı? Dostları cesedini bulacakmış ama bunun artık önemi yokmuş. Çocuğun kapıdan çıkıp bu soğuk bedeni görmeyeceğini biliyormuş; şimdi tek istediği birkaç son söz karalamakmış.",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "121": {
+      "0": {
+        "text": "Günlüğün son sayfasındaki vasiyet… Hizmetçi çocukluğundan beri dünyada başıboş dolaşmış; hiçbir şey düşünmemiş, hiçbir şey arzulamamış.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Ama bu \"işi\" bulduğundan beri, tıpkı kendisi gibi bir şeylerden yoksun bir çocuk görmüş — yine de kendisinde olmayan bir şeye sahipmiş o çocuk. Daha önce hiç bu kadar acı çekmemiş.",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "122": {
+      "0": {
+        "text": "…Kurtuluş denilen şeye gücü yetmese bile, en azından bütünüyle bir eklentiye, çevrenin şiddeti altında kalmış boş bir kabuğa dönüşmemeyi istemiş.",
+        "choices": {
+          "choice1": "1. Sonraki sayfa"
+        }
+      },
+      "1": {
+        "text": "Ama artık elinden gelmiyormuş. Bu son kaydı düşmüş ki belki birileri görür — görürse lütfen ona yardım etsin diye. En azından ruhu hâlâ yaşamaya devam ediyor.",
+        "choices": {
+          "choice1": "1. Sonraki bölüm"
+        }
+      }
+    },
+    "123": {
+      "0": {
+        "text": "Buraya ulaştın; bu günlüğün altına gömülmüş ruhu hissettin. En azından bu çocuğa yardım etmek istiyorsun.",
+        "choices": {
+          "choice1": "1. İncele"
+        }
+      },
+      "1": {
+        "text": "Belki o geçmiştekileri artık hatırlayamıyordur ama sen nasıl unutabilirsin ki? Bir zamanların o yün yumağı, tıpkı çocuğun geçmişi gibi, bu günlük misali yaşamla donatılmıştı.",
+        "choices": {
+          "choice1": "1. Yün yumağını al"
+        }
+      }
+    },
+    "124": {
+      "0": {
+        "text": "Karşında kibirli bir vampir hükümdarı duruyor. Tahtının üzerinde, hikâyelerin içinde bile heybet saçıyor.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "Yaklaşmayı denedin ama sana yine küçümseyerek bakıyordu; neden geldiğini biliyor gibiydi.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "125": {
+      "0": {
+        "text": "Ferah bir yaz gecesi; bu histen hoşlanmayacak pek kimse yoktur herhâlde. Ama Kızıl Şeytan Konağı'nda alışık olduğun o hava yoktu — daha doğrusu, öteki vampir kızın varlığı hiç hissedilmiyordu… Kahramanımız başını iki yana salladı; o aptal ablasının ne işler çevirdiğine kafa yormaya hiç niyeti yoktu. Böylesine güzel bir gecede yapacak bir şeyler aramamak yazık olurdu.",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Kız gönlünce hoplaya zıplaya dolaştı. Bugün şaşırtıcı biçimde önüne çıkıp onu durduran olmadı; baş hizmetçi bir sebeple evde değil gibiydi, konaktaki Peri Hizmetçiler de olağan dışı biçimde erken yatıp uyumuşlardı. Çok geçmeden kız yüksek kulenin penceresinde durdu; bir vampirin keskin görüşüyle göğün ucundaki tuhaflığı neredeyse anında fark etti.",
+        "choices": {
+          "choice1": "1. Aya bak"
+        }
+      },
+      "2": {
+        "text": "Altın sarısı bir dolunay; gerçek olsaydı böylesine güzel bir ayı kimse yadırgamazdı. Vampir kız bundan kaygılanmadı; hatta o sahte ayın kimin eseri olduğunu merak bile etti. Doğrusunu söylemek gerekirse, yaşanan o olaylardan sonra kızın merakı yeniden gün yüzüne çıkmıştı. Koşarak odasına döndü; keşfetme merakını kimse engelleyemezdi — hele en büyük engel olan ablası evde yokken.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "3": {
+        "text": "Kızın yatak odası eskisinden çok daha güzelleşmişti ama… asıl mesele bu değil. Yola çıkarken kim oturup süs püs seyreder ki? Baksana, kız yanına ne alacağını düşünüyor; ne de olsa yolda karşısına çıkacak güçlükler az olmayacak.",
+        "choices": {
+          "choice1": "1. Altın Kesesi (Başlangıç destesi, Altın ×50)",
+          "choice2": "2. Büyü Özü (Başlangıç destesi, Kristal ×4)"
+        }
+      }
+    },
+    "126": {
+      "0": {
+        "text": "Alışılmadık derecede sessiz bir gece… O olaylardan beri vampir kızın dışarı çıkma yasağı eskisi kadar katı değildi; neredeyse her gece bambaşka bir \"misafir\" gelip onu \"rahatsız\" ediyordu. Bugün gibi sessiz bir gece pek ender görülürdü.",
+        "choices": {
+          "choice1": "1. Dışarı çıkıp dolaş"
+        }
+      },
+      "1": {
+        "text": "Tahmin ettiği gibi koridorda önüne çıkıp onu durduran tek kişi yoktu; baş hizmetçi de öteki vampir kız da ortalıkta görünmüyordu… Bu pek tuhaftı. Peki kız nereye gitmeliydi? İçindeki küçük iblis onu adım adım meraka itiyordu — kurallar çiğnenmek için vardır, değil mi?",
+        "choices": {
+          "choice1": "1. Araştır"
+        }
+      },
+      "2": {
+        "text": "Biraz araştırdıktan sonra kız dikkatini ufuktaki dolunaya çevirdi… Aşağıdaki köyde yaşayan insanlar için bu güzel ve göz alıcı bir ay olabilirdi ama vampir kızın keskin kavrayışı karşısında incecik bir kâğıt parçası kadar saydamdı; ardındaki dolap da gölgeler de zaten kendiliğinden ortaya çıkıyordu.",
+        "choices": {
+          "choice1": "1. Hazırlık yap"
+        }
+      },
+      "3": {
+        "text": "Kız düşündü: yolda mutlaka epey sorun çıkacaktı; belki kimilerini ortadan kaldırmak, kimilerini de çözmek gerekecekti. Ne olursa olsun, önünde birkaç seçenek duruyordu.",
+        "choices": {
+          "choice1": "1. Kızıl Tılsım (Başlangıç destesi + Kızıl Tılsım)",
+          "choice2": "2. Kızıl Kolye (Başlangıç destesi, Kan Ek Paketi ×1)"
+        }
+      }
+    },
+    "127": {
+      "0": {
+        "text": "Yıllar sonra, sessiz ve sıkıcı gecelerin birinde, vampir kız Nekomata bebeğiyle birlikte bambu ormanının derinliklerine doğru yürüdüğü o uzak geceyi mutlaka hatırlayacaktı…",
+        "choices": {
+          "choice1": "1. Devam et"
+        }
+      },
+      "1": {
+        "text": "Vampir kız uzaktaki yuvarlak aya baktı; bugün gerçekten tuhaf bir gündü, şatoda hep rastlanan yüzlerin hepsi ortadan kaybolmuştu. Eskiden olsa koridorlarda böyle amaçsız dolaştığında ya çoktan odasına kovalanır ya da birisiyle kavgaya tutuşurdu.",
+        "choices": {
+          "choice1": "1. \"Dolunay\"a uzun uzun bak"
+        }
+      },
+      "2": {
+        "text": "Dağ sırtlarının arasında bir dolunay asılıydı. İnsanların gözünü kandırabilirdi belki ama bizim vampir kızımız için çocuk oyuncağından ibaretti. Merakı kabardı; üstelik can sıkıcı engellerin hepsi ortadan kaybolduğuna göre, geriye yalnızca maceramız için yanımıza ne alacağımız kalmıştı…",
+        "choices": {
+          "choice1": "1. Nekomata Bebeği (Başlangıç destesi, Zar Ek Kart Paketi ×1)",
+          "choice2": "2. Nekomata El Kuklası (Başlangıç destesi, Yoldaş: El Kuklası ×1)"
+        }
+      }
+    },
+    "128": {
+      "0": {
+        "text": "Güneş batınca kız eline günlüğünü alıp yazmaya oturdu. Bu günlüğün bu kadar kalın olduğunu hiç hatırlamıyordu; sayfaların arasından sanki bir hizmetçinin sesi bile çağırıyordu… Günler öylesine sıradandı ki; ablasının başlattığı o Kızıl Sis'ten bu yana yaşanan ilginç olaylar bir elin parmaklarını geçmiyordu…",
+        "choices": {
+          "choice1": "1. Dışarı çıkıp gezin"
+        }
+      },
+      "1": {
+        "text": "Şatonun içine berrak ay ışığı dökülüyordu; bu gece her zamankinden farklıydı. Günlüğü kucaklayıp dolaşan kız, kimsenin onu odasına kovalamaya gelmemesine ve o can sıkıcı ablasının nasihat vermemesine epey şaşırdı…",
+        "choices": {
+          "choice1": "1. Araştır"
+        }
+      },
+      "2": {
+        "text": "Uzun uzun aradıktan sonra sorunun kaynağını yükselen dolunayda saptadı; bunun birilerinin mahareti olduğu besbelliydi. Kızın merakına günlüğün kısık çağrısı da karışınca yerinde duramaz oldu. Nihayet günlüğüne yeni bir hikâye ekleyebilecekti…",
+        "choices": {
+          "choice1": "1. Günlüğü yanına al (Başlangıç destesi, Kristal ×3)",
+          "choice2": "2. Kayıt Defterini yanına al (Başlangıç destesi, Çağrı Ek Kart Paketi ×1)"
+        }
+      }
+    },
+    "129": {
+      "0": {
+        "text": "Kız ormanın derinliklerine indikçe etraf iyice loşlaştı… Neyse ki vampir kız bunlara hiç aldırmazdı; tam önünde dev ve gülünç bir youkai şemsiyesi fark etti…",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "\"Bööö!!!\" Şemsiyenin arkasından \"korkunç\" bir mavi saçlı kız fırlayıverdi… İnsanlar için yeterince ürkütücü olabilirdi belki ama bizim vampir kızımız mı…? Mahcup mahcup başını kaşıyordu.",
+        "choices": {
+          "choice1": "1. Sor?"
+        }
+      },
+      "2": {
+        "text": "Mavi saçlı kız hayal kırıklığıyla başını salladı; bu gece böyle hiç korkmayan kaç kişiyle karşılaştığını sayamıyordu bile… Konuşurken arkasından birkaç eşya çıkardı: elinde parlak şeyler varsa seninle takas etmeye razıymış!",
+        "choices": {
+          "choice1": "1. Dükkâna göz at"
+        }
+      }
+    },
+    "130": {
+      "0": {
+        "text": "Kızın ayakları dökülmüş yapraklara bastıkça ince hışırtılar yükseldi. Ormanın derinliklerine indikçe ay ışığı seyrekleşti; ağaçlar canlanmış gibi türlü biçimlerde gölgeler düşürüyordu… Yine de bizim vampir kızımız bunlardan korkmazdı — gecenin gözdesi zaten kendisiydi.",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Çevredeki karanlıkta bir… tuhaflık olduğunu fark etti. Bu sıradan ağaç gölgesi değildi; neredeyse elle dokunulabilecek kadar yoğun bir karanlıktı. Canlıymış gibi ağır ağır kıpırdanıyor, etraftaki ışığı azar azar yutuyordu.",
+        "choices": {
+          "choice1": "1. Karanlığı incele"
+        }
+      },
+      "2": {
+        "text": "\"Uvaa—\" Karanlığın içinden yumuşacık, telaşlı bir ses yükseldi. \"Y-yakalandım…!\" O koyu gölgenin tam ortasında sarışın küçük bir kız ne yapacağını bilemez hâlde havada süzülüyordu. Çevresini saran zifiri sis, üzerine bol gelen bir palto gibi etraftaki ağaç gölgelerini bile içine çekiyordu.",
+        "choices": {
+          "choice1": "1. Dinle"
+        }
+      },
+      "3": {
+        "text": "\"Şey… bir saniye bekler misin! Şu an bunu kapatamıyorum…\" Kız telaşla dönüp durdu. \"Hayır, dur, sen youkai misin? Yoksa insan mı? İnsansan seni yemem gerekir… ah ama öğretmen rastgele her şeyi yeme demişti… Ne yapacağım, ne yapacağım…\" Karman çorman düşünceleri yüzünden kara sis de kabardı; birkaç gölge kıvrılarak vampir kıza doğru uzandı.",
+        "choices": {
+          "choice1": "1. Kıza yardım et"
+        }
+      },
+      "4": {
+        "text": "Kız elini ayağını dolaştırıp gücünü geri toplamaya çalıştı ama kara sis büsbütün koyulaştı. Çevresi seçilmez oldu; yalnızca bir şeylerin yaklaştığı hissediliyordu. Anlaşılan savaşmadan anlaşamayacaklardı.",
+        "choices": {
+          "choice1": "1. Seçkin savaşa hazırlan"
+        }
+      }
+    },
+    "131": {
+      "0": {
+        "text": "Vampir kızın kulak uçları hafifçe titredi; bilirsin, bir vampirin işitmesi insanlarınkinden çok daha keskindir… Uzaklardan belli belirsiz bir yankı geliyordu — rüzgâr sesi değil, gece kuşu çığlığı da değil.",
+        "choices": {
+          "choice1": "1. Kulak ver"
+        }
+      },
+      "1": {
+        "text": "Loşluktan dalga dalga bir şarkı yükseldi; ormanda dolaşarak vadideki yankı gibi kat kat büyüyordu… Anlaşılan sahibi vampir kıza doğru yaklaşıyordu.",
+        "choices": {
+          "choice1": "1. Bekle"
+        }
+      },
+      "2": {
+        "text": "Ses ormanda gittikçe büyüdü, sonunda bir ses dalgası olup vampir kızın yüzüne çarptı. Kız birkaç adım geri savruldu, saçları darmadağın oldu… \"Nasıl ama!!! 'Şarkım' süper, değil mi!\" Karanlığın içinden yeşil saçlı bir kız çıktı; gözleri beklentiyle parlıyordu, az önceki saldırganlığının zerrece farkında değildi.\nDağılan saçlarını düzelten vampir kızın yüzündeki şaşkınlık yavaş yavaş… bir şeyleri denemeye can atan bir heyecana dönüştü.",
+        "choices": {
+          "choice1": "1. Seçkin savaşa hazırlan"
+        }
+      }
+    },
+    "132": {
+      "0": {
+        "text": "Kız büyük bir ağaç kütüğü bulup oturdu. Gece rüzgârı ağaçların arasından esiyor; otların nemini ve belli belirsiz böcek seslerini getiriyordu.",
+        "choices": {
+          "choice1": "1. Etrafına bakın"
+        }
+      },
+      "1": {
+        "text": "Ortalık çok sessizdi — daha doğrusu, \"youkailerin hepsi saklanmış\" türünden bir sessizlikti. Kız gözlerini kıstı; vampir gece görüşü sayesinde ağaç gövdelerindeki sığ pençe izlerini, bir şeyin ezdiği yaprakları ve uzaklarda bir görünüp bir kaybolan küçük kızıl noktaları seçti.\nBirileri onu izliyordu — hem de birden fazla kişi. Ama o bakışlarda düşmanlık değil, yalnızca merak vardı.",
+        "choices": {
+          "choice1": "1. Dinlen (Tüm takım %30 Can iyileşir, rastgele bir yoldaş kazan)",
+          "choice2": "2. Eşya ara (Rastgele 1 Nadir Küçük Kart Paketi ve rastgele bir yoldaş kazan)",
+          "choice3": "3. Gözlerini kapatıp dinlen (Çekirdek ×2 ve rastgele bir yoldaş kazan)",
+          "campfireReturn": "4. Yakılan kartları geri al (Yakılan kartları geri getir, rastgele bir yoldaş kazan)"
+        }
+      }
+    },
+    "133": {
+      "0": {
+        "text": "Ormandaki ışık birden karardı; zifiri bir karanlık değil, sanki biri gözlerinin önüne ince bir tül örtmüş gibiydi — her şey yerli yerindeydi ama net seçilmiyordu.",
+        "choices": {
+          "choice1": "1. Tetikte ol"
+        }
+      },
+      "1": {
+        "text": "Ağaç tepelerinden neşeli bir şarkı süzüldü. Vampir kız başını kaldırdı; ay ışığına karşı dalda oturan bir silueti hayal meyal seçti. \"Endişelenme, sana zarar vermek istemiyorum.\" Siluet daldan yere atladı; vampir kız nihayet yüzünü net gördü. Kısa pembe saçlar, kızıl gözler ve sırtında bir çift kuş kanadı…",
+        "choices": {
+          "choice2": "1. Konuşmayı dene"
+        }
+      },
+      "2": {
+        "text": "\"Sen de kimsin!? Nasıl oluyor da az önce geçen ikisinin kokusunu taşıyorsun… O hâlde seni geçiremem, başıma bela almak istemiyorum.\"\nBoğazını temizledi, derin bir nefes aldı.\n\"Bu yüzden — lütfen geri dön!\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "134": {
+      "0": {
+        "text": "Kız bir çalılığı araladığında birden iliklerine işleyen bir soğuk hissetti; ayaklarının altındaki yaprakları da ince bir kırağı örtmüştü…",
+        "choices": {
+          "choice1": "1. Çevreye göz at"
+        }
+      },
+      "1": {
+        "text": "Vampir kız başını kaldırdı; karanlık bir siluet bacağını bacağının üstüne atmış dalda oturuyordu. Buz kristali kanatlar, mavi elbise — tanıdık geldi. Evin yakınlarında gürültü çıkaran o küçük peri değil miydi bu?",
+        "choices": {
+          "choice1": "1. Konuşmayı dene"
+        }
+      },
+      "2": {
+        "text": "\"İyi dinle! En güçlü benim — Yüce Cirno! Kırmızı Tapınak Rahibesi beni bu ormanın büyük generali ilan etti! Geçmek istiyorsan önce beni yenmelisin!\"",
+        "choices": {
+          "choice1": "1. Karşındakini süz"
+        }
+      },
+      "3": {
+        "text": "Vampir kız böbürlenen perileri çok görmüştü ama bu kadar kendinden emin olanına ilk kez rastlıyordu… Kızın tepkisizliğini gören peri yanaklarını daha da şişirdi, çevredeki hava birkaç derece daha soğudu. Anlaşılan dövüşmekten kaçış yoktu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "135": {
+      "0": {
+        "text": "Vampir kız adımlarını durdurdu; yorulduğundan ya da yolunu şaşırdığından değil, etrafta fazla böcek olduğundan…\nBu sıradan bir kalabalık değildi. Göğü ve yeri örtecek, ay ışığını bile kapatacak kadar yoğun bir sürüydü; ateş böcekleri dalların arasında uçuşarak bütün ormanı bir aydınlatıp bir karartıyordu…",
+        "choices": {
+          "choice1": "1. Kaynağını ara"
+        }
+      },
+      "1": {
+        "text": "Ateş böceği sürüsünün tam ortasında bir kız duruyordu: yeşil saçlar, antenler, yeşil gözler… Genç kızdan çok kibirli bir çocuğa benziyordu. Baksana, ellerini beline dayamış, \"böceklerin kralı\" diye bağırıp duruyordu…",
+        "choices": {
+          "choice1": "1. Konuşmayı dene"
+        }
+      },
+      "2": {
+        "text": "Karşısındakinin yine bir vampir olduğunu fark edince kız öfkeyle kendi kendine mırıldandı; ayaklarını yere vurup kollarını sallayarak siz vampirlere gününüzü göstereceğini bağıra çağıra ilan etti.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "136": {
+      "0": {
+        "text": "Kız bir ağaçlığın arasından geçerken önden birden kısık bir ağlama sesi geldiğini duydu. Küçücük bir peri bir ağaç köküne çömelmiş, dizlerini kucaklamış, kanatlarını sarkıtmış; pek zavallı görünüyordu…",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "\"Ühü… eve dönemiyorum… Her yer ağaç dolu, hepsi birbirinin aynısı…\" Yaşlı gözlerle başını kaldırıp kıza baktı. \"B-beni geri götürür müsün?\"",
+        "choices": {
+          "choice1": "1. Yol göster"
+        }
+      },
+      "2": {
+        "text": "Vampir kız biraz düşündü; ormanı kendisi de pek iyi bilmiyordu. Ama bu ufaklığı tek başına ağlamaya bırakmaktan iyiydi.",
+        "choices": {
+          "choice1": "1. Onu yanına al (Yoldaş: \"Küçük Peri\")",
+          "choice2": "2. Yön göster, kendi uçsun (Altın ×12 + Kristal ×1)"
+        }
+      }
+    },
+    "137": {
+      "0": {
+        "text": "Yerdeki mantarlar kızın dikkatini çekti — bir iki tane değil, eksiksiz ve yuvarlak bir mantar halkası. Mantarlar hafifçe parıldıyor, karanlığın içinde gizemli bir ayini andırıyordu.",
+        "choices": {
+          "choice1": "1. Gözlemle"
+        }
+      },
+      "1": {
+        "text": "Söylentiye göre mantar halkaları perilerin dans ettiği yerlerdir. Yanlışlıkla içine giren yönünü yitirebilir — ya da beklenmedik bir armağan kazanabilir.",
+        "choices": {
+          "choice1": "1. İçine girip dene (Tüm takım 5 Can kaybeder, rastgele 1 Sıradan Kart Paketi)",
+          "choice2": "2. Mantarı ye! (Flan 6 Maks. Can kaybeder, savaş başında 1 Enerji kazanır)",
+          "choice3": "3. Etrafından dolan"
+        }
+      }
+    },
+    "138": {
+      "0": {
+        "text": "Hışır hışır — çalıların arasından bir şey kıza dik dik bakıyordu.",
+        "choices": {
+          "choice1": "1. Adımlarını durdur"
+        }
+      },
+      "1": {
+        "text": "Ağacın arkasından tüylü, kocaman bir youkai başını uzattı: dev bir Tüy Yumağı! Gözlerinde aç bir parıltı vardı; önce kıza, sonra kızın arkasına bakıp üzerine atlayıp atlamamakta kararsız kalıyordu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "139": {
+      "0": {
+        "text": "Kızın gözlerinin önünde nokta nokta ateş böceği ışıkları parlıyordu; dokunulabilecek kadar yakın yıldız ışığı gibiydi; vampir kız ister istemez adımlarını durdurup bir anlığına duraksadı.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "1": {
+        "text": "Ateş böceğinin ışığı kızın avucuna kondu; serin serindi, parmaklarının arasından su gibi kayıyordu. Gece rüzgârı hafifti, böcek sesleri dingindi; her şey tam kararındaydı.",
+        "choices": {
+          "choice1": "1. Işığı hisset (Tüm takım %20 Can iyileşir)",
+          "choice2": "2. Bir ateş böceği al (\"Ateş Böceği Küçük Kart Paketi\")"
+        }
+      }
+    },
+    "140": {
+      "0": {
+        "text": "Vampir kız yumuşak bir şeye bastı. Eğilip bakınca küçük bir yaban meyvesi yığını gördü: morumsu kırmızı, dolgun ve yuvarlak, üzerlerinde hâlâ çiy damlaları parlıyordu. Yanına da sanki biri bilerek koymuş gibi geniş bir yaprak bırakılmıştı.",
+        "choices": {
+          "choice1": "1. Çevreye bak"
+        }
+      },
+      "1": {
+        "text": "Kimse yoktu. Her yanda yalnızca ağaç tepelerinden esen rüzgârın sesi duyuluyordu.",
+        "choices": {
+          "choice1": "1. Hepsini ye (Tüm takım 10 Can iyileşir)",
+          "choice2": "2. Birazını sakla (Sonraki 3 savaşın başında tüm takım 4 Can iyileşir)",
+          "choice3": "3. Birazını yanına al (\"Yaban Meyvesi Kart Paketi\" ×1)"
+        }
+      }
+    },
+    "141": {
+      "0": {
+        "text": "Vampir kız bir şeye takılıp sendeledi. Bu bir oyuncak bebekti: elbisesi kir içindeydi, saçları karmakarışıktı, bir gözünün düğmesi düşmüş, içindeki pamuk dışarı taşmıştı. Kuru yaprak yığınının içinde yapayalnız yatıyordu; anlaşılan çok uzun süredir burada unutulmuştu.",
+        "choices": {
+          "choice1": "1. Yerden al"
+        }
+      },
+      "1": {
+        "text": "\"Kırt… neden… terk ettin beni…\"\nKız bebeği yerden almak için eğildiğinde bebek kızıl bir ışık saçarak güçlükle birkaç sözcük çıkardı… Sana direniyor, üzerine saldırmaya çalışıyordu; anlaşılan bu onun son arzusuydu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "142": {
+      "0": {
+        "text": "\"Ah… ıh…\" Çıldırmış, yolunu yitirmiş bir hayalet ormanda süzülüyordu; üzerinde kırmızı bir elbise, başında bir fiyonk vardı… Sanki bir şey arıyordu.",
+        "choices": {
+          "choice1": "1. Gözlemle"
+        }
+      },
+      "1": {
+        "text": "Yalnızca bir an duraksadıktan sonra hışımla sana doğru uçtu; yaydığı öfke, aranızda savaşın kaçınılmaz olduğunu haber veriyordu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    }
+  }
+}

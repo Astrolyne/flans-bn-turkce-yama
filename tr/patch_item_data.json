@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "pack": "patch_item_data",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "0": {
+      "name": "Enerji Kristali",
+      "description": "İçindeki ışınlanma büyüsünü etkinleştirmek için büyü kristallerine enerji aktarmakta kullanılır."
+    },
+    "1": {
+      "name": "Patchouli Kartı A",
+      "description": "Büyü yüklenebilen boş bir kart. Yeterli bilgin varsa onu dilediğin biçime sokabilirsin."
+    },
+    "2": {
+      "name": "Dolma Kalem",
+      "description": "Zarif bir dolma kalem; hatırı sayılır bir hediye olmaya fazlasıyla yeter."
+    },
+    "3": {
+      "name": "Küçük Büyü Özü",
+      "description": "Yoğunlaşmış büyü bilgisi yumağı; yapımı bir büyücünün aylarını alır."
+    },
+    "4": {
+      "name": "Büyü Özü",
+      "description": "Yıllar süren bir arınmayla yoğunlaştırılmış büyü bilgisi; kullananın zihnine anında işler."
+    },
+    "5": {
+      "name": "Tahta Flüt",
+      "description": "Sıradan bir tahta flüt. Bazı özel yerlerde işe yarayabilir."
+    },
+    "6": {
+      "name": "Patchouli Kartı B",
+      "description": "Bir başka boş kart. Yeterli bilgin varsa onu dilediğin biçime sokabilirsin."
+    },
+    "7": {
+      "name": "Kristalleşmiş Büyü Özü",
+      "description": "Bir büyücünün tüm emeğini barındıran kristalleşmiş büyü bilgisi; oluşturulması uzun zaman alır."
+    },
+    "8": {
+      "name": "Büyü Taşı A",
+      "description": "Büyü yayan ham bir taş; birkaç fikrini gerçeğe dönüştürmene yeter. Patchouli Kartı'nın kullanılabilir puanını 1 artırır."
+    },
+    "9": {
+      "name": "Patchouli Kartı C",
+      "description": "Bir başka boş kart. Yeterli bilgin varsa onu dilediğin biçime sokabilirsin."
+    },
+    "10": {
+      "name": "Büyü Taşı B",
+      "description": "Büyü yayan ham bir taş; birkaç fikrini gerçeğe dönüştürmene yeter. Patchouli Kartı'nın kullanılabilir puanını 1 artırır."
+    },
+    "11": {
+      "name": "Patchouli Kartı D",
+      "description": "Bir başka boş kart. Yeterli bilgin varsa onu dilediğin biçime sokabilirsin."
+    },
+    "12": {
+      "name": "Büyü Taşı C",
+      "description": "Büyü yayan ham bir taş; birkaç fikrini gerçeğe dönüştürmene yeter. Patchouli Kartı'nın kullanılabilir puanını 1 artırır."
+    }
+  }
+}

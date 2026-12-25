@@ -1,0 +1,1565 @@
+{
+  "meta": {
+    "pack": "interactive_events_rogue",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "events": {
+    "143": {
+      "0": {
+        "text": "Ormanın içinde bir açıklık uzanıyordu.\nAy ışığı yapraklara ya da sise takılmadan dosdoğru aşağı dökülüyor, toprağı gümüşten bir kırağıyla örtüyordu. Açıklığın tam ortasında duran vampir kız, başını kaldırıp o sahte aya baktı.",
+        "choices": {
+          "choice1": "1. Dikkatle süz"
+        }
+      },
+      "1": {
+        "text": "Sahteydi. Sahte olduğunu biliyordu ama tenine vuran ışık tıpkı gerçeği gibiydi — içine örülmüş o uyumsuz delilik teli olmasa. Tıpkı atan bir yürekle oynar gibi, vampir kız o ahenksizliğin tadına baktı ve bu taklit ayı yapanın gerçekten hünerli olduğunu kabul etti.",
+        "choices": {
+          "choice1": "1. Deliliği hisset (Bilinmeyene açılır; sonraki savaşta başlangıç Enerjisi -2)",
+          "choice2": "2. Ayrıl"
+        }
+      }
+    },
+    "144": {
+      "0": {
+        "text": "Ormanın derinliklerinde vampir kız, yaşlı bir ağacın kovuğunda bir şeyin parladığını fark etti.\nAteş böceklerinin uçuşan ışıltısı gibi değil — ağır, altın sarısı bir parıltı.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "Ağaç kovuğu derindi; kızın kolu neredeyse içeri sığmayacaktı. Parmak uçları sert bir şeye değdi ve onu dikkatle dışarı çekti: küçük bir kese. Üzerine iğnelenmiş kâğıtta şöyle yazıyordu: \"Bunu almak isdiyorsan! Bize çook parıltılı bi şey lazım!\"",
+        "choices": {
+          "choice1": "1. Altın bırakıp keseyi al (\"Işıltılı Peri Kart Paketi\" kazan, 30 Altın kaybet)",
+          "choice2": "2. Keseyi doğrudan kap (\"Kasvetli Peri Kart Paketi\" kazan, tüm takım 5 Can kaybeder)"
+        }
+      }
+    },
+    "145": {
+      "0": {
+        "text": "\"Rİİİİİ…\" Aşağı bakan kız, çizmelerinin dibine serilmiş… tuhaf bir yaratık gördü. Yalnızca tombul, yuvarlak bir baştan ibaretti; bitkinlikten ölüyormuş gibi görünüyordu, herhâlde uzun zamandır bir şey yememişti. Doğrusu vampir kızımız bile daha önce böylesine akıl almaz bir yaratık görmemişti.",
+        "choices": {
+          "choice1": "1. Çömel"
+        }
+      },
+      "1": {
+        "text": "Tombul yaratık ona yan gözle baktı; bakışlarında bir anlık yakarış parıldadı…",
+        "choices": {
+          "choice1": "1. Yanına al (\"Küçük Yukkuri\" yoldaşını kazan, Altın ×30 kaybet)",
+          "choice2": "2. Yanına al (\"Küçük Yukkuri\" yoldaşını kazan, \"Mavi Meyve\" ×1 kaybet)",
+          "choice3": "3. Yanına al (\"Küçük Yukkuri\" yoldaşını kazan, tüm takım 8 Can kaybeder)"
+        }
+      }
+    },
+    "146": {
+      "0": {
+        "text": "Ormanın gölgeleri usul usul seyreldi; ağaçların yerini bambular aldı — bir dal, iki dal, derken uçsuz bucaksız bir deniz. Sınırda duran kız geldiği yola bir göz attı: Kızıl Şeytan Konağı da gölün parıltısı da çoktan karanlığa gömülmüştü; geride yalnızca uzak ağaçlıklar kalmıştı.",
+        "choices": {
+          "choice1": "1. Önüne dön"
+        }
+      },
+      "1": {
+        "text": "Ay ışığı bir anlığına parlayıverdi.\nHayal değildi. Başını kaldırınca bambu ormanının üzerindeki ayın ormandakinden daha parlak ve daha büyük durduğunu gördü; sanki birileri onu aşağı çekip yaklaştırmıştı.",
+        "choices": {
+          "choice1": "1. Yukarı bak"
+        }
+      },
+      "2": {
+        "text": "\"GAK—!\"\nBambuların arasından fırlayan bir karga, kızın başlığının hemen üstünden sıyırıp geçerek bir dala kondu ve başını yana eğdi. Gagasında ay ışığında parıldayan bir şey tutuyordu.",
+        "choices": {
+          "choice1": "1. Yerden al (Bir \"Güçlendirme Kartı\" seç)"
+        }
+      }
+    },
+    "147": {
+      "0": {
+        "text": "Bambu ormanının derinliklerinde yol kenarına loş sarı ışıklı bir kâğıt fener asılmış, yapayalnız küçük bir ahşap tezgâhı aydınlatıyor…\nTezgâhın arkasında tanıdık bir şemsiye youkaisi oturuyor. Saklanma çabası bundan daha özensiz olamazdı herhâlde…",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "\"BÖÖÖ!!!\" Mavi saçlı kız yüzünün önündeki şemsiyeyi kenara çekip kendi aklınca aşırı korkunç bir surat yaptı…\nGelgelelim bizim vampir kızımız gözünü bile kırpmadı.\n\"Yine mi sen!? Of ya, hiç eğlenceli değilsin,\" diye somurttu şemsiye youkaisi.",
+        "choices": {
+          "choice1": "1. Selam ver?"
+        }
+      },
+      "2": {
+        "text": "\"Ühü… bambu ormanının bu kadar derinliğinde pusu kurarsam birini kesin korkuturum sanmıştım…\"\nMavi saçlı kız omuzlarını düşürüp tezgâhta yığılı kavanozlarla bohçalara şöyle bir vurdu… Neyse, elinde parlak şeyler varsa tezgâhtakilerden istediğini seç!",
+        "choices": {
+          "choice1": "1. Dükkâna göz at"
+        }
+      }
+    },
+    "148": {
+      "0": {
+        "text": "Bambu ormanının derinliklerinde kırık bambu gölgelerini çiğneyerek ilerleyen vampir kız, birden yanık kokusu aldı… sıradan odun ateşi değildi bu; şiddetli bir şeyin yanıp kül olmasından kalan kuru kül kokusu.",
+        "choices": {
+          "choice1": "1. Kokuyu izle"
+        }
+      },
+      "1": {
+        "text": "\"Hey, gizli gizli neye bakıyorsun? Benimle biraz kapışmaya ne dersin?\"\nİleriden bir ses yükseldi — beyaz saçlar, kızıl gözler, kızdan yarım baş uzun bir boy… üstelik bu bambu ormanını avucunun içi gibi biliyor gibiydi.",
+        "choices": {
+          "choice1": "1. Yol sor"
+        }
+      },
+      "2": {
+        "text": "Kaşlarını çatan beyaz saçlı kız arkasını dönüp yürümeye başladı ve omzunun üstünden sertçe seslendi: \"Evine dön. İlerisi ufaklıkların gidebileceği bir yer değil.\"",
+        "choices": {
+          "choice1": "1. Peşinden git"
+        }
+      },
+      "3": {
+        "text": "\"Tch.\"\nOlduğu yerde duran beyaz saçlı kızın parmak uçlarından tüm koluna alevler yayıldı.\n\"Laf dinlemiyorsun ha? O zaman sana bir ders vermem gerek! Adım Mokou — ağlayarak eve kaçmadan önce kendi adını da söyle, isimsizlerle dövüşmem.\"",
+        "choices": {
+          "choice1": "1. Seçkin savaşa hazırlan"
+        }
+      }
+    },
+    "149": {
+      "0": {
+        "text": "\"Dur!\"\nSoğuk bir çelik parıltısı çaktı ve uzun bir kılıç vampir kızın önünü kesti. Bambu gölgelerinden kısa gümüş beyazı saçlı, mavi gözlü, belinde biraz daha kısa ikinci bir kılıç taşıyan bir kız çıktı.",
+        "choices": {
+          "choice1": "1. Karşısında dur"
+        }
+      },
+      "1": {
+        "text": "\"Ben Hakugyokurou'nun bahçıvanı Youmu Konpaku.\"\nBakışlarını vampir kıza dikerken öteki elini ikinci kabzasına koydu.\n\"Bu olayı çözmekle görevlendirildim. Şu tavşan sürüsünün başı sen misin?\"",
+        "choices": {
+          "choice1": "1. Başını iki yana salla"
+        }
+      },
+      "2": {
+        "text": "\"Konuşmak istemiyor musun? Pekâlâ, sana bir şans veriyorum.\"\nBirkaç adım geri çekilen Youmu, farkına bile varılmadan kısa kılıcını da çekti; iki kılıç ay ışığında soğuk soğuk parladı.\n\"Bu civarda dolaşanların çoğu hayırlı tipler değildir. Kusura bakma ama seni öldürmeyecek kadar kendimi tutarım.\"",
+        "choices": {
+          "choice1": "1. Seçkin savaşa hazırlan"
+        }
+      }
+    },
+    "150": {
+      "0": {
+        "text": "Bambuların arasında küçük bir kulübe vardı.\nKulübe dediysek, dört yandan rüzgâr alan, üstü sazla örtülü birkaç bambu sırık… Ama içeride loş, sıcak bir kehribar ışığı titriyordu.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "Çatının altında küçük bir mangal ve üzerinde sıcak çay dolu bir demlik asılıydı… Kimin demlediğini kestirmek imkânsızdı, çevrede en ufak bir iz de yoktu. Burada biraz soluklanabilirdin.",
+        "choices": {
+          "choice1": "1. Çay iç (\"Sıcak Çay\" ×1, rastgele bir yoldaş kazan)",
+          "choice2": "2. Isın (\"Kıvılcım\" ×1, rastgele bir yoldaş kazan)",
+          "choice3": "3. Dinlen (Kristal ×2, rastgele bir yoldaş kazan)",
+          "campfireReturn": "4. Yakılan kartları geri al (Tüm yakılan kartları geri getir, rastgele bir yoldaş kazan)"
+        }
+      }
+    },
+    "151": {
+      "0": {
+        "text": "Ay yusyuvarlaktı; bambu gölgeleri uzayıp gidiyordu. Kız, karanlıktaki o çift gözü keskinlikle yakaladı — hiç şüphe yok, biri seni gözüne kestirmişti.",
+        "choices": {
+          "choice1": "1. Yürümeye devam et"
+        }
+      },
+      "1": {
+        "text": "Gölgelerin içine adım attığında… hiçbir şey yoktu. Yalnızca boş bambu boğumlarında inleyen rüzgâr sesi vardı; ama yerdeki izler bunun kuruntu olmadığını kanıtlıyordu.",
+        "choices": {
+          "choice1": "1. Etrafı araştır"
+        }
+      },
+      "2": {
+        "text": "\"Auvvv—\"\nBir kurt uluması. Çok yakındaydı. Arkasına dönen vampir kız, yüzünün birkaç santim ötesinde kızıl gözler gördü; gırtlağından boğuk bir hırıltı yükseliyordu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "152": {
+      "0": {
+        "text": "Bambu ormanı birden açılıverdi; devrilmiş bir sürü bambunun ortasındaki o \"açıklığın\" tam merkezinde kırmızı-beyaz giysili bir figür oturuyordu. Uzun siyah saçlarıyla dinlenen bu yüzü vampir kız tanıyordu… Tapınak rahibesi mi? Görünüşe göre bu geceki olay beklenenden kalabalıktı.",
+        "choices": {
+          "choice1": "1. Dur"
+        }
+      },
+      "1": {
+        "text": "\"Senin burada ne işin var?\"\nTapınak rahibesi arkasını dönmedi ama sesindeki şaşkınlık açıkça duyuluyordu. Doğaldı, senin durumunu gayet iyi biliyordu; vampir kızın böyle tek başına dışarı çıkması son derece nadir bir olaydı.",
+        "choices": {
+          "choice1": "1. Konuş"
+        }
+      },
+      "2": {
+        "text": "\"Ablanı gördüm zaten.\"\nTapınak rahibesi hâlâ dönmemişti ama havası epey rahatlamış gibiydi.\n\"Çoktan eve dönmüştür herhâlde. Gerçi düşününce, ablandan çok daha sessizmişsin.\"",
+        "choices": {
+          "choice1": "1. Sessiz kal"
+        }
+      },
+      "3": {
+        "text": "\"Yine de…\"\nArkasına dönen tapınak rahibesi elindeki kâğıt tılsımı salladı; tılsım \"çıt\" diye kendiliğinden tutuşup küçük bir ateş topuna dönüşerek havaya süzüldü.\n\"Yanlış yere geldin. Buradaki olayla uğraşman gerekmiyor.\"",
+        "choices": {
+          "choice1": "1. Geri adım atma"
+        }
+      },
+      "4": {
+        "text": "\"Peh.\"\nTapınak rahibesi iç çekip yeninden birkaç tılsım daha çıkardı.\n\"O zaman kurallara göre oynayalım. Olaylar zaten hep dövüşerek çözülür.\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "153": {
+      "0": {
+        "text": "Bambuların üzerinde tavşanlar vardı.\nEvet, ince dalların çatallarına tünemişler, sıra sıra kızıl gözlerle kıza dik dik bakıyorlardı.",
+        "choices": {
+          "choice1": "1. Dur"
+        }
+      },
+      "1": {
+        "text": "\"Hoş geldin, hoş geldin!\"\nTavşan sürüsünün arkasından bir ses yükseldi; sürü bir perde gibi ikiye ayrıldı.\nAradan… bir çocuk mu çıktı? Kızla aşağı yukarı aynı boyda, kısa siyah saçlı, beyaz tavşan kulaklıydı; sırıta sırıta hoplayarak önüne kadar geldi.",
+        "choices": {
+          "choice1": "1. Onu süz"
+        }
+      },
+      "2": {
+        "text": "Başını yana eğince uzun kulakları da birlikte eğildi; elini sallayıp diğer tavşanları uzaklaştırdı…\n\"Tavşanlar sana çok benzeyen başka bir vampir gördüklerini söylediler… İyi de sen neden tek başınasın?\"",
+        "choices": {
+          "choice1": "1. Sessiz kal"
+        }
+      },
+      "3": {
+        "text": "\"Konuşmayı sevmeyen türden misin? Yoksa sen de Eientei'ye mi gitmek istiyorsun?\"\nKızın etrafında bir tur döndü; sanki… raftaki bir malı inceler gibi.",
+        "choices": {
+          "choice1": "1. Başını salla"
+        }
+      },
+      "4": {
+        "text": "\"Olmaz ki~ Bugün olmaz, sebebi de yok — giriş yasak!\"\nBir bambu tüpü çıkarıp salladı; içinden \"lıkır lıkır\" sıvı sesi geldi.\n\"Gerçi… sana bir şans verebilirim! Beni yenebilirsen geçmene izin veririm~\"\nTüpü salladıkça çevredeki bütün tavşanlar yeniden etrafına toplandı.\n\"Ne dersin? Denemek ister misin?\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "154": {
+      "0": {
+        "text": "Bambu. Yine bambu. Hepsi birbirinin aynısı.\nVampir kız duraksadı. Bu kırık bambunun yanından üçüncü geçişiydi; üzerindeki pürüzlü kırık izini çok iyi hatırlıyordu.",
+        "choices": {
+          "choice1": "1. Kırığı incele"
+        }
+      },
+      "1": {
+        "text": "Bunu kısa süre önce kendisi kırmıştı. Kız bambunun yanına bir işaret daha kazıdı…",
+        "choices": {
+          "choice1": "1. Yol aramaya devam et (Sonraki 2 savaşın başında eline 1 \"Kayıp Yol\" ekler)",
+          "choice2": "2. Küçük Peri'den yardım iste (\"Küçük Peri\" yoldaşı gerekir)"
+        }
+      },
+      "2": {
+        "text": "Küçük Peri başını salladı; buraya daha önce gelmiş gibi görünüyordu — en azından nasıl çıkılacağını hatırlıyordu.",
+        "choices": {
+          "choice1": "1. Küçük Peri'yi takip et (Sonraki 2 savaşın başında eline 1 \"Güven\" ekler)",
+          "choice2": "2. Önerisine kulak ver (Sonraki 2 savaşın başında eline 1 \"Merak\" ekler)"
+        }
+      }
+    },
+    "155": {
+      "0": {
+        "text": "\"Tık.\"\nVampir kızın ayağının dibine küçük bir çakıl taşı düştü.",
+        "choices": {
+          "choice1": "1. Çevreye bak"
+        }
+      },
+      "1": {
+        "text": "Bambu çalılığının arasından bir çift tavşan kulağı görünüyordu; belli ki birileri şaka yapmaya hazırlanıyordu…",
+        "choices": {
+          "choice1": "1. Gizlice yaklaş"
+        }
+      },
+      "2": {
+        "text": "Kız o kulaklara tam yaklaşmıştı ki vahşi bir youkai tavşanı çalıdan fırlayıverdi. Yazık, biraz daha uzanabilse o uzun kulaklardan yakalayabilirdi!",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "156": {
+      "0": {
+        "text": "Şişkin bir bambu boğumu, içinde bir şey saklıymış gibi duruyordu. Vampir kız hafifçe vurunca içeriden sıvı sesi geldi.",
+        "choices": {
+          "choice1": "1. Bambu boğumunu kes"
+        }
+      },
+      "1": {
+        "text": "Berrak bir sıvı aktı dışarı; taze bambu yaprağı kokusu ve hafif tatlımsı, baş döndürücü bir içki aroması yayıyordu.\nSakeydi — hem de en iyisinden.",
+        "choices": {
+          "choice1": "1. Bir yudum al"
+        }
+      },
+      "2": {
+        "text": "İçimi yumuşaktı ama etkisi sonradan fena çarptı; kızın yanakları hafifçe kızardı. İçkiden pek hoşlanmasa ve \"içki içmeyen vampir mi olur\" diye ablasından hep azar işitse de, bu tat ona ablasının bayıldığı bir çeşidi hatırlatmıştı.",
+        "choices": {
+          "choice1": "1. Yanına al (\"Bambu Sakesi Kart Paketi\" ×1 kazan)",
+          "choice2": "2. Hepsini iç (\"Çakırkeyif\" ×1 kartını kazan)"
+        }
+      }
+    },
+    "157": {
+      "0": {
+        "text": "Şişkin bir bambu boğumu, içinde bir şey saklıymış gibi duruyordu. Vampir kız hafifçe vurunca içeriden sıvı sesi geldi.",
+        "choices": {
+          "choice1": "1. Bambu boğumunu kes"
+        }
+      },
+      "1": {
+        "text": "Koyu mor bir sıvı dışarı sızdı; çürümüş bir koku ve mide bulandırıcı bir esinti taşıyordu.",
+        "choices": {
+          "choice1": "1. Bir yudum dene (Tüm takım 12 Can kaybeder, 40 Altın kazan)",
+          "choice2": "2. Yanına al (Tüm takım 12 Can kaybeder, \"Bozuk Sake Kart Paketi\" ×1 kazan)",
+          "choice3": "3. Doğrudan ayrıl"
+        }
+      }
+    },
+    "158": {
+      "0": {
+        "text": "Kızıl gözler — kızın ilk gördüğü şey buydu. Yara izleriyle dolu, çıldırmış bir Tüy Yumağı yolun ortasını kesmişti; yaklaşan herkese saldırmaya hazırdı.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "159": {
+      "0": {
+        "text": "Sık bir bambu kümesinin arasından süzülen kız, uzaktan yükselen ince bir yemek dumanı gördü.\nİncecik ve dimdikti; ay ışığında neredeyse saydamlaşıyordu. Vampir gözleri bu kadar keskin olmasa asla fark edemezdi.",
+        "choices": {
+          "choice1": "1. Araştır"
+        }
+      },
+      "1": {
+        "text": "Vampir kız küçük bir kampın izlerini buldu; küllerde hâlâ belli belirsiz bir sıcaklık kalmıştı… Burada biraz dinlenebilirdin ama ateşi yeniden yakmak pek akıllıca bir seçim olmayabilirdi…",
+        "choices": {
+          "choice1": "1. Dinlen (Tüm takım 10 Can iyileşir)",
+          "choice2": "2. Çevreyi ara (Altın ×21 kazan)",
+          "choice3": "3. Kamp ateşini yak (Tüm takım 18 Can iyileşir, savaşa gir)"
+        }
+      }
+    },
+    "160": {
+      "0": {
+        "text": "Bu bambu diğerlerinden farklıydı.\nÇevresindekilerin hepsinden daha kalın ve daha uzundu; boğumları tuhaf desenlerle oyulmuştu. Rüzgâr boğumlardan geçtikçe ürpertici bir üflemeli çalgı gibi uğulduyordu.",
+        "choices": {
+          "choice1": "1. Desenlere dokun"
+        }
+      },
+      "1": {
+        "text": "Oyuklar eskiydi ama derindi. Kız parmaklarını dokundurduğu an bambunun içinden kara bir sis sızdı; titreşen bir surete bürünüp yükselen rüzgârla birlikte tiz çığlıklar atmaya başladı… Görünüşe göre dövüşmekten kaçış yoktu.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "161": {
+      "0": {
+        "text": "Bastığı zemin birden boşaldı; neyse ki kızın refleksleri keskin çıktı… Yanındaki bambuya tutundu; altında dökülmüş yapraklarla örtülü derin bir çukur açılmıştı.",
+        "choices": {
+          "choice1": "1. …"
+        }
+      },
+      "1": {
+        "text": "Çukurun dibi sivriltilmiş bambu kazıklarla doluydu; doğal bir göçük değil, belli ki birilerinin özellikle kazdığı bir tuzaktı. Kız kendini yukarı çektiği anda karanlıktan bir sürü bambu oku yağdı…",
+        "choices": {
+          "choice1": "1. Yana sıçra (Tüm takım 12 Can kaybeder)",
+          "choice2": "2. Dişini sıkıp göğüsle (Her savaş başında eline 1 \"Gizli Yara\" ekler)"
+        }
+      }
+    },
+    "162": {
+      "0": {
+        "text": "\"Dur! Kimsin sen!\"\nKız daha tepki veremeden dört bir yandan beş altı tavşan fırladı; Dış Dünya'da bile benzerini görmediği tuhaf üniformalara bürünmüşlerdi…",
+        "choices": {
+          "choice1": "1. Konuşmayı dene"
+        }
+      },
+      "1": {
+        "text": "Başlarındaki tavşan, göğsündeki kara kutuya doğru bir şeyler mırıldandı; anlaşılan birini arıyorlardı. Derken kutudan bir şey gelmiş olmalı ki lider tavşan telaşla elini salladı.\nHepsi birden tüfeklerini kıza doğrulttu — kendini korumaya hazırlan!",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "163": {
+      "0": {
+        "text": "Bambu ormanının bu kesimi ürpertici bir sessizliğe gömülmüştü.\nNe böcek sesi vardı ne rüzgâr; tek bir bambu yaprağı bile kıpırdamıyordu. İlerideki aralıktan berrak ay ışığı süzülüyor, seni o ışık sütununa davet ediyordu.",
+        "choices": {
+          "choice1": "1. Işık sütununa yaklaş"
+        }
+      },
+      "1": {
+        "text": "Ay ışığının tenine dokunuşu orman açıklığındakiyle tıpatıp aynıydı; ama o delilik hissi burada daha da şiddetliydi — sanki içinde bir şey zincirlerini koparmaya çalışıyordu.",
+        "choices": {
+          "choice1": "1. Deliliği kabul et (Sonraki savaşta başlangıç Enerjisi -3)",
+          "choice2": "2. Ayrıl"
+        }
+      }
+    },
+    "164": {
+      "0": {
+        "text": "Son bambu perdesini de aşan kızın önü birden açıldı. Arkasındaki bambular birileri tarafından iki yana itilmiş gibi doğal bir kemer oluşturmuştu; kemerin ötesinde ise kadim bir konak yükseliyordu.",
+        "choices": {
+          "choice1": "1. Dikkatle bak"
+        }
+      },
+      "1": {
+        "text": "Eientei.\nTavşanların konuştuklarına bakılırsa adı bu olmalıydı. Ay ışığı kiremitlerini gümüşten bir kırağıyla kaplamıştı; ablasının bile belki hiç ayak basmadığı bir yere geldiğini fark edince vampir kızın içi heyecanla doldu.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "2": {
+        "text": "Havaya ince bir sis yayıldı ve arkasındaki bambu ormanını yuttu; önünde taş döşeli bir yol uzandı. İki yumruğunu sımsıkı sıkan kız o kadim konağa doğru yürüdü.",
+        "choices": {
+          "choice1": "1. İyice hazırlan (Bir \"Güçlendirme Kartı\" seç)"
+        }
+      }
+    },
+    "165": {
+      "0": {
+        "text": "Koridorun kenarında yarı aralık bir kapı duruyor. Aralıktan, dışarıdaki soğuk ay ışığından bambaşka, titrek kehribar bir lamba ışığı sızıyor… İçeriden hafif hışırtılar bile duyuluyor.",
+        "choices": {
+          "choice1": "1. Kapıyı itip aç"
+        }
+      },
+      "1": {
+        "text": "Burası kimsenin beklemediği bir ecza odası. Duvarlarda kuru otlar asılı, raflar şişeler ve kavanozlarla dolu… En dipteki ahşap masada yanan küçük kandil, paravanın arkasından duvara tek gözlü, uzun dilli kocaman bir gölge düşürüyor.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "2": {
+        "text": "\"BÖÖÖ… ay ay ay!\" Kız koca şemsiyesini kaldırıp paravanın arkasından fırladı ama tavan o kadar alçaktı ki \"güm!\" diye kirişe tosladı… Bizim vampir kızımız henüz korkmuş gibi yapmaya bile fırsat bulamamıştı.",
+        "choices": {
+          "choice1": "1. Gözlemle"
+        }
+      },
+      "3": {
+        "text": "\"YİNE Mİ SEN!! Neyse boş ver… Buranın nöbetçi tavşanları acayip korkunç; yeni pusu yeri aramak için zar zor sızdım içeri…\" Mavi saçlı kız başını oğuşturarak planının yine suya düştüğüne baktı ve masadaki bohçayı açtı.\n\"Madem içeri sızdım, yolda da bir sürü güzel şey topladım… Parlak bir şeylerin vardır, değil mi? Yakalanmadan önce çabuk seç, çabuk!\"",
+        "choices": {
+          "choice1": "1. Dükkâna göz at"
+        }
+      }
+    },
+    "166": {
+      "0": {
+        "text": "Koridorun sonunda sürgülü bir kâğıt kapı vardı.\nEientei'deki diğer kapıların aksine bunun üzerinde gümüşten bir dolunay çiziliydi; loş koridorda hafifçe parlıyordu.",
+        "choices": {
+          "choice1": "1. Dur"
+        }
+      },
+      "1": {
+        "text": "Kız kâğıt kapının önünde durdu ama hemen açmadı.\nKoridor çok sessizdi. Ecza odasından gelen havan sesi kesilmiş, rüzgâr dinmişti; geriye yalnızca kapının kâğıdından süzülen gümüşi ay ışığı kalmıştı.",
+        "choices": {
+          "choice1": "1. Derin bir nefes al"
+        }
+      },
+      "2": {
+        "text": "Kapıdan hâlâ ışık sızıyordu. İşin tuhafı burası kendi evinden bile daha sessizdi; burada yaşayana biraz acıdı bile.\nElini kaldırıp eteğindeki yol tozunu silkeledi, sonra avucunu kâğıt kapıya yasladı.",
+        "choices": {
+          "choice1": "1. Hazırlık yap (Tüm takım %40 Can iyileşir)",
+          "choice2": "2. Zihnini topla (Sonraki savaşın başında 3 Enerji kazan)",
+          "choice3": "3. Dinlen (Kristal ×2 kazan)",
+          "campfireReturn": "4. Yakılan kartları geri al"
+        }
+      }
+    },
+    "167": {
+      "0": {
+        "text": "Kâğıt kapı kaydığı an ay ışığı dışarı taştı.\nPencereden süzülen yumuşak bir ışık değil — avuçlanabilecek kadar yoğun, gümüş beyazı bir parlaklık. Su gibi serin bir hâlde kızın ayaklarından eteğinin ucuna kadar aktı.",
+        "choices": {
+          "choice1": "1. İçeri gir"
+        }
+      },
+      "1": {
+        "text": "Oda çok büyüktü.\nEientei'nin içinde olamayacak kadar büyüktü. Tavanı karanlık ve yıldızlarla kayboluyor, dört bir yanda duvar yerine kaynağı belirsiz bir ay ışığı akıyordu.\nOdanın ortasında tek bir kişi duruyordu.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "2": {
+        "text": "Kuzguni siyah saçları yere kadar dökülüyordu. Kıza sırtını dönmüş, o berrak dolunaya ve yıldızlara bakıyordu.",
+        "choices": {
+          "choice1": "1. Konuş"
+        }
+      },
+      "3": {
+        "text": "\"Ne nadir bir misafirmişsin böyle, yalnız vampir. Ne arıyorsun bakalım?\"\nSesi çok hafif, uzaklardan süzülür gibiydi.\n\"Uzun zamandır seni bekliyordum.\"",
+        "choices": {
+          "choice1": "1. \"Geleceğimi biliyor muydun?\""
+        }
+      },
+      "4": {
+        "text": "\"Bilmiyordum.\"\nArkasını dönüp ilginç bir çocuğa bakar gibi hafifçe gülümsedi.\n\"Ama birinin bu kapıyı açmaya geleceğini bekliyordum. Buranın halkı bu aya tahammül etmez… yine de denemem gerekiyordu.\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      },
+      "5": {
+        "text": "\"Acele etme.\"\nKaguya gülümsedi; o gülümsemede kötülük değil, yalnızca… merak vardı.\n\"Neden geldin, Kızıl Şeytan Konağı'nın küçük hanımı? Ablan mı gönderdi, yoksa kendi dileğin mi?\"\nElini uzattı; parmak uçlarından akan gümüşi ışık havada küçücük bir aya dönüştü.",
+        "choices": {
+          "choice1": "1. Sessiz kal"
+        }
+      },
+      "6": {
+        "text": "\"Umarım kendi cevabın vardır; bu toprakların herkesten dilediği gibi.\"\nİki elini birden kaldırdı.\nOdadaki ay ışığı kendiliğinden dönmeye başladı; kızla Kaguya'nın çevresinde devasa, ışıklı bir çember çiziyordu.",
+        "choices": {
+          "choice1": "1. Son savaşa hazırlan"
+        }
+      }
+    },
+    "168": {
+      "0": {
+        "text": "Koridorun kenarında sıkıca kapalı bir kapı vardı. Kapı aralığından sızan soluk mavi ışık koridorun ay ışığıyla karışıp tuhaf bir mora bürünüyordu.",
+        "choices": {
+          "choice1": "1. Kapıyı itip aç"
+        }
+      },
+      "1": {
+        "text": "Bir ecza odasıydı — diğerlerinden daha geniş, rafları daha yüksek, kavanoz ve şişelerle daha da doluydu. Ama en göze çarpan şey, odanın tam ortasında dikilen bir tavşan otomattı.",
+        "choices": {
+          "choice1": "1. Dikkatle yaklaş"
+        }
+      },
+      "2": {
+        "text": "Eşyalar sıkışık dizildiğinden kız bir şeyi devirip başını derde sokmamak için temkinle yaklaştı… Tam yanına vardığında tavşan bebeğin kulakları seğirdi!\n\"TEŞHİS: DAVETSİZ MİSAFİR.\"\nBebek süpürgesini kaldırırken havaya büyü kokusu yayıldı.\n\"TALİMAT: KOV.\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "169": {
+      "0": {
+        "text": "Kız bir koridoru geçti.\nSonra bir başkasını.\nSonra bir başkasını daha.",
+        "choices": {
+          "choice1": "1. Dur"
+        }
+      },
+      "1": {
+        "text": "Bu sürgülü kapıyı tanıyordu; buradaki koridorlar da dışarıdaki bambu ormanı gibi dolanıyordu, hatta daha da tekinsizdi. Sanki duvarlar kendi kendine yürüyormuş gibi hep aynı manzaraya, aynı mesafeye, aynı köşeye dönülüyordu.",
+        "choices": {
+          "choice1": "1. Rüzgârı hisset (\"Rüzgâr\" ×1 kartını kazan)",
+          "choice2": "2. Ay ışığını takip et (Tüm takım 8 Can kaybeder, \"Ay\" ×1 kartını kazan)",
+          "choice3": "3. \"Kalbini\" takip et (Tüm takım 18 Can kaybeder, \"Ay ve Rüzgâr\" ×1 kartını kazan)"
+        }
+      }
+    },
+    "170": {
+      "0": {
+        "text": "Koridorda sımsıkı kapalı bir oda.\nİçeriden hıçkırık sesleri geliyordu; aralıktan bakınca bir tavşan göründü — bir ay tavşanı. Bambu ormanındakilerden farklıydı; yırtık pırtık giysiler içindeydi, kulakları sarkıktı ve gözleri koyu kırmızıya donmuştu.",
+        "choices": {
+          "choice1": "1. İçeri gir"
+        }
+      },
+      "1": {
+        "text": "\"Yaklaşma.\"\nİncecik bir ses.\n\"Yaklaşma yaklaşma yaklaşma…\"",
+        "choices": {
+          "choice1": "1. Dur"
+        }
+      },
+      "2": {
+        "text": "Başını kaldırdı; koyu kırmızı gözleri birden parladı.\n\"Hepsi sensin. Hepsi sizsiniz. Hepsi sizin suçunuz.\"\n\"Ay Başkenti. Yeryüzü. Her yer aynı. Her yer…\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "171": {
+      "0": {
+        "text": "Koridorun kenarındaki girintide toz içinde rulo yapılmış bir bambu metin duruyordu.",
+        "choices": {
+          "choice1": "1. Bambu metni al"
+        }
+      },
+      "1": {
+        "text": "Açılınca sağdan sola dikey yazılmış eski yazılar çıktı; mürekkep neredeyse okunmayacak kadar solmuştu.",
+        "choices": {
+          "choice1": "1. Yazıları çöz"
+        }
+      },
+      "2": {
+        "text": "\"…Hourai İksiri… ölümsüzlük… yasak…\"\nBazı karakterleri tanımadı; bazılarını tek tek bilse de birleşince anlamadı. Ama \"ölümsüzlük\" sözcüğünü biliyordu: bir vampir olarak Dış Dünya'dakilerin özlediği şeye zaten epey yakındı.",
+        "choices": {
+          "choice1": "1. Okumaya devam et"
+        }
+      },
+      "3": {
+        "text": "\"…Ay Başkenti… Prenses Kaguya… Eirin…\"\nİlerideki bir bölümü su basmış, yazılar tamamen dağılıp gitmişti.",
+        "choices": {
+          "choice1": "1. Bambu metni al (\"Kadim Parşömen\" ×1 kartını kazan)",
+          "choice2": "2. Bambu metni geri bırak (Kristal ×1 kazan)"
+        }
+      }
+    },
+    "172": {
+      "0": {
+        "text": "Ecza odasının kapısı açıktı. İçeride kimse yoktu ama masanın üzerinde kırmızı, mavi, yeşil ve mor ışık saçan bir sıra deney tüpü duruyordu.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "Kız kırmızı bir deney tüpünü eline aldı. İçindeki sıvı yeni kaynamış su gibi yakıcıydı.",
+        "choices": {
+          "choice1": "1. Geri koy"
+        }
+      },
+      "2": {
+        "text": "Geri koyarken eli kayıverdi.\n\"Çat.\"\nTüp kırıldı. Yere saçılan kırmızı sıvı anında kızıl bir sis bulutuna dönüştü.",
+        "choices": {
+          "choice1": "1. Geri çekil"
+        }
+      },
+      "3": {
+        "text": "Kızıl sis dağılmadı. Yavaş yavaş yoğunlaşıp bir insan biçimine büründü — iri, kızdan bile iri, kırmızı gözlü, tepeden tırnağa al renginde…\nÇevrede garip, bozuk sesler yankılandı:\n\"DENEY: KIZIL TAVŞAN. KONTROLDEN ÇIKTI. ARINDIRMA BAŞLATILIYOR.\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "173": {
+      "0": {
+        "text": "Koridorun yanında kapısı açık bir çay odası vardı. İçerisi tatami seriliydi; duvarda \"Sükûnet\" yazılı bir hat asılıydı.",
+        "choices": {
+          "choice1": "1. İçeri gir"
+        }
+      },
+      "1": {
+        "text": "Kimse yoktu; ama masanın üzerindeki çaydanlık hâlâ sıcaktı.",
+        "choices": {
+          "choice1": "1. Otur"
+        }
+      },
+      "2": {
+        "text": "Kız tatamiye diz çöküp kendine bir fincan doldurdu.\nÇay uçuk altın rengindeydi; o bambu kulübesindekine pek benziyordu.",
+        "choices": {
+          "choice1": "1. Gözlerini kapa"
+        }
+      },
+      "3": {
+        "text": "Ortalık çok sessizdi. Ne ayak sesi ne havan gürültüsü vardı; yalnızca pencereden süzülen ay ışığı kızın elinin üstüne vuruyordu.",
+        "choices": {
+          "choice1": "1. Soluklan (Tüm yakılan kartları geri al)",
+          "choice2": "2. Bir fincan çay iç (Tüm takım 10 Can iyileşir, \"Hafif Çay\" ×1 kartını kazan)"
+        }
+      }
+    },
+    "174": {
+      "0": {
+        "text": "Koridorun köşesinde kız tanıdık bir siluet gördü.\nSarı saçlar, uzun kırmızı elbise, ufak tefek bir boy —\nKendisiydi.",
+        "choices": {
+          "choice1": "1. Seslen"
+        }
+      },
+      "1": {
+        "text": "\"Sen kimsin?\"\nKarşıdaki siluet yanıt vermedi. Arkasını döndüğünde yüzü bomboştu: ne göz ne burun ne ağız, hiçbir şey yoktu.",
+        "choices": {
+          "choice1": "1. Geri çekil"
+        }
+      },
+      "2": {
+        "text": "Kıza doğru süzüldü; ne bir ayak sesi duyuluyor ne de eteği kıpırdıyordu.\n\"Sen… ben misin?\"",
+        "choices": {
+          "choice1": "1. Siluete dokun (Flan 5 azami Can kaybeder, sahip olduğun bir kartı kopyala)",
+          "choice2": "2. Silueti görmezden gel (Tüm takım 6 Can kaybeder)"
+        }
+      }
+    },
+    "175": {
+      "0": {
+        "text": "Koridorun sonunda bir şey ay ışığını kapatıyordu.\nYaklaşan kız yarı aralık bir kapı buldu; aralıktan loş bir ışıkla birlikte kesik kesik, telaşlı soluk sesleri geliyordu.",
+        "choices": {
+          "choice1": "1. Kapıya dokun"
+        }
+      },
+      "1": {
+        "text": "Üzerindeki delilik kıpırdanıp coşkuyla ileri atıldı ve kapıyı itip açtı… Gözünün önündeki manzara durmaksızın değişti: bir an yabancı bir savaş alanı, bir an sessiz bir bambu ormanı; tek bir adım sonra bu gizemli odanın içine girmiş olacaktın.",
+        "choices": {
+          "choice1": "1. Tam hazırlık yap (Tüm takım %60 Can iyileşir)",
+          "choice2": "2. Ruhunu odakla (Yakılan kartları geri al)"
+        }
+      }
+    },
+    "176": {
+      "0": {
+        "text": "Bilinmeyen odaya adım atan kız, dışarıdakinden bambaşka bir zifiri karanlığın ortasında buldu kendini. Çevredeki gölgelerde sayısız göz ona dikilmişti sanki… iri, ufak, yakın, uzak; kimisi kırpıyor, kimisi ağlıyor, kimisi yalnızca boş boş bakıyordu.",
+        "choices": {
+          "choice1": "1. Başını tut"
+        }
+      },
+      "1": {
+        "text": "\"Sen… beni Ay'a geri götürmeye mi geldin?\"\nO ses uzaktan gelmiyordu; doğrudan kendi zihninin içinden yankılanıyordu.",
+        "choices": {
+          "choice1": "1. Gözlerini aç"
+        }
+      },
+      "2": {
+        "text": "Önünde tavşan kulaklı bir kız duruyordu.\n\"Burası neresi biliyor musun?\"\nBaşını yana eğip sorduktan sonra hemen iki yana salladı.\n\"Elbette bilmezsin. Ay Başkenti'ni anlamazsınız ki siz; bizi aşağılık görüyorsunuz. Burası ya mezarlıktır ya da savaş alanı…\"",
+        "choices": {
+          "choice1": "1. Açıklamaya çalış"
+        }
+      },
+      "3": {
+        "text": "Tavşan kulaklı kız söylediklerinin tek kelimesini bile duymuyor gibiydi.\nHavada bir çember çizdi; parmak uçlarından kan gibi koyu kızıl bir ışık döküldü — kızıla yaraşır bir çılgınlık.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "177": {
+      "0": {
+        "text": "Ormandaki patika birden sessizleşti. Duraksayan vampir kız, önünde titreşen bir suret gördü… tuhaf ve bedensizdi.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "…Bu senin ayna yansıman! Sana dokunmak için elini uzatıyor; ne yapacaksın?",
+        "choices": {
+          "choice1": "1. Elini tut (Flan 15 Can kaybeder, 1 kart kopyala)",
+          "choice2": "2. Onu it (Tüm takım 8 Can kaybeder, Kristal ×2 kazan)",
+          "choice3": "3. Doğrudan ayrıl"
+        }
+      }
+    },
+    "178": {
+      "0": {
+        "text": "Bambu. Hâlâ bambu.\nVampir kız olduğu yerde durdu — bu bambu korusunu daha önce görmüştü; \"benzer\" değil, birebir aynıydı…",
+        "choices": {
+          "choice1": "1. Kırık bambuyu incele"
+        }
+      },
+      "1": {
+        "text": "Bir tur dönüp kırık bambuya baktın ama tuhaf bir şey yoktu; yine de birkaç kez yürüdüğün hâlde her seferinde aynı yere çıkıyordun.",
+        "choices": {
+          "choice1": "1. Bir tur daha yürü"
+        }
+      },
+      "2": {
+        "text": "Bir tur dönüp geldin, baktın kırık bambuyu, bir tuhaflık yoktu; ama birkaç kez yürüdün, her sefer aynı yere geri döndü.",
+        "choices": {
+          "choice1": "1. Bir tur daha yürü (Tüm takım 2 Can kaybeder)",
+          "choice2": "2. Geri dönüp ayrıl"
+        }
+      },
+      "3": {
+        "text": "Dönüp geldin bir tur, kırık baktın bambuya, tuhaflık yoktu hiç; yine de yürüdün kaç tur, aynı yere her kez dönüp durdun.\nİleride birkaç Altın mı var? Sanki seni daha ileri çağırıyorlar.",
+        "choices": {
+          "choice1": "1. Onları alıp ilerle (Altın ×15 kazan, tüm takım 2 Can kaybeder)",
+          "choice2": "2. Geri dönüp ayrıl"
+        }
+      },
+      "4": {
+        "text": "Geldin bir tur geri, bambu kırık baktın sen, yokmuş bir tuhaflık, döndün yine kaç kere hep, aynı yer her sefer geri.\nİleride epey Altın mı? Çekiyor gibi seni ileri gitmeye devam.",
+        "choices": {
+          "choice1": "1. Onları alıp ilerle (Altın ×25 kazan, tüm takım 3 Can kaybeder)",
+          "choice2": "2. Geri dönüp ayrıl"
+        }
+      },
+      "5": {
+        "text": "Geldin bir tur geri, bambu kırık baktın sen, yokmuş bir tuhaflık, döndün yine kaç kere hep, aynı yer her sefer geri.\nİleride epey Altın mı? Çekiyor gibi seni ileri gitmeye devam.",
+        "choices": {
+          "choice1": "1. Alıp yürümeye devam et (Altın ×40 kazan, tüm takım 3 Can kaybeder)",
+          "choice2": "2. Geri dönüp ayrıl"
+        }
+      },
+      "6": {
+        "text": "Dönüpgeldin kırık baktın tur, tek bir, sen ne yoktu kaç yürüdün, ama her yürüyüş, aynı yere tek.\n Kırıkbambu deli, lik, Altın, yığın karan lık.",
+        "choices": {
+          "choice1": "1. Alıv er yerden (Altın ×100 knzaa, tüam tkaım 10 Cna kybeyadr)",
+          "choice2": "2. Grei dno ve uzaklşa"
+        }
+      }
+    },
+    "179": {
+      "0": {
+        "text": "Bambu ormanındaki bir yol ayrımına geldin; önünde eğri duran bir tahta tabela vardı ve üzerine örtülü bir kâğıt yapıştırılmıştı…",
+        "choices": {
+          "choice1": "1. Düşün"
+        }
+      },
+      "1": {
+        "text": "Yaklaştıkça belirgin bir… delilik hissettin. Baş döndürücü ve baştan çıkarıcıydı, örtüyü açmanı fısıldıyordu; yaklaştıkça zihnindeki sesler daha da netleşiyordu…",
+        "choices": {
+          "choice1": "1. Tabelayı aç (Geri dönüş yok)",
+          "choice2": "2. Hızla uzaklaş"
+        }
+      }
+    },
+    "180": {
+      "0": {
+        "text": "Koridorun sonunda bir tavşan çömelmişti — kızıl bir tavşan; başını yana eğmiş, hiç kıpırdamadan sana bakıyordu.",
+        "choices": {
+          "choice1": "1. Yaklaş"
+        }
+      },
+      "1": {
+        "text": "Kız bir adım atınca mavi bir tavşan daha fırladı… hayır, hemen arkasından koca bir tavşan sürüsü belirdi; karanlıkta sıra sıra kızıl gözler parladı ve aralarından beyaz bir tavşan öne sıkıştı… Sanki sessizce soruyorlardı: hangisini seçeceksin?",
+        "choices": {
+          "choice1": "1. Kırmızı Tavşan (Destenden rastgele 1 kart kaybet, Nadir Kart Paketi ×1 kazan)",
+          "choice2": "2. Mavi Tavşan (Destenden rastgele 1 kart kaybet, Nadir Yadigâr ×1 kazan)",
+          "choice3": "3. Beyaz Tavşan (Sorunsuz ayrıl)"
+        }
+      }
+    },
+    "181": {
+      "0": {
+        "text": "Ormanın sisleri arasından buraya ait olmayan bir koku süzüldü… eski parşömen, siyah çay ve birazcık kütüphane tozu. Duraksayan vampir kız, ilerideki daldan sarkan bir çift siyah yarasa kanadı gördü.",
+        "choices": {
+          "choice1": "1. Ona seslen"
+        }
+      },
+      "1": {
+        "text": "\"Ayy…! Flandre Hanım!\" Dalın üstündeki figür neredeyse düşecek oldu; panikle göğsündeki kalın kitaba sarıldı, kızıl-kahve saçları darmadağındı. Boynunu içine çeken Koakuma bakışlarını kaçırıyordu — belli ki kütüphane işleri için dışarı çıkmamıştı.",
+        "choices": {
+          "choice1": "1. Blöfünü gör"
+        }
+      },
+      "2": {
+        "text": "Koakuma kulaklarına kadar kızarıp Sakuya Hanım'ın peşinden meraktan gizlice çıktığını itiraf etti; görünüşe göre bu gece yaramazlık yapan tek kişi sen değildin… Peki onunla ne yapacaksın?",
+        "choices": {
+          "choice1": "1. Yanına al (Tüm takım 5 Can kaybeder, \"Koakuma\" yoldaşını ve ona özel kart paketini kazan)",
+          "choice2": "2. Seni kollaması için geri gönder (Altın ×20, Kristal ×1 kazan)"
+        }
+      }
+    },
+    "182": {
+      "0": {
+        "text": "Patikanın kenarında kabuğu genişçe soyulmuş kuru bir yaşlı sedir duruyordu. Orman örtüsünden süzülen ay ışığında vampir kız, çıplak oduna oyulmuş irili ufaklı yarıklar gördü.",
+        "choices": {
+          "choice1": "1. Okumak için eğil"
+        }
+      },
+      "1": {
+        "text": "Bir tür kadim yazıya benziyordu; Kızıl Sis Olayı'ndan bugüne Gensokyo'da tanıdığın hiç kimse böyle şeyler yazmazdı. Yararlı mı zararlı mı, kestirmek mümkün değildi.",
+        "choices": {
+          "choice1": "1. Oyukların üzerinden elinle geç (Sonraki 3 savaşın başında 1 fazla kart çek)",
+          "choice2": "2. İşaretleri kopyala (\"Kutsal Oyma\" yadigârını kazan)",
+          "choice3": "3. Gözlerini kaçırıp ayrıl"
+        }
+      }
+    },
+    "183": {
+      "0": {
+        "text": "Ormandaki sığ bir derenin kenarından şıpırtılar ve kısık söylenmeler geliyordu: \"Tuhaf, buraya düşürdüğüme yemin ederim…\"\n\nEğreltiotlarını aralayan vampir kız, yeşil kasketli bir kızın su birikintisinin başında çömelip iki kolunu birden bulanık suya daldırdığını gördü.",
+        "choices": {
+          "choice1": "1. Bakmak için yaklaş"
+        }
+      },
+      "1": {
+        "text": "Hışırtıdan ürken kappa içgüdüyle sırt çantasına sarıldı; vampir kızımızı görünce ise derin bir oh çekti. \"Hey, oradaki! Suyu bulandırma da, bir kese parıl parıl hassas parça düşürdüm az önce!\"\n\nSırılsıklam ellerini sallayarak işaret etti: \"Suya girip benim için biraz yoklarsan karşılığını bol keseden veririm.\"",
+        "choices": {
+          "choice1": "1. Parçaları çıkarmasına yardım et (Tüm takım 10 Can kaybeder, Kristal ×3 kazan)",
+          "choice2": "2. Kaya üzerindeki küçük keseyi aşır (Rastgele 1 Sıradan Kart Paketi kazan, sonraki savaşta başlangıç Enerjisi -1)",
+          "choice3": "3. Doğrudan ayrıl"
+        }
+      }
+    },
+    "184": {
+      "0": {
+        "text": "Ormanın derinliklerinden birden müzik yükseldi: önce tiz bir keman kayması, hemen ardından boğuk klavye akorları ve ürpertici ölçüde neşeli bir trompet…\n\nBöyle bir müziği hiç duymamıştın; bu çalgılara ancak Dış Dünya'da rastlanırdı…",
+        "choices": {
+          "choice1": "1. Dikkatle dinle"
+        }
+      },
+      "1": {
+        "text": "Müzik gittikçe yükseldi; kaşlarını çatan vampir kız sesi izleyip bir çalılığın önüne vardı.\n\nAy ışığının aydınlattığı açıklıkta gözleri kapalı, kendinden geçmiş hâlde çalan üç Poltergeist kız havada süzülüyordu; çalgılarının çevresinde bükülmüş ses dalgaları kıvrılıyordu. Trompetli olan seni fark edip diğer ikisine seslendi: \"Asılın kızlar, yeni bir dinleyicimiz var! Bu küçük hanım en yeni başyapıtımız Ağıt'ı dinlemek istiyor~\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "185": {
+      "0": {
+        "text": "Dolanmış ağaç köklerinin gölgesinde, avuç içi büyüklüğünde yıpranmış bir taş türbe eğri büğrü duruyordu.\n\nÖnündeki küflü ahşap tepside yeşermiş birkaç eski bakır para ve buruşup kararmış bir meyve vardı…",
+        "choices": {
+          "choice1": "1. Taş türbeyi incele"
+        }
+      },
+      "1": {
+        "text": "Bu ıssız türbe uğursuz bir hava yayıyordu; tepsiye baktıkça parmak uçların karıncalanıyor, bakışlarına kapılmış elin farkına varmadan ona uzanıyordu.",
+        "choices": {
+          "choice1": "1. Tepsideki bakır paraları kap (Tüm takım 8 Can kaybeder, Altın ×30 kazan)",
+          "choice2": "2. Buruşuk kara meyveden bir ısırık al (Sonraki savaşta başlangıç Enerjisi -1, tüm takım 2 Can iyileşir)",
+          "choice3": "3. Kendini zorlayıp arkanı dön ve ayrıl (Tüm takım 3 Can kaybeder)"
+        }
+      }
+    },
+    "186": {
+      "0": {
+        "text": "Bambu ormanının kıyısından keskin bir rüzgâr yarma sesi geçti. Eğik bir kılıcın sırtını yoluna çekip bir bambu kütüğüne çevikçe inen beyaz saçlı, sivri kulaklı tengu kız yuvarlak kalkanını hafifçe kaldırdı ve burnunu teyakkuzla oynattı…",
+        "choices": {
+          "choice1": "1. Durup onu süz"
+        }
+      },
+      "1": {
+        "text": "\"Siyah çay ve kan kokusu… Kızıl Şeytan Konağı'ndan biri mi?\" Kaşlarını çatan Momiji Inubashiri elini kabzasına koyup yarım adım ilerledi. \"Sarı saçlar… vampir… Şu burnunu her yere sokan tengu muhabirini tanıyor musun? Senden bahsettiğini hatırlıyorum…\"",
+        "choices": {
+          "choice1": "1. Başını yana eğip bak"
+        }
+      },
+      "2": {
+        "text": "\"Bir dakika… üstüne neden bu kadar yoğun ve tuhaf bir ay aurası sinmiş?\" Silahını kınına sokan Momiji'nin yüzü epey asıldı.\n\n\"Ne dersen de, arkadaşımın tanıdığı bir ufaklığı bambu ormanında tek başına bırakamam. Bir süre peşinden geleceğim. Sadece devriye görevi! İyilik olsun diye değil yani!\"",
+        "choices": {
+          "choice1": "1. Yardım etmesine izin ver (Altın ×50 kaybet, \"Momiji Inubashiri\" yoldaşını ve ona özel kart paketini kazan)",
+          "choice2": "2. Youkai Dağı'na geri gönder (Altın ×30, Kristal ×1 kazan)"
+        }
+      }
+    },
+    "187": {
+      "0": {
+        "text": "ÇIT! Kör edici bir kamera flaşı patladı; vampir kız gözlerini kamaşmaktan yumuverdi.",
+        "choices": {
+          "choice1": "1. Gözlerini kapa"
+        }
+      },
+      "1": {
+        "text": "\"Ehehehe—!\" Bambu kümesinin arkasından elinde kamerasıyla kara bir gölge fırladı. Onu çoktandır görmemiştin; Gensokyo'ya yeni taşındığınızda ve Kızıl Sis Olayı sırasında uğramasının dışında bu tengu muhabiri pek oynamaya gelmezdi… Muhabirler böyle oluyor herhâlde.\n\n\"Kıpırdama, kıpırdama! Bir kare daha! 'Kızıl Şeytan Konağı'nın Küçük Hanımı Gece Yarısı Bambu Ormanına Tek Başına Daldı' başlığı nasıl?! Yarının gazetesi kurtuldu~\" Yarı çömelmiş hâlde yüzüne karşı muzipçe sırıttı.",
+        "choices": {
+          "choice1": "1. \"Olmaz, Ablam bana kızar.\""
+        }
+      },
+      "2": {
+        "text": "\"Aaa, oyunbozan! Tam da büyük bir haber yakalamışken…\" Elini sallayan tengu muhabiri iç çekti…\n\n\"Asıl büyük haber gökteki ay değil mi…? Fark etmiyor musun…?\" diye mırıldandı vampir kızımız kısık sesle.\n\n\"Öyle mi…? Bakınca gerçekten biraz tuhaf duruyor… fazla büyük gibi… Sen söylemesen fark etmezdim bile!\"",
+        "choices": {
+          "choice1": "1. \"Çekil yolumdan, daha ileri gideceğim.\""
+        }
+      },
+      "3": {
+        "text": "\"Bu ne acele canım? Benimle sohbet etmeye pek hevesli değilsin… Kameradaki fotoğrafları silmemi istiyorsan ufak bir bedeli olacak~\"",
+        "choices": {
+          "choice1": "1. Dövüşe hazırlan. (3 tur içinde Bunbun'un XX puanlık kalkanını kır) Röportaj Kart Paketi kazan (ana hikâyedekiyle aynı)"
+        }
+      }
+    },
+    "188": {
+      "0": {
+        "text": "Yol kenarında yarılmış kuru bir bambu yatıyordu; içi boş boğumundan loş yeşil bir ışık sızıyordu. Vampir kızımız duraksadı…\n\nYarığın derinliğinde yarı saydam bir çıngıraklı cırcırböceği oturuyordu; ince kanatları hiç kıpırdamadığı hâlde tertemiz bir \"çın çın\" sesi yayıyordu.",
+        "choices": {
+          "choice1": "1. Kulağını yaklaştır"
+        }
+      },
+      "1": {
+        "text": "Kulağını yarığa dayadığında bambunun içinden kuru yaprakları ezen çizmelerin hışırtısı, rüzgârı yaran bir bıçağın soğuk ıslığı ve hatta az önce bambu ormanından yürüyüşünün birebir sesi yükseldi.",
+        "choices": {
+          "choice1": "1. Sonuna kadar dinle (Tüm takım 6 Can kaybeder, \"Çıngıraklı Cırcırböceği\" yadigârını kazan)",
+          "choice2": "2. Geri çekilip ayrıl"
+        }
+      }
+    },
+    "189": {
+      "0": {
+        "text": "Koridorda yürürken ahşap dolabın arkasından bastırılmış hıçkırıklar geldi… döşeme tahtalarına vuran hafif bir \"tık tık\" tahta sesi de karışıyordu.\n\nVampir kız aralığa göz atınca, kül beyazı uzun kulaklı küçük bir youkai tavşanının büzülüp yarım bir ahşap havan tokmağına var gücüyle sarıldığını gördü…",
+        "choices": {
+          "choice1": "1. Dolabın kapağını tıklat"
+        }
+      },
+      "1": {
+        "text": "\"İii! Beni geri götürmeyin! Altmış yedinci deney sıvısını bir yudum daha içemem artık!\"\n\nYüzünü pençeleriyle kapatan küçük tavşan iki saniye sonra parmaklarının arasından göz ucuyla baktı; karşısında yabancı bir kız durduğunu görünce sertçe yutkundu…\n\n\"Ş-şey… Usta'nın kaçakları yakalamak için gönderdiği biri değilsin, değil mi? Ne olur beni de yanına al, ilaç dövebilirim, yaralarını da sararım…\"",
+        "choices": {
+          "choice1": "1. Onu yanına al (\"Eczacı Tavşan\" yoldaşını kazan)",
+          "choice2": "2. Sakladığı kuru otları al ve gizlenmeye devam etsin (Tüm takım 12 Can iyileşir, Kristal ×2 kazan)"
+        }
+      }
+    },
+    "190": {
+      "0": {
+        "text": "Koridorun köşesinde avuç içi kadar siyah bir toprak küp duruyor; kapağının kenarından incecik beyaz bir buhar sızıyor. Yanındaki arkadaşların ürkerek arkana sindi…\n\nKüpün önünde duran vampir kız burnunu hafifçe kırıştırdı… Korkunç bir kokuydu: acı, yakıcı, genzi yakan…",
+        "choices": {
+          "choice1": "1. Islak bezi kaldırıp bak"
+        }
+      },
+      "1": {
+        "text": "Islak bezin ucunu biraz aralar aralamaz yoğun, boğucu bir koku burnuna ve ağzına yapıştı; küpün içinde kara kabarcıklar fokurduyordu…\n\nAma yavaş yavaş… bu tuhaf, ağır kokudan hoşlanmaya bile başladın… Ne yapacaksın?",
+        "choices": {
+          "choice1": "1. Derin bir nefes çek (Tüm takım 20 Can iyileşir; sonraki savaşta her tur eldeki kart bedelleri 0–3 arası rastgele değişir)",
+          "choice2": "2. Bezi geri kapatıp uzaklaş (Tüm takım 4 Can iyileşir)"
+        }
+      }
+    },
+    "191": {
+      "0": {
+        "text": "\"DAN! DAN!\"\n\nKoridorun derinliklerinden boğuk çarpma sesleri geldi; sanki biri içeride kocaman demir bir kazanı yere vuruyordu. Vampir kızımız sürgülü kapıyı yarım karış açar açmaz boğucu mor bir duman yüzüne fışkırdı.",
+        "choices": {
+          "choice1": "1. İçeri göz at"
+        }
+      },
+      "1": {
+        "text": "Odanın ortasında bel hizasında, üç ayaklı dev bir bronz ocak sağa sola zıplıyordu; gövdesinde yarısı yanmış bir mühür tılsımı yapışmıştı — ve seni fark etti…\n\nBirden olduğu yerde donup kalan ocak \"PÜF\" diye cızırdayan koyu mor bir ateş topu tükürdü; dikkat et!",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan"
+        }
+      }
+    },
+    "192": {
+      "0": {
+        "text": "Ormanın derinliğindeki açıklıkta, pirinç kenarlı küçük bir ahşap sandık dosdoğru duruyordu; kapağı yarı aralıktı ve arasından altın rengi göz alıcı bir ışık sızıyordu.\n\nVampir kızımız duraksadı: kuş uçmaz kervan geçmez bir yerde sandığın gökten zembille inmeyeceği belliydi ama altın gibi parıldayan bir sandığa kim hayır diyebilirdi ki!?",
+        "choices": {
+          "choice1": "1. Kapağı aç"
+        }
+      },
+      "1": {
+        "text": "\"PUF!\"\n\nBeyaz bir duman patladı; altın ışık anında birkaç kuru yaprağa dağılıverdi.\n\nDumanın içinden önlüklü, kocaman tüylü kuyruklu bir youkai bake-danuki fırladı; karnını tutarak yerlerde yuvarlanmaya başladı. \"Bahahaha, oltaya düştün! Madem geldin, geçiş ücretini bırakmadan gidemezsin!\"",
+        "choices": {
+          "choice1": "1. Seni küçük haydut — savaşa hazırlan!"
+        }
+      }
+    },
+    "193": {
+      "0": {
+        "text": "Koridorun köşesinde rengi solmuş altın varaklı bir paravan duruyordu; üzerine koyu mürekkeple tek ayak üstünde duran bir turna çizilmişti… Vampir kızımız önünden geçerken birden ensesi buz kesti.",
+        "choices": {
+          "choice1": "1. Paravana dönüp bak"
+        }
+      },
+      "1": {
+        "text": "Resimdeki turna başını çevirmiş, zifiri mürekkep altın varağın üzerinden \"dam, dam\" döşemeye akıyordu.\n\nHemen ardından o ince kara turna, kırık ay ışığına bulanmış kanatlarını açıp paravandan sessizce dışarı adım attı ve boş göz çukurlarını sana dikti.\n\nGeri dönüş yolu çoktan kara mürekkeple ıslandı — dikkat et!",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "194": {
+      "0": {
+        "text": "Otların arasında büyük bir masal kitabı yatıyordu… Sayfaları gece rüzgârında açılmıştı; açık duran sayfada gürz tutan bir oyuncak ayı çizili olmalıydı ama orada yalnızca kocaman bir delik kalmıştı…",
+        "choices": {
+          "choice1": "1. Çevreye bak"
+        }
+      },
+      "1": {
+        "text": "Gerçek oyuncak ayı hemen kitabın yanında, elinde iri bir gürzle yatıyordu — belli ki sayfanın içinden çıkmıştı.",
+        "choices": {
+          "choice1": "1. Yanına al (\"Oyuncak Ayı Şövalye\" yoldaşını kazan)",
+          "choice2": "2. Sayfaya geri koy (\"Kayıp Bölüm A\" kazan)"
+        }
+      }
+    },
+    "195": {
+      "0": {
+        "text": "\"Pat\" diye bir sesle zifiri siyah minik bir yarasa ağaç gövdesine kafa üstü çarptı ve sersem sersem vampir kızın ayaklarına yuvarlandı.",
+        "choices": {
+          "choice1": "1. Aşağı bakıp incele"
+        }
+      },
+      "1": {
+        "text": "Kanatlarını sendeleyerek toplayan minik yarasa kızın çizmelerine sokuldu. Kızıl Şeytan Konağı'nın kan ve siyah çay kokusunu alınca yalnızca vampir kızımızın anlayabildiği bir dille \"cik cik\" ötmeye başladı…",
+        "choices": {
+          "choice1": "1. Bir damla kan ver (Flan 5 Can kaybeder, Kristal ×1 kazan)",
+          "choice2": "2. Peşinden git (Altın ×25 kazan)"
+        }
+      }
+    },
+    "196": {
+      "0": {
+        "text": "Yosun tutmuş bir alandan geçerken uzakta bembeyaz tek bir çiçek gördün; yanında başka tek bir ot bile bitmemişti…",
+        "choices": {
+          "choice1": "1. Bakmak için yaklaş"
+        }
+      },
+      "1": {
+        "text": "Yakındaki dikenler kızın tenini hafifçe çizdi; çiçek sanki taze kanın kokusunu almış gibi uçuk kızıl bir renge büründü ve bir şey dilenir gibi salındı.",
+        "choices": {
+          "choice1": "1. Üzerine bir damla kan damlat (Flan 3 Can kaybeder, rastgele 1 Kan kartı kazan)",
+          "choice2": "2. Nektarının kokusunu içine çek (Tüm takım 6 Can iyileşir)"
+        }
+      }
+    },
+    "197": {
+      "0": {
+        "text": "\"Vızz… vızzzz…\"\n\nVampir kız etrafında dönen birkaç sivrisineği daha yeni kovmuştu ki ileriden çok daha yüksek bir vızıltı yükseldi…",
+        "choices": {
+          "choice1": "1. Başını kaldır"
+        }
+      },
+      "1": {
+        "text": "Ağaç tepelerinin gölgesinden, yumruk büyüklüğünde koyu kırmızı sivrisinek youkailerinden oluşan yoğun bir sürü süzüldü; yazın meyve ağaçlarına üşüşen baş belaları gibi…\n\nGörünüşe göre vampir kızımızı ayaklarına kadar gelmiş yürüyen bir ziyafet sanıyorlardı.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "198": {
+      "0": {
+        "text": "\"Ayy! F-Flandre Hanım!\" Bambuların arkasından nefes nefese bir peri hizmetçi fırladı; göğsüne Kızıl Şeytan Konağı'nın armasını taşıyan küçük bir ahşap sepeti sımsıkı bastırıyordu.",
+        "choices": {
+          "choice1": "1. Burada ne işi olduğunu sor"
+        }
+      },
+      "1": {
+        "text": "Soluk soluğa anlatmaya başladı küçük peri: \"Patchouli Hanım beni çağırıp bu gece Flandre Hanım'ın da pek yerinde duramayacağını söyledi ve bunu size getirmemi istedi! Bu kadar hızlı yürüyeceğinizi hiç tahmin etmemiştim…\"\n\nSepetine uzanıp kırmızı kurdeleyle bağlanmış küçük bir cam şişe çıkardı; içinde berrak, koyu kırmızı bir sıvı çalkalanıyordu.",
+        "choices": {
+          "choice1": "1. Tek başına iç (Flan 15 Can iyileşir)",
+          "choice2": "2. Paylaş (Tüm takım 8 Can iyileşir)"
+        }
+      }
+    },
+    "199": {
+      "0": {
+        "text": "Sık bambu gölgelerini aralayınca ileride hiç yakışmayan küçük bir yuvarlak masa gördün; üzerinde ince işlenmiş bir çay takımı duruyor, demliğin ağzından hâlâ buhar tütüyordu… Az önce kesin biri buradaydı.",
+        "choices": {
+          "choice1": "1. Yaklaşıp kokla"
+        }
+      },
+      "1": {
+        "text": "Siyah çay kokusu… Fincanın kenarında hâlâ sıcaklık vardı ama çevrede kimseler yoktu; burada oturan her kimse sen varmadan az önce kalkıp gitmiş olmalıydı…\n\nHafifçe homurdanan vampir kızımız o parıl parıl gümüş çay takımına gözlerini dikti.",
+        "choices": {
+          "choice1": "1. Kendine bir fincan koyup iç (Tüm takım 12 Can iyileşir)",
+          "choice2": "2. Gümüş çay takımını olduğu gibi aşır (Flan 5 Can kaybeder, Altın ×45 kazan)"
+        }
+      }
+    },
+    "200": {
+      "0": {
+        "text": "Yol kenarındaki kuru bir bambuya soğuk parıltılı gümüş bir haç çivilenmişti; metrelerce öteden bile dibindeki kutsal suyun mide bulandıran kokusu geliyordu.",
+        "choices": {
+          "choice1": "1. Kaşlarını çatıp yaklaş"
+        }
+      },
+      "1": {
+        "text": "Herhâlde Dış Dünya'dan gelen ne idüğü belirsiz bir vampir avcısının bıraktığı acemice bir tuzaktı — gülünç derecede ilkeldi.",
+        "choices": {
+          "choice1": "1. Sızlamaya aldırmadan söküp at (Flan 10 Can kaybeder, 1 Sıradan Yadigâr kazan)",
+          "choice2": "2. Uğraşmaya değmez — etrafından dolan"
+        }
+      }
+    },
+    "201": {
+      "0": {
+        "text": "Bambular burada birden yarılarak geniş bir açıklığa açıldı; ay ışığının altında biri uzun, biri ufak iki siluet durmuş, ufuktaki o kocaman sahte dolunayı süzüyordu.",
+        "choices": {
+          "choice1": "1. Dur"
+        }
+      },
+      "1": {
+        "text": "Gümüş saçlı baş hizmetçi yarı dönmüştü bile; önündeki dantel başlıklı vampir kız ise ağır ağır arkasını döndü ve kızıl göz bebekleri bir anlığına büyüdü.",
+        "choices": {
+          "choice1": "1. Yarım adım geri çekil"
+        }
+      },
+      "2": {
+        "text": "Remilia gözlerini kırptı. \"Az önce Sakuya'ya kardeşimin bu gece ne kadar da şüpheli bir şekilde sessiz olduğunu söylüyordum — şimdiki Flandre hayatta uslu durup evde kalmaz.\"",
+        "choices": {
+          "choice1": "1. Ablanı süz"
+        }
+      },
+      "3": {
+        "text": "\"Bana niye öyle bakıyorsun! Ben olay çözüyorum!\"\n\nÇenesini gururla kaldıran Remilia'nın kızıl büyüsü gece rüzgârında dalgalanıp çevredeki bütün bambuları yere eğdi.\n\n\"Görünüşe göre Patchy seni evde tutamamış. Ee? Hâlâ ilerlemeyi mi düşünüyorsun?\"",
+        "choices": {
+          "choice1": "1. Eve dönmeye niyetim yok"
+        }
+      },
+      "4": {
+        "text": "Kardeşinin tek adım geri atmadığını gören Remilia kızıl gözlerini kısıp usulca kıkırdadı. \"İlerlemek mi istiyorsun? Olmaz demiyorum… ama önce ablana bunu başarabilecek güçte olduğunu kanıtlaman gerek.\"\n\nSon sözü sönmeden avucunda kan ışığına bürünmüş koyu kızıl bir mızrak belirdi; neredeyse aynı anda Sakuya'nın parmakları arasındaki bıçaklar da soğuk soğuk parladı.\n\n\"Bağışlayın beni, Flandre Hanım.\"",
+        "choices": {
+          "choice1": "1. Baş Düşman savaşına hazırlan!"
+        }
+      }
+    },
+    "203": {
+      "0": {
+        "text": "Bir çalılığın yanından geçerken toprağa yarı gömülü eski bir ahşap sandık gördün; üzerinde kızın başından bile büyük bir kâğıt zar duruyordu… yanında da kalın bir kural kitabına sarılmış kara bir kedi oturuyordu.\nDur bir dakika, sahnede olmamam gerekiyordu — ay neyse boş ver…",
+        "choices": {
+          "choice1": "1. Bakmak için yaklaş"
+        }
+      },
+      "1": {
+        "text": "Kitabı şak diye kapatan kara kedi başını yana eğip göz kırptı. \"Bana öyle bakma, KP'nin sahneye inmesi çok normal! Kurallara göre şimdi vampir kızımızın bir Gözlem sınaması atması gerekiyor.\"",
+        "choices": {
+          "choice1": "1. Zar at (Gözlem D6)",
+          "choice2": "2. Atmayacağım — kaçtım!"
+        }
+      }
+    },
+    "204": {
+      "0": {
+        "text": "Açıklığın ortasında yalnızca kesikli çizgilerden ibaret beyaz bir kâğıt süzülüyordu; hemen yanında da dev bir kurşun kalem dikiliydi.",
+        "choices": {
+          "choice1": "1. Kâğıdı dürt"
+        }
+      },
+      "1": {
+        "text": "Kâğıt iki kez sallandı ve küçük bir not düştü: \"Kalem senin için birini kendiliğinden çizecek, miyav!\" Ee — bu gece yanına kim düşecek bakalım?",
+        "choices": {
+          "choice1": "1. Bırak çizsin (Rastgele 1 ana hikâye karakteri kazan)",
+          "choice2": "2. Dev kurşun kalemi sırtlanıp götür (Altın ×65 kazan)"
+        }
+      }
+    },
+    "205": {
+      "0": {
+        "text": "Vampir kız daha derinlere adım atar atmaz manzara bıçak gibi kesildi; ileride kurşun kalem taslakları ve kesikli çizgili kalıplardan başka bir şey yoktu…",
+        "choices": {
+          "choice1": "1. İleri göz at"
+        }
+      },
+      "1": {
+        "text": "Koca bir kurşun kaleme sarılmış nekomata harıl harıl karalıyordu… \"Haa? Nasıl bu kadar çabuk geldin miyav… Bu sayfayı daha bitirmedim ki! Şurada biraz dinlen ya da doğrudan ileri geç, miyav!\"",
+        "choices": {
+          "choice1": "1. Çizimi bitirmesini bekle (Tüm takım 12 Can iyileşir)",
+          "choice2": "2. Çizilmiş bir eşyayı aşır (Kristal ×1 kazan)"
+        }
+      }
+    },
+    "206": {
+      "0": {
+        "text": "Bambu gölgelerini aralayınca karşına birden eski birinci katman ormanının manzarası çıktı — ortadan çapraz bir kat izi geçiyor, yalnızca sağ üst köşesi hafifçe kıvrılıyordu…",
+        "choices": {
+          "choice1": "1. Çevreye bakın"
+        }
+      },
+      "1": {
+        "text": "Kara nekomata yine bir sonraki sayfanın çizimleriyle boğuşuyordu. \"Dur bir dakika, sen neden buradasın… Eyvah, bu geçen bölümün sayfası değil mi…?! Yanlış sayfayı çevirmişim, miyav!\"",
+        "choices": {
+          "choice1": "1. Eski sayfayı karıştır (Kristal ×2 kazan)",
+          "choice2": "2. Sayfayı geri çevirmesi için sıkıştır (Altın ×40 kazan)"
+        }
+      }
+    },
+    "207": {
+      "0": {
+        "text": "Bir bambu kümesinin yanından geçerken arka plan hiçbir uyarı vermeden diklemesine yırtılıverdi…\nYırtılan kâğıdın ardında gece göğü yoktu; yarığa yapışmış akıl almaz büyüklükte tek bir göz vardı — hikâyenin dışından bir varlık dosdoğru sana bakıyordu.",
+        "choices": {
+          "choice1": "1. Olduğun yerde donakal"
+        }
+      },
+      "1": {
+        "text": "Kadim denizlerden Derin İç İmparatorluk'a kadar, tarif edilemez bir dehşet ve bulantı göğsüne kabardı; baş dönmesi seni yutmak üzereydi — bir şey yapmalısın… Ne yapacaksın?",
+        "choices": {
+          "choice1": "1. Dik dik geri bak (Akıl Sağlığı D10)",
+          "choice2": "2. Gözlerini kapatıp kaç (Altın ×65 kaybet)"
+        }
+      }
+    },
+    "208": {
+      "0": {
+        "text": "Vampir kızımız uzun süredir sıkıcı denebilecek kadar sessiz bambuların arasında yürüyordu… ki birden tepesinde \"CART, CART\" diye kâğıt yırtılma sesleri yankılandı ve mantar çizili kâğıt parçaları yağdı.",
+        "choices": {
+          "choice1": "1. Yukarı bak"
+        }
+      },
+      "1": {
+        "text": "\"Bu kısım aşırı yavan oldu, bir canavar ekleyelim miyav!\"\nNekomata kopardığı şekilleri gelişigüzel fırlatınca kızın önünde kocaman mantar canavarları dikiliverdi.",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "209": {
+      "0": {
+        "text": "Eientei'nin koridorunda yürürken önünde duran nekomata youkaisi masal kitabını havaya kaldırıp yüksek sesle okumaya başladı…\n\"Vampir kız çok yorulmuş, bu yüzden uslu uslu evine dönmüş miyav… Son!\"",
+        "choices": {
+          "choice1": "1. Sözünü kes!"
+        }
+      },
+      "1": {
+        "text": "\"Hayatta öyle bir şey yapmam!\"\nEllerini beline dayayıp yanaklarını şişiren vampir kızımız kara kediye kararlı bir itiraz sundu. Elbette itiraz kabul edildi — ortalığı karıştıran nekomatayı ensesinden yakalayıp masal kitabının dışına fırlatıverdin.",
+        "choices": {
+          "choice1": "1. Soluklan (Tüm takım 8 Can iyileşir)",
+          "choice2": "2. İlerlemeye devam et (Flan 10 Can kaybeder, Nadir Kart Paketi ×1 kazan)"
+        }
+      }
+    },
+    "210": {
+      "0": {
+        "text": "Koridor, 1'den 20'ye kadar sayılarla kaplı dev bir yirmi yüzlü kâğıt zar tarafından tamamen tıkanmıştı.",
+        "choices": {
+          "choice1": "1. Kâğıt zarı tıklat"
+        }
+      },
+      "1": {
+        "text": "Kâğıt zar tok bir sesle yankılandı.\nÜzerinden pati yazısıyla yazılmış bir not daha süzüldü… \"Buraya kadar geldiysen son çok yakın demektir miyav — son bir Şans sınaması denemek ister misin, miyav?\"",
+        "choices": {
+          "choice1": "1. Zar at (Şans D20)",
+          "choice2": "2. İçimden gelmiyor — pas!"
+        }
+      }
+    },
+    "211": {
+      "0": {
+        "text": "Çalıların arkasından hafif bir parazit cızırtısı geldi. Dalları aralayan vampir kızımız, kulaklık takmış bir ay tavşanının köklere sinmiş, elindeki küçük kara kutuya fısıltıyla rapor verdiğini gördü…\n\"Anlaşıldı, Yagokoro Hanım. Ay Başkenti'nin gizli keşif birliği az önce iniş yaptı…\"",
+        "choices": {
+          "choice1": "1. Omzuna dokun"
+        }
+      },
+      "1": {
+        "text": "\"İİİ!!!\" Tavşanın kulakları korkudan dimdik kesildi; kara kutu az kalsın elinden uçuyordu.\nKarşısındakinin Ay Başkenti'nin askeri polisi olmadığını anlayınca göğsünü tutup nefes nefese kaldı… ardından sırrını saklaman için panikle ceplerini karıştırmaya koyuldu.",
+        "choices": {
+          "choice1": "1. Sus payını al (Altın ×40 kazan)",
+          "choice2": "2. İletişim kristaline el koy (Flan 10 Can kaybeder, Kristal ×2 kazan)"
+        }
+      }
+    },
+    "212": {
+      "0": {
+        "text": "Bir virajı dönerken… vampir kız tepesindeki dallarda bir şeyin takılı olduğunu sezdi.\nHım… küçük beyaz bir paraşüt, altında gümüş rengi yalıtımlı bir sandık sarkıyordu; göstergesi hâlâ yavaş yavaş yeşil yanıp sönüyordu.",
+        "choices": {
+          "choice1": "1. Sandığı aşağı çek"
+        }
+      },
+      "1": {
+        "text": "Mandalı \"tık\" diye açınca serin bir buğu yayıldı: içeride hâlâ yumuşacık bir kutu üç renkli dango, altında da parıl parıl iki yedek pil duruyordu… Vay canına, gökten gece atıştırmalığı yağıyor resmen.",
+        "choices": {
+          "choice1": "1. Dangoları silip süpür (Tüm takım 15 Can iyileşir)",
+          "choice2": "2. Yedek pilleri al (Kristal ×1, Altın ×30 kazan)"
+        }
+      }
+    },
+    "213": {
+      "0": {
+        "text": "Orman açıklığına tatlı, kızarmış dango kokusu yayılıyordu. Otları araladığında bir sandığın üzerinde bağdaş kurup dango çiğneyen turuncu saçlı bir ay tavşanı gördün…\nArkasındaki kıvırcık mavi saçlı ay tavşanı ise seni önce fark etti; elini kulaklığına yapıştırıp bağırdı: \"Ringo'yu çağır! Ringo! On adım ileride yüksek yoğunluklu yeryüzü kirliliği tespit edildi!!!\"",
+        "choices": {
+          "choice1": "1. Ortaya çıkıp karşılarına dikil"
+        }
+      },
+      "1": {
+        "text": "\"Bağırma artık Seiran, hemen yanında oturuyorum. Çok gürültü yapıyorsun.\"\nAğzındaki dangoyu yutan Ringo ellerini çırpıp ayağa kalktı ve vampir kızımızı baştan aşağı süzdü. \"Hım… Teslim etmek için gerçek bir vampir yakalasak bu yılın ikramiyesi garantidir, değil mi?\"",
+        "choices": {
+          "choice1": "1. Baş Düşman savaşına hazırlan!"
+        }
+      }
+    },
+    "214": {
+      "0": {
+        "text": "Bambu yolunun kenarında dumanı tüten sığ bir krater vardı; dibinde gümüş bir metal kutu yatıyordu — hiç şüphesiz Ay'dan düşmüş tuhaf bir makine daha…",
+        "choices": {
+          "choice1": "1. Çömelip dürt"
+        }
+      },
+      "1": {
+        "text": "Kendi kendini denetler gibi \"bip bip\" öten makinenin ekranından Ay Başkenti yazıları akıp geçti — hiçbir şey anlaşılmıyordu. Planın ne?",
+        "choices": {
+          "choice1": "1. Rastgele düğmelere bas (Flan 6 Can kaybeder, rastgele 1 Sıradan Kart Paketi kazan)",
+          "choice2": "2. Hurda diye satmak için tekmele (Altın ×35 kazan)"
+        }
+      }
+    },
+    "215": {
+      "0": {
+        "text": "Bambu patikasının ayrımına buz gibi mavi bir ışık yakan gümüş-beyaz bir metal kazık çakılmıştı… Bir Ay düzeneği daha.\nVampir kızımız yaklaşır yaklaşmaz kazıktan tiz bir alarm koptu: \"UYARI! Özel sınıf ölümsüz kirlilik tespit edildi — zorunlu sterilizasyon başlatılıyor!\"",
+        "choices": {
+          "choice1": "1. Nefesini tut"
+        }
+      },
+      "1": {
+        "text": "Ama yarım saniye geç kalmıştın.\nİliklere işleyen renksiz, buz gibi bir sis yüzüne püskürdü — vampir kızımızın canı fena yandı.",
+        "choices": {
+          "choice1": "1. Bu aptal direği paramparça et (Flan 12 Can kaybeder)",
+          "choice2": "2. Ağzını burnunu kapatıp dalıp geç (Tüm takım 6 Can kaybeder, Altın ×20 kazan)"
+        }
+      }
+    },
+    "216": {
+      "0": {
+        "text": "İlerideki bambu ormanının geniş bir kesimi kömüre dönmüştü… Havada tavşan kulağı antenli iki küresel dron süzülüyor, lazer namlularıyla çevreyi tarıyordu.",
+        "choices": {
+          "choice1": "1. Olduğun yerde dur"
+        }
+      },
+      "1": {
+        "text": "İki demir küre de tek gözlerini aynı anda çevirip kızıl nişangâhlarını vampir kıza kilitledi…\nBambuların arasında soğuk, yapay bir ses yankılandı: \"Büyük hareketli kirlilik kaynağı saptandı. Olduğu yerde buharlaştırma protokolü uygulanıyor.\"",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "217": {
+      "0": {
+        "text": "Bu geceki sahte dolunay Ay Başkenti ile yeryüzü arasındaki geçidi kesmişti — yine de koridor korkuluğunun kenarında nadir bir göksel ziyaretçi sakin sakin oturuyordu…",
+        "choices": {
+          "choice1": "1. Durup göz göze gel"
+        }
+      },
+      "1": {
+        "text": "Tek kelime etmeden sessizce gülümsedi; Eientei'yi altüst etmeni büyük bir keyifle izliyor gibiydi… yoksa onun sahneye çıkış sırası henüz gelmemiş miydi?",
+        "choices": {
+          "choice1": "1. Konuşması için işaret et (Takımın Canı rastgele yeniden dağıtılır)",
+          "choice2": "2. Hediyesini alıp ayrıl (Kristal ×2 kazan)"
+        }
+      }
+    },
+    "218": {
+      "0": {
+        "text": "Koridorun önündeki döşemede, Ay Başkenti araştırmacılarının bıraktığı geçici bir yaşam alanını andıran parlayan gümüş diskler diziliydi. Vampir kızımız içeri adım atar atmaz ayaklarının altından yerçekimi — ve kendi nefesinin sesi bile — yok oluverdi.",
+        "choices": {
+          "choice1": "1. Dengeni topla"
+        }
+      },
+      "1": {
+        "text": "Aygıt koridorun bu küçük parçasını Ay'daki Sükûnet Denizi'ni andıran seyrek, düşük yerçekimli bir bölgeye dönüştürmüştü — tozsuz, rüzgârsız, tam Ay Başkentlilerin sevdiği gibi… ve ölümcül derecede havasız. Elbette vampir kızımız henüz bir Ay Başkentliyle tanışmamıştı.",
+        "choices": {
+          "choice1": "1. Diskleri paramparça et (Flan 15 Can kaybeder)",
+          "choice2": "2. Süzülerek dosdoğru geç (Tüm takım 8 Can kaybeder, Kristal ×1 kazan)"
+        }
+      }
+    },
+    "219": {
+      "0": {
+        "text": "Yol kenarındaki çalılıkların arasında ince işçilikli, bambu örgü bir ot sepeti yatıyordu — sıradan bir dağ köylüsünün eşyasına hiç benzemiyordu; havada hâlâ şifalı ot kokusu dolaşıyordu…",
+        "choices": {
+          "choice1": "1. Sepeti karıştır"
+        }
+      },
+      "1": {
+        "text": "Sahipsiz sepetten hafifçe parlayan birkaç tuhaf ot döküldü; en dipte ise işe yarar görünen iki paket kuru şifalı ot saklıydı.",
+        "choices": {
+          "choice1": "1. Parlayan tuhaf otu al (Kristal ×1 kazan)",
+          "choice2": "2. Şifalı otları çıkarıp paylaştır (Tüm takım 6 Can iyileşir)"
+        }
+      }
+    },
+    "220": {
+      "0": {
+        "text": "Bambu ormanının derinliklerindeki bir açıklıkta, gökteki sahte dolunaya doğru sayısız soluk ışık yansıtan, hassasça dönen gümüş bir usturlap duruyordu… Burada kesin bir bit yeniği vardı.",
+        "choices": {
+          "choice1": "1. Usturlaba yaklaş"
+        }
+      },
+      "1": {
+        "text": "Tabanının çevresine birkaç ilaçlı ok saçılmış, düzenli gelip gidenlerin ayak izleri kalmıştı.\n\nBu usturlap hiç hayra alamet değildi — muhtemelen doğrudan o sahte ayla bağlantılıydı.",
+        "choices": {
+          "choice1": "1. Usturlabı parçala (Flan 12 Can kaybeder, sonraki savaşta başlangıç Enerjisi -1)",
+          "choice2": "2. Dokunmadan arkanı dön ve ayrıl"
+        }
+      }
+    },
+    "221": {
+      "0": {
+        "text": "İlerideki bambu sisi hafifçe mora çalmış, havada rengârenk kanat pulları parıldayarak uçuşmaya başlamıştı.",
+        "choices": {
+          "choice1": "1. Sisi yelpazele"
+        }
+      },
+      "1": {
+        "text": "Vampir kız eliyle sisi dağıtmaya çalışırken bambu tepelerinden ay ışığında pulları parlayan birkaç tekinsiz dev güve fırladı. Hıh — kim bilir hangi eczacının beslediği \"zehirli böcekler\" bunlar…",
+        "choices": {
+          "choice1": "1. Savaşa hazırlan!"
+        }
+      }
+    },
+    "222": {
+      "0": {
+        "text": "Koridor köşesindeki alçak sehpanın üzerinde ağzı açık beyaz porselen bir ecza çömleği duruyordu… Acaba içinde ne vardı? Merakla ağzına eğilen vampir kızımız, içinde dipsiz, ağır ağır dönen minyatür bir yıldızlı gökyüzü buldu…",
+        "choices": {
+          "choice1": "1. Çömleğin ağzına bak"
+        }
+      },
+      "1": {
+        "text": "O yıldız tozuna odaklandığın an korkunç, ezici bir çekim gücü hem bakışlarına hem de kanına yapıştı — çabuk bir şey yapmalısın…",
+        "choices": {
+          "choice1": "1. Zorla biraz yıldız tozu avuçla (Tüm takım 12 Can kaybeder, Kristal ×2 kazan)",
+          "choice2": "2. Bakışlarını koparıp hızla geri sıçra (Flan 6 Can kaybeder)"
+        }
+      }
+    },
+    "223": {
+      "0": {
+        "text": "Koridorun bu kısmındaki gizemli bir odanın her yanı karmaşık yıldız falı denklemleriyle doluydu.\n\nTepedeki sahte ay hafifçe dengesiz gibiydi; yerdeki düzen çizgileri ise bariyeri onarıyordu…",
+        "choices": {
+          "choice1": "1. Odaya gir"
+        }
+      },
+      "1": {
+        "text": "Ayak tabanları denklemlere değer değmez gücü aşağı doğru çekilmeye başladı; kanatlarındaki kristaller bile kurşun gibi ağırlaştı. Bir seçimle karşı karşıyasın — ne yapacaksın?",
+        "choices": {
+          "choice1": "1. Denklemleri parçala (Flan 14 Can kaybeder)",
+          "choice2": "2. Hemen dışarı fırlayıp çık (Tüm takım 8 Can kaybeder, Altın ×50 kazan)"
+        }
+      }
+    },
+    "224": {
+      "0": {
+        "text": "Koridorun derinliklerinde tam kapanmamış bir yan kapı duruyordu. İtip içeri giren vampir kızımız… gök cisimleri parşömenleriyle dolu bir çalışma odasıyla karşılaştı; masanın üstünde tuhaf bir şeyler seriliydi.",
+        "choices": {
+          "choice1": "1. Masaya eğilip bak"
+        }
+      },
+      "1": {
+        "text": "Masanın üstünde dev bir yıldız haritası açık duruyordu; üzerinde \"Astronomik Defin\" yazılıydı — kulağa hiç tekin gelmiyordu.\n\nYanındaki notlar her şeyi açıkça yazmıştı: gerçek ayı sahtesiyle değiştir, yeryüzünü kapalı bir odaya mühürle… Görünüşe göre yol boyunca çıkardığın bütün kargaşa bu geceki olayı istemeden çözmüş — ama arkasındaki başsorumlu seni kolay kolay bırakmayacak.",
+        "choices": {
+          "choice1": "1. Kendini hazırla. (Son baş düşman olayını \"Eirin Yagokoro\" ile değiştirir)",
+          "choice2": "2. Sessizce sıvış."
+        }
+      }
+    },
+    "225": {
+      "0": {
+        "text": "Önündeki kâğıt kapıyı kaydırdığında beklediğin gibi serin ay ışığı taşmadı — aksine gözlerinin önüne uçsuz bucaksız, sahte bir yıldızlı gökyüzü serildi.\n\nSayısız gümüş beyazı yıldız yörüngesi odanın havasında saat gibi şaşmaz bir hassasiyetle kenetlenip dönüyor, tepede sallanan o sahte dolunayı ayakta tutuyordu.",
+        "choices": {
+          "choice1": "1. İçeri gir"
+        }
+      },
+      "1": {
+        "text": "İlerideki uzun siluet bir elini hafifçe kaldırıp kendi kendine konuşur gibi mırıldandı: \"Bu gece mühürlü odama dalan şu misafir işlerimi epey bozdu.\"",
+        "choices": {
+          "choice1": "1. Durup onu süz"
+        }
+      },
+      "2": {
+        "text": "Uzun gümüş beyazı örgülü saçlı kadın, neredeyse kendi boyunda gümüş bir uzun yayla arkasını döndü. Vampir kızımızı incelerken yüzünde şaşkınlık izi yoktu — ama sesinin tonundan hafif bir hayret yine de okunuyordu.\n\n\"Başıma bela bir kadim büyük youkai sızdı sanıyordum… Meğer alt tarafı sarı saçlı bir ufaklıkmış…\"",
+        "choices": {
+          "choice1": "1. \"…\""
+        }
+      },
+      "3": {
+        "text": "\"Söyle bakalım, derdin ne? Sadece eğlenmek mi?\" Eirin Yagokoro sana yumuşak bir gülümsemeyle baktı; ama kızın avucunda hafifçe atan kızıl ışığı görünce bir cümle daha ekledi.\n\n\"Tek istediğim Prenses'i korumaktı… siz gece yaratıklarını biraz oyalayıp kapatmaktı bu işi. Ama buraya kadar geldiğine göre sırrımızla birlikte eve dönmene izin veremem.\"",
+        "choices": {
+          "choice1": "1. Laevateinn'i çağır ve sıkıca kavra"
+        }
+      },
+      "4": {
+        "text": "Uzun yayını kıza doğrultup dolunay gibi gerdi; buz gibi yıldız ışığı ve öldürücü ilaç buğusu okun ucunda hızla toplandı.\n\n\"Merak etme, usta bir hekimim. Bu tek oka razı olup güzel bir uyku çekersen, bu gece gördüğün her şeyi tertemiz unutursun.\"",
+        "choices": {
+          "choice1": "1. Son savaşa hazırlan!"
+        }
+      }
+    }
+  },
+  "bloodRabbitVariant": {
+    "0": {
+      "text": "Ecza odasının kapısı açıktı. Masanın üzerinde kırmızı, mavi, yeşil ve mor ışık saçan bir sıra deney tüpü duruyordu; tam ortadaki koyu kızıl tüp camın ardından ılık ılık atıyor, vampir kızın kendi kan aurasıyla yankılanıyordu.",
+      "choices": {
+        "choice1": "1. Yaklaş ve eline al"
+      }
+    },
+    "1": {
+      "text": "Elini yakacak kadar sıcak olan tüp parmaklarının arasından kayıverdi. \"ÇAT!\" Cam kırılınca kaynayan kızıl sıvı havayla temas ettiği an köpürüp kabardı, yoğun kızıl bir sise şişerek biçim aldı.\n\nGöz açıp kapayıncaya kadar, sıradan bir örnekten katbekat iri, korkunç kan rengi bir deve dönüştü; odada boğuk, bozuk bir yayın yankılandı:\n\n\"DENEK: KIZIL TAVŞAN · TAM FORM. YÜKSEK SAFLIKTA KAN KAYNAĞI SAPTANDI. AVLANMA BAŞLATILIYOR.\"",
+      "choices": {
+        "choice1": "1. Savaşa hazırlan!"
+      }
+    }
+  },
+  "rogueEndingChoiceLabels": {
+    "126": [
+      "1. Kızıl Tılsım (Başlangıç destesi + Kızıl Tılsım)"
+    ],
+    "128": [
+      "1. Günlüğü yanına al (Başlangıç destesi, Kristal ×3)"
+    ],
+    "132": [
+      "1. Dinlen (Tüm takım %30 Can iyileşir, rastgele bir yoldaş kazan)",
+      "2. Eşya ara (Rastgele 1 Nadir Küçük Kart Paketi ve rastgele bir yoldaş kazan)",
+      "3. Meditasyon yap (Çekirdek ×2 ve rastgele bir yoldaş kazan)",
+      "4. Yakılan kartları geri al (Tüm yakılan kartları geri getir, rastgele bir yoldaş kazan)"
+    ],
+    "150": [
+      "1. Çay iç (\"Sıcak Çay\" ×1, rastgele bir yoldaş kazan)",
+      "2. Isın (\"Kıvılcım\" ×1, rastgele bir yoldaş kazan)",
+      "3. Dinlen (Kristal ×2, rastgele bir yoldaş kazan)",
+      "4. Yakılan kartları geri al (Tüm yakılan kartları geri getir, rastgele bir yoldaş kazan)"
+    ],
+    "166": [
+      "1. Hazırlık yap (Tüm takım %40 Can iyileşir)",
+      "2. Zihnini topla (Sonraki savaşın başında 3 Enerji kazan)",
+      "3. Dinlen (Kristal ×2 kazan)",
+      "4. Yakılan kartları geri al"
+    ],
+    "175": [
+      "1. Hazırlık yap (Tüm takım %60 Can iyileşir)",
+      "2. Odaklan (Tüm yakılan kartları geri al)"
+    ]
+  }
+}

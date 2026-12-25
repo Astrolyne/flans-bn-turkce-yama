@@ -1,0 +1,404 @@
+{
+  "assets": [
+    {
+      "texture": "sb_cover",
+      "width": 207,
+      "height": 240,
+      "overlay": "sb_cover.png",
+      "eraseRects": [
+        {
+          "x": 50,
+          "y": 66,
+          "w": 110,
+          "h": 44,
+          "color": "#281E2C"
+        }
+      ]
+    },
+    {
+      "texture": "burn_en",
+      "width": 880,
+      "height": 584,
+      "overlay": "burn_en.png",
+      "eraseRects": [
+        {
+          "x": 46,
+          "y": 270,
+          "w": 332,
+          "h": 41,
+          "color": "#E2D9C9"
+        },
+        {
+          "x": 58,
+          "y": 334,
+          "w": 200,
+          "h": 28,
+          "color": "#3B2F37"
+        },
+        {
+          "x": 52,
+          "y": 378,
+          "w": 324,
+          "h": 118,
+          "color": "#11141C"
+        },
+        {
+          "x": 492,
+          "y": 270,
+          "w": 332,
+          "h": 41,
+          "color": "#E2D9C9"
+        },
+        {
+          "x": 507,
+          "y": 334,
+          "w": 65,
+          "h": 27,
+          "color": "#96202C"
+        },
+        {
+          "x": 494,
+          "y": 378,
+          "w": 324,
+          "h": 118,
+          "color": "#11141C"
+        }
+      ]
+    },
+    {
+      "texture": "pouch_en",
+      "width": 800,
+      "height": 224,
+      "overlay": "pouch_en.png",
+      "eraseRects": [
+        {
+          "x": 16,
+          "y": 28,
+          "w": 268,
+          "h": 44,
+          "color": "#B8AC89"
+        },
+        {
+          "x": 16,
+          "y": 136,
+          "w": 180,
+          "h": 30,
+          "color": "#B8AC89"
+        }
+      ]
+    },
+    {
+      "texture": "AyaNewsBack",
+      "width": 448,
+      "height": 349,
+      "overlay": "AyaNewsBack.png",
+      "eraseRects": [
+        {
+          "x": 282,
+          "y": 22,
+          "w": 148,
+          "h": 38,
+          "color": "#BCB8B1"
+        }
+      ]
+    },
+    {
+      "texture": "AyaNewsList01EN",
+      "width": 784,
+      "height": 352,
+      "overlay": "AyaNewsList01EN.png",
+      "eraseRects": [
+        {
+          "x": 36,
+          "y": 39,
+          "w": 198,
+          "h": 28,
+          "color": "#473B37"
+        },
+        {
+          "x": 40,
+          "y": 82,
+          "w": 103,
+          "h": 40,
+          "color": "#BCB8B1"
+        },
+        {
+          "x": 39,
+          "y": 243,
+          "w": 86,
+          "h": 26,
+          "color": "#D4D0CA"
+        },
+        {
+          "x": 294,
+          "y": 41,
+          "w": 192,
+          "h": 19,
+          "color": "#D4D0CA"
+        },
+        {
+          "x": 383,
+          "y": 194,
+          "w": 103,
+          "h": 40,
+          "color": "#BCB8B1"
+        },
+        {
+          "x": 360,
+          "y": 252,
+          "w": 128,
+          "h": 26,
+          "color": "#D4D0CA"
+        },
+        {
+          "x": 548,
+          "y": 42,
+          "w": 200,
+          "h": 40,
+          "color": "#473B37"
+        },
+        {
+          "x": 560,
+          "y": 215,
+          "w": 180,
+          "h": 38,
+          "color": "#D4D0CA"
+        }
+      ]
+    },
+    {
+      "texture": "seal_ban",
+      "width": 19,
+      "height": 19,
+      "overlay": "seal_ban.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_ban_m",
+      "width": 17,
+      "height": 17,
+      "overlay": "seal_ban_m.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_get",
+      "width": 19,
+      "height": 19,
+      "overlay": "seal_get.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_get_m",
+      "width": 17,
+      "height": 17,
+      "overlay": "seal_get_m.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_shop",
+      "width": 19,
+      "height": 19,
+      "overlay": "seal_shop.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_shop_m",
+      "width": 17,
+      "height": 17,
+      "overlay": "seal_shop_m.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_join",
+      "width": 31,
+      "height": 17,
+      "overlay": "seal_join.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_mate",
+      "width": 31,
+      "height": 17,
+      "overlay": "seal_mate.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_sold",
+      "width": 33,
+      "height": 20,
+      "overlay": "seal_sold.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "sup_news_big",
+      "width": 340,
+      "height": 260,
+      "overlay": "sup_news_big.png",
+      "eraseRects": [
+        {
+          "x": 12,
+          "y": 12,
+          "w": 240,
+          "h": 30,
+          "color": "#ECE2D4"
+        },
+        {
+          "x": 271,
+          "y": 13,
+          "w": 52,
+          "h": 26,
+          "color": "#CC2C38"
+        },
+        {
+          "x": 12,
+          "y": 52,
+          "w": 316,
+          "h": 15,
+          "color": "#ECE2D4"
+        },
+        {
+          "x": 12,
+          "y": 73,
+          "w": 316,
+          "h": 29,
+          "color": "#ECE2D4"
+        },
+        {
+          "x": 235,
+          "y": 105,
+          "w": 93,
+          "h": 50,
+          "color": "#ECE2D4"
+        },
+        {
+          "x": 12,
+          "y": 230,
+          "w": 216,
+          "h": 18,
+          "color": "#ECE2D4"
+        }
+      ]
+    },
+    {
+      "texture": "sb_seal_new",
+      "width": 13,
+      "height": 13,
+      "overlay": "sb_seal_new.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_ling",
+      "width": 19,
+      "height": 19,
+      "overlay": "seal_ling.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_open_m",
+      "width": 17,
+      "height": 17,
+      "overlay": "seal_open_m.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_open_s",
+      "width": 15,
+      "height": 15,
+      "overlay": "seal_open_s.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_pack",
+      "width": 19,
+      "height": 19,
+      "overlay": "seal_pack.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_win",
+      "width": 25,
+      "height": 25,
+      "overlay": "seal_win.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "seal_you",
+      "width": 17,
+      "height": 17,
+      "overlay": "seal_you.png",
+      "eraseRects": []
+    },
+    {
+      "texture": "badge_anvil_label",
+      "width": 72,
+      "height": 192,
+      "overlay": "badge_anvil_label.png",
+      "eraseRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 96,
+          "color": "#00000000"
+        },
+        {
+          "x": 0,
+          "y": 96,
+          "w": 72,
+          "h": 17,
+          "color": "#00000000"
+        },
+        {
+          "x": 0,
+          "y": 128,
+          "w": 72,
+          "h": 17,
+          "color": "#00000000"
+        },
+        {
+          "x": 0,
+          "y": 160,
+          "w": 72,
+          "h": 17,
+          "color": "#00000000"
+        }
+      ]
+    },
+    {
+      "texture": "badge_board_label",
+      "width": 72,
+      "height": 192,
+      "overlay": "badge_board_label.png",
+      "eraseRects": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 96,
+          "color": "#00000000"
+        },
+        {
+          "x": 0,
+          "y": 96,
+          "w": 72,
+          "h": 17,
+          "color": "#00000000"
+        },
+        {
+          "x": 0,
+          "y": 128,
+          "w": 72,
+          "h": 17,
+          "color": "#00000000"
+        },
+        {
+          "x": 0,
+          "y": 160,
+          "w": 72,
+          "h": 17,
+          "color": "#00000000"
+        }
+      ]
+    }
+  ]
+}

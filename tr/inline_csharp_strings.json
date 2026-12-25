@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "pack": "inline_csharp_strings",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "BagBookSpread1.ProfileLabels": "Tanıtım ve Kartlar",
+    "BagBookSpread1.BackLabels": "Geri",
+    "BagBookSpread1.LinkedLabels": "Bağlantılı Kartlar",
+    "BagBookSpread1.NoCards": "Bağlantılı kart yok",
+    "BagBookSpread2_PouchDenial.FastLocked": "Hızlı Kese henüz kilitli",
+    "BagBookSpread2_PouchDenial.FastFull": "Kese dolu",
+    "BagBookSpread2_PouchDenial.Locked": "Bu kart kilitli",
+    "BagBookSpread2_PouchDenial.Invalid": "Bu kart keseye konulamaz",
+    "PouchGuide.line193": "Kendi turunda {0} keseyi aç. Kartları seçip onaylayarak eline ekleyebilirsin. Kart almak Enerji harcamaz.",
+    "PouchGuide.line194.pad": "RB'ye basarak",
+    "PouchGuide.line194.mouse": "buraya tıklayarak",
+    "PouchGuide.line199": "Destendeki bir kartı keseye mi koymak istiyorsun?\nÖnce <color=red>bu karta tıkla</color> ve sağ sayfadaki koleksiyona geri gönder.\nDestede en az {0} kart bulundurmayı unutma.",
+    "PouchGuide.line204": "Sağ sayfadaki koleksiyondan <color=red>Yakma</color> veya <color=red>Geçici Yakma</color> etiketli bir kart seç\nve {0} ile Hızlı Kese'ye koy.",
+    "PouchGuide.line205": "Ctrl + Sol Tık",
+    "PouchGuide.line210": "{0} koleksiyona geri döndürebilirsin.\nSıra sana geldiğinde, savaş ekranının sağ altındaki keseyi açıp kart alabilirsin. Rehberi tekrar görmek için <color=red>?</color> simgesine tıkla.",
+    "PouchGuide.line211.pad": "Kesedeki bir kartı seçip X'e basarak",
+    "PouchGuide.line211.mouse": "Kesedeki bir karta tıklayarak",
+    "FastCardBag.line98": "Kese boş.\nKoleksiyondan Yakma kartı ekle.",
+    "FastCardBag.line102": "El dolu.\nÖnce yer aç.",
+    "FastCardBag.line104": "Kendi turunda\nkeseden eline kart alabilirsin.",
+    "FindCardAddAction.fastBagTakeUpTo": "En fazla {0} kart al",
+    "BagBookUpgradePage.line232": "Lv. 0",
+    "LanguageDropdownSlot1.label": "Türkçe",
+    "AyaInterViewAction.centerTitle": "Bunbun\nHaber"
+  },
+  "bagBookOrderWords": [
+    "Tümü",
+    "Saldırı",
+    "Savunma",
+    "Şifa",
+    "Beceri",
+    "Zaman",
+    "Bedel",
+    "Tür"
+  ]
+}

@@ -1,0 +1,1276 @@
+{
+  "meta": {
+    "pack": "cards_rogue",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "cards": {
+    "148": {
+      "name": "Kan Darbesi",
+      "description": "Kan Arzusu Bir düşmana Attack fiziksel hasar verir."
+    },
+    "149": {
+      "name": "Kan Darbesi+",
+      "description": "Kan Arzusu Bir düşmana Attack fiziksel hasar verir."
+    },
+    "150": {
+      "name": "Kan Kalkanı",
+      "description": "Kan Arzusu Bir dost birime Defense Fiziksel Zırh kazandırır."
+    },
+    "151": {
+      "name": "Kan Kalkanı+",
+      "description": "Kan Arzusu Bir dost birime Defense Fiziksel Zırh kazandırır."
+    },
+    "152": {
+      "name": "Vampirin Dileği",
+      "description": "Oynadığın ve bir düşmana hasar verebilen bir sonraki kart Can Çalma etkisi kazanır."
+    },
+    "153": {
+      "name": "Vampirin Dileği+",
+      "description": "Oynadığın ve bir düşmana hasar verebilen bir sonraki kart Can Çalma etkisi kazanır."
+    },
+    "154": {
+      "name": "Kan Dokunuşu",
+      "description": "Can Çalma 2+Attack Okült fiziksel hasar verir."
+    },
+    "155": {
+      "name": "Kan Dokunuşu+",
+      "description": "Can Çalma 6+Attack Okült fiziksel hasar verir."
+    },
+    "156": {
+      "name": "Kan Koruması",
+      "description": "Kan Arzusu Bir dost birime 1 tur Kalkan verir."
+    },
+    "157": {
+      "name": "Kan Koruması+",
+      "description": "Kan Arzusu Bir dost birime 2 tur Kalkan verir."
+    },
+    "158": {
+      "name": "Sonsuz Zar",
+      "description": "Geçici Yakma Güç Bir \"Zar\" kartı her oynandığında tüm takım arkadaşlarının rastgele 2–5 Canını yeniler."
+    },
+    "159": {
+      "name": "Sonsuz Zar+",
+      "description": "Geçici Yakma Güç Bir \"Zar\" kartı her oynandığında tüm takım arkadaşlarının rastgele 2–5 Canını yeniler."
+    },
+    "160": {
+      "name": "Musallatlı Zar",
+      "description": "1 kart çeker; çekilen kart bir Zar kartıysa 1 kart daha çeker."
+    },
+    "161": {
+      "name": "Musallatlı Zar+",
+      "description": "1 kart çeker; çekilen kart bir Zar kartıysa bu kartın etkisini yeniden uygular."
+    },
+    "162": {
+      "name": "Serap-Serap",
+      "description": "Sahadaki tüm dost Çağrı birimlerini yok eder ve onları yeniden Çağrı etkisiyle çağırır."
+    },
+    "163": {
+      "name": "Serap-Serap+",
+      "description": "Sahadaki tüm dost Çağrı birimlerini yok eder ve onları yeniden Çağrı etkisiyle çağırır."
+    },
+    "164": {
+      "name": "Ayna İmgesi",
+      "description": "Bir dost birime sahadaki dost birim sayısı kadar Fiziksel Zırh kazandırır."
+    },
+    "165": {
+      "name": "Ayna İmgesi+",
+      "description": "Bir dost birime 5 + sahadaki dost birim sayısı kadar Fiziksel Zırh kazandırır."
+    },
+    "166": {
+      "name": "Sesleniş",
+      "description": "Geçici Yakma Güç Tur sonunda tüm dost birimlerin dost Çağrı birimi sayısı kadar Canını yeniler."
+    },
+    "167": {
+      "name": "Sesleniş+",
+      "description": "Geçici Yakma Güç Tur sonunda tüm dost birimlerin sahadaki dost birim sayısı kadar Canını yeniler."
+    },
+    "168": {
+      "name": "Yankı",
+      "description": "Bir dost birimin beceri etkisini bir kez tetikler."
+    },
+    "169": {
+      "name": "Yankı+",
+      "description": "Bir dost birimin beceri etkisini bir kez tetikler."
+    },
+    "170": {
+      "name": "\"Yıldız\" Serpintisi",
+      "description": "Geçici Yakma Güç Oynadığın bir sonraki kartta tüm takım arkadaşlarının 5 Canını yeniler."
+    },
+    "171": {
+      "name": "\"Yıldız\" Serpintisi+",
+      "description": "Güç Oynadığın sonraki 2 kartın her birinde tüm takım arkadaşlarının 5 Canını yeniler."
+    },
+    "172": {
+      "name": "Zehirli Meyve",
+      "description": "Kalıcı Yakma Bir düşmana 5 etki Zehirlenme uygular."
+    },
+    "173": {
+      "name": "Minik Meyve",
+      "description": "Kalıcı Yakma 1 kart çeker ve bir dost birime 3 etki Yenilenme verir."
+    },
+    "174": {
+      "name": "Pembe Meyve",
+      "description": "Kalıcı Yakma 1 kart çeker ve 2 Enerji kazandırır."
+    },
+    "175": {
+      "name": "Mavi Meyve",
+      "description": "Kalıcı Yakma 1 kart çeker ve bir dost birimin 5 Canını yeniler."
+    },
+    "176": {
+      "name": "Altın Meyve",
+      "description": "Kalıcı Yakma Flan'ın azami Canı kalıcı olarak 7 artar."
+    },
+    "177": {
+      "name": "Işıltılı!>3<",
+      "description": "Geçici Yakma Güç Bu savaş boyunca takımın Tüm Özellikler değeri +2 artar."
+    },
+    "178": {
+      "name": "Işıltılı!>3<+",
+      "description": "Geçici Yakma Güç Bu savaş boyunca takımın Tüm Özellikler değeri +3 artar."
+    },
+    "179": {
+      "name": "Güzel Şeker",
+      "description": "Bir dost birime 3 etki İyileştirme Artışı verir."
+    },
+    "180": {
+      "name": "Güzel Şeker+",
+      "description": "Bir dost birime 3 etki İyileştirme Artışı ve 2 etki Fiziksel Direnç verir."
+    },
+    "181": {
+      "name": "Kasvetli!TvT",
+      "description": "Yakma Güç Bu savaş boyunca takımın aldığı her hasar 1 azalır."
+    },
+    "182": {
+      "name": "Kasvetli!TvT+",
+      "description": "Geçici Yakma Güç Bu savaş boyunca takımın aldığı her hasar 1 azalır."
+    },
+    "183": {
+      "name": "Donuk Şeker",
+      "description": "Sahadaki tüm birimlere 2 etki Savunmasız uygular."
+    },
+    "184": {
+      "name": "Donuk Şeker+",
+      "description": "Sahadaki tüm birimlere 2 etki Savunmasız uygular."
+    },
+    "185": {
+      "name": "Sıcak Çay",
+      "description": "Yakma Tüm takımın 8 Canını yeniler ve tüm dost birimlere 2 etki Fiziksel Direnç verir."
+    },
+    "186": {
+      "name": "Sıcak Çay+",
+      "description": "Yakma Tüm takımın 12 Canını yeniler ve tüm dost birimlere 2 etki Fiziksel Direnç verir."
+    },
+    "187": {
+      "name": "Kayıp Yol",
+      "description": "Yakma Tur sonunda kendiliğinden oynanır: tüm dost birimler 2 etki Kırılgan kazanır."
+    },
+    "188": {
+      "name": "Güven",
+      "description": "Yakma Tur sonunda kendiliğinden oynanır: tüm dost birimler 2'şer etki Fiziksel Direnç ve Büyü Direnci kazanır."
+    },
+    "189": {
+      "name": "Merak",
+      "description": "Yakma Tur sonunda kendiliğinden oynanır: Can yüzdesi en düşük dost birim 1 etki Kalkan kazanır."
+    },
+    "190": {
+      "name": "Çakırkeyif",
+      "description": "Rastgele 0–2 Enerji kazandırır."
+    },
+    "191": {
+      "name": "Çakırkeyif+",
+      "description": "Rastgele 1–3 Enerji kazandırır."
+    },
+    "192": {
+      "name": "Bambu Sakesi",
+      "description": "Geçici Yakma 1 Enerji kazandırır."
+    },
+    "193": {
+      "name": "Bambu Sakesi+",
+      "description": "Geçici Yakma 2 Enerji kazandırır."
+    },
+    "194": {
+      "name": "Boş Bambu",
+      "description": "Bir düşmanı 1 tur Sersemletme etkisine sokar."
+    },
+    "195": {
+      "name": "Boş Bambu+",
+      "description": "Bir düşmanı 1 tur Sersemletme etkisine sokar."
+    },
+    "196": {
+      "name": "Bozuk Sake",
+      "description": "Kan Arzusu Sahadaki tüm birimlere 9 etki Zehirlenme uygular."
+    },
+    "197": {
+      "name": "Bozuk Sake+",
+      "description": "Kan Arzusu Sahadaki tüm birimlere 9 etki Zehirlenme uygular."
+    },
+    "198": {
+      "name": "Çürük Bambu Boğumu",
+      "description": "Kan Arzusu Bir düşmanın Zehirlenme etki sayısını iki katına çıkarır."
+    },
+    "199": {
+      "name": "Çürük Bambu Boğumu+",
+      "description": "Kan Arzusu Bir düşmanın Zehirlenme etki sayısını iki katına çıkarır."
+    },
+    "200": {
+      "name": "Gizli Yara",
+      "description": "Yakma Tur sonunda kendiliğinden oynanır: tüm dost birimler 3 fiziksel hasar alır."
+    },
+    "201": {
+      "name": "Rüzgâr",
+      "description": "Elinden rastgele 2 kart atar ve 1 Enerji kazandırır."
+    },
+    "202": {
+      "name": "Rüzgâr+",
+      "description": "Elinden rastgele 2 kart atar ve 2 Enerji kazandırır."
+    },
+    "203": {
+      "name": "Ay",
+      "description": "Geçici Yakma Elindeki tüm kartları atar ve attığın sayı kadar kart çeker."
+    },
+    "204": {
+      "name": "Ay+",
+      "description": "Elindeki tüm kartları atar ve attığın sayı kadar kart çeker."
+    },
+    "205": {
+      "name": "Ay ve Rüzgâr",
+      "description": "Elindeki tüm kartları atar ve 6 kart çeker."
+    },
+    "206": {
+      "name": "Ay ve Rüzgâr+",
+      "description": "Geçici Yakma Elindeki tüm kartları atar ve 6 kart çeker."
+    },
+    "207": {
+      "name": "Kadim Parşömen",
+      "description": "Geçici Yakma Eline rastgele 2 kart ekler."
+    },
+    "208": {
+      "name": "Kadim Parşömen+",
+      "description": "Geçici Yakma Eline rastgele 2 kart ekler; bu kartlar oynanana veya tur bitene kadar 0 Enerji harcar."
+    },
+    "209": {
+      "name": "Hafif Çay",
+      "description": "Geçici Yakma Bir dost birimin 18 Canını yeniler."
+    },
+    "210": {
+      "name": "Hafif Çay+",
+      "description": "Geçici Yakma Bir dost birimin 24 Canını yeniler."
+    },
+    "211": {
+      "name": "Kıvılcım",
+      "description": "Tüm takım arkadaşlarının Savunmasız etkilerini siler; silinen her etki için ilgili birimin 2 Canını yeniler."
+    },
+    "212": {
+      "name": "Kıvılcım+",
+      "description": "Tüm takım arkadaşlarının Savunmasız etkilerini siler; silinen her etki için ilgili birimin 3 Canını yeniler."
+    },
+    "213": {
+      "name": "Ebedî Özlem",
+      "description": "İçgüdü Savaş başında eline 1 \"Düşünce İpliği\" ekler."
+    },
+    "214": {
+      "name": "Ay Işığı Kolyesi",
+      "description": "İçgüdü Savaş başında tüm takım 2 etki Kırılgan kazanır. Her tur fazladan 1 Enerji kazanılır."
+    },
+    "215": {
+      "name": "Sonsuz Sayfalar",
+      "description": "İçgüdü Her savaşta Yakma türündeki bir kartı ilk kez oynadığında o kartın 3 geçici kopyasını eline ekler."
+    },
+    "216": {
+      "name": "Vampir Hazinesi",
+      "description": "İçgüdü Her tur oynadığın ilk \"Kan Arzusu\" kartının bedeli 0 olur."
+    },
+    "217": {
+      "name": "Yıllanmış Kan Şarabı",
+      "description": "İçgüdü Bir Kan Arzusu kartı her oynandığında etkisi fazladan bir kez uygulanır; bedeli yalnızca bir kez ödenir."
+    },
+    "218": {
+      "name": "Kızıl Zar",
+      "description": "İçgüdü Bir Zar kartı her oynandığında hayattaki rastgele bir dost birim 2 Can kaybeder; ardından 1 kart çekersin."
+    },
+    "219": {
+      "name": "Uçurum Zarı",
+      "description": "İçgüdü Fiilen zar atan bir sonraki Zar kartında 1D100 sonucu 01, diğer tüm zarlar ise en yüksek değer gelir. Tetiklendikten sonra yeniden etkinleşmesi için 2 Zar kartı daha oyna."
+    },
+    "220": {
+      "name": "Serap Kaydı",
+      "description": "İçgüdü Her Çağrı birimi çağırıldığında tüm takım 3 Fiziksel Zırh ve 3 Büyü Zırhı kazanır."
+    },
+    "221": {
+      "name": "Davetkâr Ses",
+      "description": "İçgüdü Tur başında sahadaki dost Çağrı birimi sayısı kadar Enerji kazandırır."
+    },
+    "222": {
+      "name": "\"Çömlekteki Gök ve Yer\"",
+      "description": "Geçici Yakma 3 kart çeker; bu kartlar oynanana veya tur bitene kadar 0 Enerji harcar."
+    },
+    "223": {
+      "name": "\"Tanrılar Çağının Anıları\"",
+      "description": "Atma destenden bir kart seçer ve o kartın bir kopyasını eline ekler."
+    },
+    "224": {
+      "name": "Parıldayan İksir"
+    },
+    "225": {
+      "name": "Izgara Taşemeni",
+      "description": "Geçici Yakma Gece Körlüğünü giderir ve hedefin 3 Canını yeniler. Kullanıldıktan sonra kaybolur."
+    },
+    "226": {
+      "name": "Tuzak Çukuru",
+      "description": "Çukuru kapatıp bu kartı kaldırmak için 1 Enerji harca. Tur sonunda hâlâ elindeyse Flan 4 fiziksel hasar alır ve bu kart kaldırılır."
+    },
+    "227": {
+      "name": "Kâbus",
+      "description": "Bu kartı bu savaştan çıkarmak için 1 Enerji harca. Tur sonunda hâlâ elindeyse hayattaki tüm dost birimler (Çağrı birimleri dâhil) 2'şer Can kaybeder; ardından bu kart atılır."
+    },
+    "228": {
+      "name": "Tiz Gürültü",
+      "description": "Bu kartı bu savaştan çıkarmak için 1 Enerji harca. Tur sonunda hâlâ elindeyse hayattaki tüm dost birimler 1 büyü hasarı alır; ardından bu kart bu savaştan çıkarılır."
+    },
+    "229": {
+      "name": "\"Uzatma Mührü\"",
+      "description": "Geçici Yakma Atma destenden seçtiğin 1 kartı eline geri alır. Bu tur boyunca bedeli 1 azalır (en az 0)."
+    },
+    "230": {
+      "name": "\"Uzatma Mührü\"+",
+      "description": "Geçici Yakma Atma destenden seçtiğin 2 kartı eline geri alır. Bu tur boyunca her birinin bedeli 1 azalır (en az 0)."
+    },
+    "231": {
+      "name": "İblis Anlaşması",
+      "description": "Geçici Yakma Kan Arzusu StroeEnergy Enerji kazandırır ve PullCard kart çeker."
+    },
+    "232": {
+      "name": "İblis Anlaşması+",
+      "description": "Geçici Yakma Kan Arzusu StroeEnergy Enerji kazandırır ve PullCard kart çeker."
+    },
+    "233": {
+      "name": "\"Kuduz Isırık\"",
+      "description": "Bir düşmana 2+Attack Kuvvet fiziksel hasarı verir ve 2 etki Kanama uygular. Hedefte zaten Kanama varsa aynı hasarı bir kez daha verir."
+    },
+    "234": {
+      "name": "\"Kuduz Isırık\"+",
+      "description": "Bir düşmana 2+Attack Kuvvet fiziksel hasarı verir ve 3 etki Kanama uygular. Hedefte zaten Kanama varsa aynı hasarı bir kez daha verir."
+    },
+    "235": {
+      "name": "Durugörü",
+      "description": "Geçici Yakma Çekme destenin üstündeki 3 karta bakar; 1'ini eline alır, kalanları eski sırasıyla destenin üstüne geri koyar."
+    },
+    "236": {
+      "name": "Durugörü+",
+      "description": "Geçici Yakma Çekme destenin üstündeki 4 karta bakar; 1'ini eline alır, kalanları eski sırasıyla destenin üstüne geri koyar."
+    },
+    "237": {
+      "name": "Tavşan İlacı",
+      "description": "Geçici Yakma Mevcut Canı en düşük hayattaki dost birimin 4 Canını yeniler."
+    },
+    "238": {
+      "name": "Tavşan İlacı+",
+      "description": "Geçici Yakma Mevcut Canı en düşük hayattaki dost birimin 4 Canını yeniler; ardından tüm dost birimlerde toplam etki sayısı en yüksek olumsuz etkiyi kaldırır."
+    },
+    "241": {
+      "name": "Kalp",
+      "description": "İçgüdü Takım, Kan Arzusu kartlarının bedelini Canla ödediğinde her kart bu savaş boyunca verilen tüm hasarları 1 artırır (en fazla +3)."
+    },
+    "242": {
+      "name": "Hatırlayamıyorum",
+      "description": "Asıl kartı anımsayıp eline geri alır, ardından 1 kart çeker."
+    },
+    "243": {
+      "name": "Al Mızraklama",
+      "description": "Kan Arzusu Bir düşmana Attack fiziksel hasar verir."
+    },
+    "244": {
+      "name": "Al Mızraklama+",
+      "description": "Kan Arzusu Bir düşmana Attack fiziksel hasar verir."
+    },
+    "245": {
+      "name": "Kan Dikeni İğneleri",
+      "description": "Kan Arzusu 3 iğne fırlatır; her iğne hayattaki rastgele bir düşmana 3 fiziksel hasar verir. Aynı hedefe tekrar isabet edebilir."
+    },
+    "246": {
+      "name": "Kan Dikeni İğneleri+",
+      "description": "Kan Arzusu 3 iğne fırlatır; her iğne hayattaki rastgele bir düşmana 4 fiziksel hasar verir. Aynı hedefe tekrar isabet edebilir."
+    },
+    "247": {
+      "name": "Pıhtı Sargısı",
+      "description": "Kan Arzusu Hayattaki bir dost birime Defense Fiziksel Zırh kazandırır; ardından ondaki en fazla 2 Kanama ve en fazla 2 Zehirlenme etkisini kaldırır."
+    },
+    "248": {
+      "name": "Pıhtı Sargısı+",
+      "description": "Kan Arzusu Hayattaki bir dost birime Defense Fiziksel Zırh kazandırır; ardından ondaki en fazla 3 Kanama ve en fazla 3 Zehirlenme etkisini kaldırır."
+    },
+    "249": {
+      "name": "Kan Akıtma",
+      "description": "Kan Arzusu Bir düşmana 4 fiziksel hasar verir, ardından 1 etki Savunmasız uygular."
+    },
+    "250": {
+      "name": "Kan Akıtma+",
+      "description": "Kan Arzusu Bir düşmana 6 fiziksel hasar verir, ardından 1 etki Savunmasız uygular."
+    },
+    "251": {
+      "name": "Kan Tırpanı",
+      "description": "Kan Arzusu Tüm düşmanlara 6 fiziksel hasar verir."
+    },
+    "252": {
+      "name": "Kan Tırpanı+",
+      "description": "Kan Arzusu Tüm düşmanlara 8 fiziksel hasar verir."
+    },
+    "253": {
+      "name": "Kemik Sıyırma",
+      "description": "Kan Arzusu Bir düşmandan en fazla 6 Fiziksel Zırh kaldırır, ardından ona 5 fiziksel hasar verir."
+    },
+    "254": {
+      "name": "Kemik Sıyırma+",
+      "description": "Kan Arzusu Bir düşmandan en fazla 9 Fiziksel Zırh kaldırır, ardından ona 7 fiziksel hasar verir."
+    },
+    "255": {
+      "name": "Yara Deşme",
+      "description": "Kan Arzusu Bir düşmana 1 etki Savunmasız uygular. Bu tur boyunca düşmanların Savunmasız nedeniyle aldığı ek hasar %30 yerine %60 olur."
+    },
+    "256": {
+      "name": "Yara Deşme+",
+      "description": "Kan Arzusu Bir düşmana 2 etki Savunmasız uygular. Bu tur boyunca düşmanların Savunmasız nedeniyle aldığı ek hasar %30 yerine %60 olur."
+    },
+    "257": {
+      "name": "Kızıl Yaylım",
+      "description": "Kan Arzusu Bir düşmana art arda 4 kez saldırır; her vuruş 2 fiziksel hasar verir."
+    },
+    "258": {
+      "name": "Kızıl Yaylım+",
+      "description": "Kan Arzusu Bir düşmana art arda 4 kez saldırır; her vuruş 3 fiziksel hasar verir."
+    },
+    "259": {
+      "name": "Giyotin",
+      "description": "Kan Arzusu Bir düşmana 11 fiziksel hasar verir. Vuruş öncesinde hedefin Canı yarısında veya altındaysa bu hasar 24 olur."
+    },
+    "260": {
+      "name": "Giyotin+",
+      "description": "Kan Arzusu Bir düşmana 14 fiziksel hasar verir. Vuruş öncesinde hedefin Canı yarısında veya altındaysa bu hasar 29 olur."
+    },
+    "261": {
+      "name": "Kızıl Gece",
+      "description": "Geçici Yakma Bu tur kart bedeli olarak en az 8 Can harcandıysa oynanabilir. Bu tur boyunca takımın düşmanlara verdiği doğrudan hasar iki katına çıkar."
+    },
+    "262": {
+      "name": "Kızıl Gece+",
+      "description": "Geçici Yakma Bu tur kart bedeli olarak en az 6 Can harcandıysa oynanabilir. Bu tur boyunca takımın düşmanlara verdiği doğrudan hasar iki katına çıkar."
+    },
+    "263": {
+      "name": "Siper Zarı",
+      "description": "Zar 1D6. Hedefe zar sonucu kadar fiziksel hasar verir. Hedef yalnızca tek bir dost birimi hedefliyorsa o dost birime 4 Fiziksel Zırh kazandırır."
+    },
+    "264": {
+      "name": "Siper Zarı+",
+      "description": "Zar 1D6. Hedefe zar sonucu kadar fiziksel hasar verir. Hedef yalnızca tek bir dost birimi hedefliyorsa o dost birime 7 Fiziksel Zırh kazandırır."
+    },
+    "265": {
+      "name": "Mermi Zarı",
+      "description": "Zar 2D4. Her zar, hedefe sonucu kadar büyü hasarı verir."
+    },
+    "266": {
+      "name": "Mermi Zarı+",
+      "description": "Zar 3D4. Her zar, hedefe sonucu kadar büyü hasarı verir."
+    },
+    "267": {
+      "name": "Hile Etiketi",
+      "description": "Oynadığın ve hasar zarı atan bir sonraki kart fazladan 1 hasar zarı atar."
+    },
+    "268": {
+      "name": "Hile Etiketi+",
+      "description": "Oynadığın ve hasar zarı atan bir sonraki kartın hasar zarı sayısı iki katına çıkar."
+    },
+    "269": {
+      "name": "Sarsılmaz El",
+      "description": "Bir dost birime 4 Fiziksel Zırh kazandırır. Bu tur boyunca hasar zarı atan bir sonraki karttaki her zar en az 3 olarak sayılır."
+    },
+    "270": {
+      "name": "Sarsılmaz El+",
+      "description": "Bir dost birime 7 Fiziksel Zırh kazandırır. Bu tur boyunca hasar zarı atan bir sonraki karttaki her zar en az 3 olarak sayılır."
+    },
+    "271": {
+      "name": "Parıltı Zarı",
+      "description": "Zar 2D6. Hedefe ve rastgele bir başka düşmana zarların toplamı + 3 büyü hasarı verir."
+    },
+    "272": {
+      "name": "Parıltı Zarı+",
+      "description": "Zar 2D6. Hedefe ve rastgele bir başka düşmana zarların toplamı + 6 büyü hasarı verir."
+    },
+    "273": {
+      "name": "Gözcü Zarı",
+      "description": "Zar 1D100\nTemel\tHedefe 4 fiziksel hasar\n1-60\t+1 etki Savunmasız"
+    },
+    "274": {
+      "name": "Gözcü Zarı+",
+      "description": "Zar 1D100\nTemel\tHedefe 6 fiziksel hasar\n1-60\t+1 etki Savunmasız"
+    },
+    "275": {
+      "name": "Kaçınma Zarı",
+      "description": "Zar 1D100\nTemel\tDost birime +4 Fiziksel Zırh\n1-60\t+5 Büyü Zırhı daha"
+    },
+    "276": {
+      "name": "Kaçınma Zarı+",
+      "description": "Zar 1D100\nTemel\tDost birime +6 Fiziksel Zırh\n1-60\t+7 Büyü Zırhı daha"
+    },
+    "277": {
+      "name": "Açık Zarı",
+      "description": "Zar 1D100. Sonuç hedefin kayıp Can yüzdesine eşit veya altındaysa 14 fiziksel hasar verir; aksi hâlde 5 fiziksel hasar verir."
+    },
+    "278": {
+      "name": "Açık Zarı+",
+      "description": "Zar 1D100. Sonuç hedefin kayıp Can yüzdesine eşit veya altındaysa 18 fiziksel hasar verir; aksi hâlde 7 fiziksel hasar verir."
+    },
+    "279": {
+      "name": "Ters Okunan El Yazması",
+      "description": "Geçici Yakma 1 kart çeker. Bu savaşta bir sonraki 1D100 atışında onlar ve birler basamağını yer değiştirip düşük olan sonucu alabilirsin."
+    },
+    "280": {
+      "name": "Ters Okunan El Yazması+",
+      "description": "Geçici Yakma Önceliği 1D100 atan kartlara vererek 1 kart çeker. Bu savaşta bir sonraki 1D100 atışında onlar ve birler basamağını yer değiştirip düşük olan sonucu alabilirsin."
+    },
+    "281": {
+      "name": "Yasaklı Kitap Zarı",
+      "description": "Zar 1D100\nTüm düşmanlara büyü hasarı\n1-12\t15 hasar\n13-60\t9 hasar\n61-100\t4 hasar"
+    },
+    "282": {
+      "name": "Yasaklı Kitap Zarı+",
+      "description": "Zar 1D100\nTüm düşmanlara büyü hasarı\n1-12\t18 hasar\n13-60\t11 hasar\n61-100\t6 hasar"
+    },
+    "283": {
+      "name": "Yün Sapan",
+      "description": "Bir düşmana, mevcut Canı en yüksek dost Çağrı biriminin Canının yarısı + 2 kadar fiziksel hasar verir."
+    },
+    "284": {
+      "name": "Yün Sapan+",
+      "description": "Bir düşmana, mevcut Canı en yüksek dost Çağrı biriminin Canının yarısı + 4 kadar fiziksel hasar verir."
+    },
+    "285": {
+      "name": "Fenerli Uçurtma",
+      "description": "Çağrı. 6 Canlı bir uçurtma çağırır. Bir sonraki dost tur başına kadar sağ kalırsa 1 kart çeker ve uçurtma uçup gider."
+    },
+    "286": {
+      "name": "Fenerli Uçurtma+",
+      "description": "Çağrı. 6 Canlı bir uçurtma çağırır. Bir sonraki dost tur başına kadar sağ kalırsa 2 kart çeker ve uçurtma uçup gider."
+    },
+    "287": {
+      "name": "Üşüşme",
+      "description": "Sahadaki her dost Çağrı birimi için tüm düşmanlara bir kez 4 fiziksel hasar verir."
+    },
+    "288": {
+      "name": "Üşüşme+",
+      "description": "Sahadaki her dost Çağrı birimi için tüm düşmanlara bir kez 5 fiziksel hasar verir."
+    },
+    "289": {
+      "name": "Nöbet Değişimi",
+      "description": "Bir dost Çağrı birimini feda eder ve yerine bir Tüy Yumağı Çağrı etkisiyle çağırır."
+    },
+    "290": {
+      "name": "Nöbet Değişimi+",
+      "description": "Bir dost Çağrı birimini feda eder ve yerine bir Tüy Yumağı+ Çağrı etkisiyle çağırır."
+    },
+    "291": {
+      "name": "Yumuşak İniş",
+      "description": "Bir dost Çağrı birimini feda eder. Flan, onun feda edilmeden önceki Canı kadar Fiziksel Zırh kazanır."
+    },
+    "292": {
+      "name": "Yumuşak İniş+",
+      "description": "Bir dost Çağrı birimini feda eder. Flan, onun feda edilmeden önceki Canı kadar Fiziksel Zırh ve Büyü Zırhı kazanır."
+    },
+    "293": {
+      "name": "Sahneye Dönüş",
+      "description": "Geçici Yakma Atma destenden bir birimi doğrudan çağıran bir kart seçip eline ekler."
+    },
+    "294": {
+      "name": "Sahneye Dönüş+",
+      "description": "Geçici Yakma Atma destenden bir birimi doğrudan çağıran bir kart seçip eline ekler."
+    },
+    "295": {
+      "name": "Tüy Bakımı",
+      "description": "Bir dost Çağrı biriminin 6 Canını yeniler ve 1 kart çeker."
+    },
+    "296": {
+      "name": "Tüy Bakımı+",
+      "description": "Bir dost Çağrı biriminin 9 Canını yeniler ve 1 kart çeker."
+    },
+    "297": {
+      "name": "Takım Yoklaması",
+      "description": "Sahadaki her dost Çağrı birimi için 1 kart çeker."
+    },
+    "298": {
+      "name": "Takım Yoklaması+",
+      "description": "Sahadaki her dost Çağrı birimi için 1 kart çeker."
+    }
+  },
+  "enemyActionCards": {
+    "100": {
+      "name": "İştahlı Isırık",
+      "description": "Hedefe value fiziksel hasar verir ve 1 etki Kanama uygular."
+    },
+    "101": {
+      "name": "Şişinme",
+      "description": "value Fiziksel Zırh ve 2 etki Güçlü kazanır."
+    },
+    "102": {
+      "name": "Çılgın Yuvarlanış",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "103": {
+      "name": "Yeniden Dikme",
+      "description": "value Can yeniler."
+    },
+    "104": {
+      "name": "İpli Seri Saplama",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "105": {
+      "name": "Kopuk İpler",
+      "description": "2 Can kaybeder ve value Fiziksel Zırh kazanır."
+    },
+    "106": {
+      "name": "Arayış",
+      "description": "Hedefi işaretler ve value etki Savunmasız uygular. Bir sonraki normal saldırıda işaretli hedef önceliklidir."
+    },
+    "107": {
+      "name": "Feryat",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "108": {
+      "name": "Karanlığın Örtüsü",
+      "description": "Elindeki rastgele 1 kartı mühürleyerek oynanamaz hâle getirir. Her kart çözümlendikten sonra rastgele 1 kart yeniden mühürlenir."
+    },
+    "109": {
+      "name": "Gece Kuşu",
+      "description": "3 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "110": {
+      "name": "İnsan mı?",
+      "description": "Hedefe value fiziksel hasar verir. Oyuncu turunun sonunda Rumia'nın hâlâ zırhı varsa mühürlü karta Geçici Yakma uygular ve 3 Can yeniler."
+    },
+    "111": {
+      "name": "Öyle mi~?",
+      "description": "Hedefe value fiziksel hasar verir ve 2 etki Güçlü kazanır."
+    },
+    "112": {
+      "name": "Ay Işığı Hüzmesi",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "113": {
+      "name": "GÜNAYDIN!!!",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve 4 Fiziksel Zırh kazanır."
+    },
+    "114": {
+      "name": "Akis",
+      "description": "Oyuncunun bu tur oynadığı son kartın ilk etkisini tekrarlar. Saldırılar düşmanlara, zırh ve iyileştirme ise kendine uygulanır. Diğer etkiler boşa çıkar."
+    },
+    "115": {
+      "name": "Sutra İlahisi",
+      "description": "2 etki Güçlü kazanır ve value Can yeniler."
+    },
+    "116": {
+      "name": "Seri Süpürge Darbesi",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "117": {
+      "name": "Gece Serçesinin Şarkısı",
+      "description": "Tüm düşmanlara value büyü hasarı verir. Gece Körlüğü 2 tur sürer ve Mystia'nın niyetini gizler. Oyuncu bir sonraki tur kart çektikten sonra 1 geçici \"Izgara Taşemeni\" kazanır."
+    },
+    "118": {
+      "name": "Gece Serçesi Pençeleri",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "119": {
+      "name": "Gece Yarısı Korosu",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "120": {
+      "name": "Dükkân Açık",
+      "description": "value Can yeniler."
+    },
+    "121": {
+      "name": "Gece Yarısı Rapsodisi",
+      "description": "value Fiziksel Zırh ve 2 etki Güçlü kazanır. Gece Körlüğü 3 tur sürer ve Mystia'nın niyetini gizler. Oyuncu bir sonraki tur kart çektikten sonra 1 geçici \"Izgara Taşemeni\" kazanır."
+    },
+    "122": {
+      "name": "En Güçlü Benim!",
+      "description": "Cirno bu tur en az value hasar alırsa Sersemletme etkisine girer ve bir sonraki \"Buz Şelalesi\" saldırısını atlar. Aksi hâlde 2 etki Güçlü ve 6 Fiziksel Zırh kazanır."
+    },
+    "123": {
+      "name": "Buz Şelalesi",
+      "description": "3 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "124": {
+      "name": "Kusursuz Dondurma",
+      "description": "Tüm düşmanlara value fiziksel hasar verir ve 2 tur Donma uygular."
+    },
+    "125": {
+      "name": "Büyük Buz Şogunu",
+      "description": "value Fiziksel Zırh kazanır. \"En Güçlü Benim!\" saldırısının hasar eşiğini 16'ya yükseltir."
+    },
+    "126": {
+      "name": "Ateş Böceği Çağrısı",
+      "description": "value ateş böceği çağırır. Yeni çağrılan ateş böcekleri bu tur dinlenir."
+    },
+    "127": {
+      "name": "Zehir İğnesi",
+      "description": "Hedefe value fiziksel hasar verir ve 2 etki Zehirlenme uygular."
+    },
+    "128": {
+      "name": "Böcek Kralın Buyruğu",
+      "description": "Kendine ve sahadaki tüm ateş böceklerine value etki Güçlü kazandırır."
+    },
+    "129": {
+      "name": "Ateş Böceği Parıltısı",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "130": {
+      "name": "Böcek Fırtınası",
+      "description": "Sahadaki her ateş böceği sırayla kendini patlatır ve her biri tüm düşmanlara value fiziksel hasar verir."
+    },
+    "131": {
+      "name": "Taş Atma",
+      "description": "3 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "132": {
+      "name": "Sekip Kaçınma",
+      "description": "value etki Kalkan kazanır."
+    },
+    "133": {
+      "name": "Çelme Düğümü",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "134": {
+      "name": "Kızıl Gözler",
+      "description": "Sonraki value eylem boyunca Öfke kazanır."
+    },
+    "135": {
+      "name": "Çılgın Isırık",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir. Kombo sonunda 2 etki Kanama uygular."
+    },
+    "136": {
+      "name": "Gözü Kara Hücum",
+      "description": "Mevcut Canı en yüksek düşmana value fiziksel hasar verir; kendisi 2 Can kaybeder."
+    },
+    "137": {
+      "name": "Tiz Çığlık",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve 2 etki Kırılgan uygular."
+    },
+    "138": {
+      "name": "Bambulara Çekilme",
+      "description": "value Can yeniler."
+    },
+    "139": {
+      "name": "Azgın Rüzgâr",
+      "description": "3 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "140": {
+      "name": "Hedef Kilitlendi",
+      "description": "Hedefe kilitlenir. Her Mızrakçı anında ona bir el ateş ederek value fiziksel hasar verir ve sonrasında o hedefe öncelik tanır."
+    },
+    "141": {
+      "name": "Destek Çağır",
+      "description": "Tüm Ay Tavşanı birliğine value Fiziksel Zırh kazandırır."
+    },
+    "142": {
+      "name": "Çift Atış",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "143": {
+      "name": "Süzülen Anka Kanatları",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "144": {
+      "name": "Fuji Yanardağı",
+      "description": "4 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "145": {
+      "name": "Alevle Yıkanma",
+      "description": "Sonraki value eylem boyunca Güçlü kazanır."
+    },
+    "146": {
+      "name": "Anka Kuyruğu",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "147": {
+      "name": "Yeniden Doğuş",
+      "description": "İlk kez düştüğünde value Canla dirilir, kendi olumsuz etkilerini temizler ve tüm düşmanlara 3 fiziksel hasar verir."
+    },
+    "148": {
+      "name": "Hourai Bebeği",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "149": {
+      "name": "Zihin Gözü",
+      "description": "Sonraki value eylem boyunca Güçlü kazanır."
+    },
+    "150": {
+      "name": "Altı Âlem Kılıcı · Tek Düşünce ve Kalpalar",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "151": {
+      "name": "İnsan-Tanrı Gumonji Yöntemi",
+      "description": "Yarı Ruh çağırır. Yarı Ruh zaten sahadaysa ona 6 Fiziksel Zırh kazandırır. Youmu value Can yeniler."
+    },
+    "152": {
+      "name": "Şimdiki Zaman Kesişi",
+      "description": "Mevcut Canı en düşük düşmana value fiziksel hasar verir. Yarı Ruh sahadaysa Yarı Ruh aynı hedefe 3 fiziksel hasar daha verir."
+    },
+    "153": {
+      "name": "Mehtaplı Uluma",
+      "description": "Tüm düşmanlara value büyü hasarı verir. Dolunay ilerlemesi +1."
+    },
+    "154": {
+      "name": "Keskin Pençeler",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir. Kombo sonunda 2 etki Kanama uygular."
+    },
+    "155": {
+      "name": "Yıldız Işığı Atılışı",
+      "description": "3 kez saldırır; her vuruş en çok Kanama etkisine sahip düşmana öncelik vererek value fiziksel hasar verir."
+    },
+    "156": {
+      "name": "Tepede Dolunay",
+      "description": "Dolunayı anında tetikler ve sonraki value eylem boyunca Öfke kazanır."
+    },
+    "157": {
+      "name": "Çift Katmanlı Bariyer",
+      "description": "value etki Kalkan kazanır."
+    },
+    "158": {
+      "name": "Mühürleme İğnesi",
+      "description": "4 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "159": {
+      "name": "İz Süren Tılsım",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "160": {
+      "name": "Kısa Mola",
+      "description": "value Can yeniler."
+    },
+    "161": {
+      "name": "Düş Mührü",
+      "description": "5 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "162": {
+      "name": "Büyük Hakurei Bariyeri",
+      "description": "value etki Kalkan kazanır."
+    },
+    "163": {
+      "name": "Çukur Kaz",
+      "description": "Oyuncunun çekme destesine rastgele value adet \"Tuzak Çukuru\" kartı gömer."
+    },
+    "164": {
+      "name": "Inaba'nın Ak Tavşanı",
+      "description": "6 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "165": {
+      "name": "Bambu Tüpü",
+      "description": "value Can yeniler ve sonraki 2 eylem boyunca Güçlü kazanır."
+    },
+    "166": {
+      "name": "Şanslı Beyaz Tavşan",
+      "description": "1D6 atar. 1: kendisi 6 Can kaybeder; 2–5: bir hedefe value fiziksel hasar verir; 6: iki kez hasar verir."
+    },
+    "167": {
+      "name": "Hoş Geldiniz!",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "168": {
+      "name": "Tavşanlar, Hücum!",
+      "description": "Oyuncunun çekme destesine rastgele value adet \"Tuzak Çukuru\" kartı gömer."
+    },
+    "169": {
+      "name": "Teşhis",
+      "description": "Zırhı en yüksek düşmanı işaretler. Uygun hedef yoksa mevcut Canı en yüksek düşmanı işaretler. İşaret, hedef düşene kadar sürer."
+    },
+    "170": {
+      "name": "Süpürge Yağmuru",
+      "description": "İşaretli hedefin tüm fiziksel ve büyü zırhını kaldırır; ardından 3 kez saldırıp her vuruşta value fiziksel hasar verir. Hedef düşmüşse \"Teşhis\" yeniden tetiklenir."
+    },
+    "171": {
+      "name": "Büyük Temizlik",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "172": {
+      "name": "Yaklaşma!",
+      "description": "1 etki Kalkan kazanır."
+    },
+    "173": {
+      "name": "Hepsi Sizin Suçunuz!",
+      "description": "5 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "174": {
+      "name": "Hıçkırıklı Çığlık",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve 2 etki Kırılgan uygular."
+    },
+    "175": {
+      "name": "Kontrolden Çıkış",
+      "description": "Sonraki 2 eylem boyunca Öfke kazanır."
+    },
+    "176": {
+      "name": "Kızıl Sis Çarpışması",
+      "description": "Mevcut Canı en yüksek düşmana value fiziksel hasar verir; kendisi 4 Can kaybeder."
+    },
+    "177": {
+      "name": "Arındırma",
+      "description": "Tüm düşmanlara value fiziksel hasar verir; kendisi 4 Can kaybeder."
+    },
+    "178": {
+      "name": "Kutsal Hazine · Ejderha Boynu Mücevheri",
+      "description": "Kuşanıldığı sürece alınan her fiziksel veya büyü hasarını value azaltır."
+    },
+    "179": {
+      "name": "Kutsal Hazine · Buda'nın Taş Kâsesi",
+      "description": "Kuşanıldığı sürece her oyuncu turunun başında value Fiziksel Zırh kazanır."
+    },
+    "180": {
+      "name": "Kutsal Hazine · Ateş Sıçanı Kürkü",
+      "description": "Kuşanıldığında kendi Kanama ve Savunmasız etkilerini temizler; kuşanıldığı sürece ikisine bağışıklık kazanır ve aldığı büyü hasarı yarıya iner."
+    },
+    "181": {
+      "name": "Kutsal Hazine · Kırlangıç Deniz Kabuğu",
+      "description": "Kuşanıldığı sürece oyuncu turunun sonunda harcanmamış her Enerji başına value Can yeniler."
+    },
+    "182": {
+      "name": "Kutsal Hazine · Hourai Mücevher Dalı",
+      "description": "Kuşanıldığı sürece Kaguya her oyuncu turunda en fazla value Can kaybedebilir."
+    },
+    "183": {
+      "name": "Ölümsüz Gecenin Dönüşü",
+      "description": "value Fiziksel Zırh kazanır. Bir sonraki değişimden itibaren önceki hazinelerin yerini alacak şekilde sırayla iki Kutsal Hazine kuşanır."
+    },
+    "184": {
+      "name": "Kutsal Hazine · Parlak Ejder Küresi",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "185": {
+      "name": "İllüzyon",
+      "description": "Sahadaki İllüzyon sayısını 2'ye tamamlar. Yeni çağrılan İllüzyonlar Kışkırtma kazanır; var olan İllüzyonların Canı tamamen dolar."
+    },
+    "186": {
+      "name": "Dalga Boyu",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve 1 etki Kırılgan uygular."
+    },
+    "187": {
+      "name": "Delilik Gözleri",
+      "description": "Hedefe 3 kez saldırır; her vuruş value fiziksel hasar verir. Kombo bitince fazladan 1 etki Delilik kazanır."
+    },
+    "188": {
+      "name": "Delilik",
+      "description": "value Fiziksel Zırh kazanır. Sahadaki İllüzyon sayısını 2'ye tamamlar, var olanların Canını tamamen doldurur ve kendi Delilik seviyesini 5 etkiye çıkarır."
+    },
+    "189": {
+      "name": "Parmak Tabancası",
+      "description": "Nişan alınan hedefe value fiziksel hasar verir. Hedef düşmüşse mevcut Canı en düşük düşmana saldırır."
+    },
+    "190": {
+      "name": "Nişan",
+      "description": "Mevcut Canı en düşük düşmana nişan alır. Bir sonraki \"Parmak Tabancası\" bu hedefe saldırır."
+    },
+    "191": {
+      "name": "Delilik · Yaylım Ateşi",
+      "description": "4 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir. Ardından kendi Delilik etkilerini tamamen temizler."
+    },
+    "192": {
+      "name": "Kederli Teller",
+      "description": "Tüm düşmanlara 2 etki Kırılgan uygular."
+    },
+    "193": {
+      "name": "Huzursuz Borazan",
+      "description": "Sahadaki üç Poltergeist kız kardeşin her biri 2 etki Güçlü kazanır."
+    },
+    "194": {
+      "name": "Düşsel Klavye",
+      "description": "2 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "195": {
+      "name": "Prizma Konçertosu",
+      "description": "Oyuncu bir sonraki tur kart çektikten sonra, bu kartı oynayan Poltergeist hâlâ sahadaysa oyuncunun eline 1 \"Tiz Gürültü\" ekler."
+    },
+    "196": {
+      "name": "Kamera Flaşı",
+      "description": "Tüm düşmanlara 2 etki Kırılgan uygular."
+    },
+    "197": {
+      "name": "Rüzgâr Tanrısının Yelpazesi",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "198": {
+      "name": "Özel Haber!",
+      "description": "Aya fotoğraflarla kaçarak savaşı sona erdirir."
+    },
+    "199": {
+      "name": "Geçiş Ücreti!",
+      "description": "Rastgele bir hedefe value fiziksel hasar verir ve 5 Altın çalar. Bake-danuki yenildiğinde çalınan Altın iki katı olarak geri döner."
+    },
+    "200": {
+      "name": "Tanuki Kılığı",
+      "description": "Hazine sandığına dönüşür ve 1 etki Kalkan kazanır."
+    },
+    "201": {
+      "name": "Koyu Mor Ateş Topu",
+      "description": "Hedefe value fiziksel hasar verir ve 2 etki Kanama uygular."
+    },
+    "202": {
+      "name": "Zıplayıp Ezme",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "203": {
+      "name": "Tılsım Yanışı",
+      "description": "Tüm düşmanlara value büyü hasarı verir ve 2 etki Güçlü kazanır."
+    },
+    "204": {
+      "name": "Ocak Patlaması",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "205": {
+      "name": "Ateşi Harla",
+      "description": "2 etki Güçlü kazanır."
+    },
+    "206": {
+      "name": "Mürekkep Sıçratma",
+      "description": "Tüm düşmanlara value fiziksel hasar verir. Bir sonraki tur kart çektikten sonra elindeki rastgele 1 kart mürekkeplenir ve o tur oynanamaz."
+    },
+    "207": {
+      "name": "Tabloya Dönüş",
+      "description": "2 etki Kalkan kazanır ve value Can yeniler."
+    },
+    "208": {
+      "name": "Turna Çığlığı",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "239": {
+      "name": "Kaynayan Kan Sisi",
+      "description": "Tüm düşmanlara value fiziksel hasar verir; ardından sahadaki tüm birimlere 2 etki Kanama uygular."
+    },
+    "240": {
+      "name": "Örnek Toplama",
+      "description": "Can Çalma. Her düşmana üzerindeki Kanama etkisi başına 3 fiziksel hasar verir. Sahadaki tüm Kanama etkilerini temizler."
+    },
+    "242": {
+      "name": "Isırık",
+      "description": "Can Çalma. Rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "243": {
+      "name": "Al Darbe",
+      "description": "Rastgele 1 hedef seçer ve ona 4 kez saldırıp her vuruşta value fiziksel hasar verir."
+    },
+    "244": {
+      "name": "Bin Yıllık Vampir",
+      "description": "Tüm düşmanlara value fiziksel hasar verir. Düşmanların kaybettiği toplam Canın yarısı kadar Can yeniler."
+    },
+    "245": {
+      "name": "Gungnir · Güç Toplama",
+      "description": "2 etki Güçlü kazanır."
+    },
+    "246": {
+      "name": "Gungnir",
+      "description": "Rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "247": {
+      "name": "Kusursuz Hizmetkâr",
+      "description": "Remilia'ya 1 etki Kalkan verir."
+    },
+    "248": {
+      "name": "Luna Dial I",
+      "description": "Zaman duruşu sırasında 5 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "249": {
+      "name": "Luna Dial II",
+      "description": "Zaman duruşu sırasında hedefe value fiziksel hasar verir."
+    },
+    "250": {
+      "name": "Kan Kaynağı Saptandı",
+      "description": "Mevcut Canı en yüksek düşmana kilitlenir ve 2 etki Güçlü kazanır."
+    },
+    "251": {
+      "name": "Beslenme Başladı",
+      "description": "Kilitlenen hedefe 3 kez saldırır; her vuruş value fiziksel hasar verir. Düşmanların kaybettiği toplam Canın yarısı kadar Can yeniler."
+    },
+    "252": {
+      "name": "Ağır Yumruk",
+      "description": "2–5 geldi. Hedefe value fiziksel hasar verir."
+    },
+    "253": {
+      "name": "Güçlü Ağır Yumruk",
+      "description": "6 geldi. Hedefe value fiziksel hasar verir."
+    },
+    "254": {
+      "name": "Boşa Savurma",
+      "description": "1 geldi. Kendisi value Can kaybeder."
+    },
+    "255": {
+      "name": "Güç Biriktirme",
+      "description": "value Fiziksel Zırh kazanır."
+    },
+    "256": {
+      "name": "Ringo'yu Çağırıyorum!",
+      "description": "Hedefi işaretler ve value etki Savunmasız uygular. Seiran ile Ringo bir sonraki saldırılarında işaretli hedefe öncelik verir."
+    },
+    "257": {
+      "name": "Boyutlar Arası Atış",
+      "description": "3 kez saldırır; her vuruş rastgele bir hedefe value fiziksel hasar verir."
+    },
+    "258": {
+      "name": "Mochi Dövme",
+      "description": "Hedefe 2 kez saldırır; her vuruş value fiziksel hasar verir."
+    },
+    "259": {
+      "name": "Ringo? Ringo!",
+      "description": "value Fiziksel Zırh ve 2 etki Güçlü kazanır."
+    },
+    "260": {
+      "name": "Yemek Vakti",
+      "description": "value Can yeniler ve 2 dango kazanır. Bir karttan her isabet aldığında 1 dango kaybeder."
+    },
+    "261": {
+      "name": "Dango Taarruzu",
+      "description": "Tüm dangoları fırlatarak tüm düşmanlara value fiziksel hasar verir. Her dango için hasar +1 artar."
+    },
+    "262": {
+      "name": "Nihayet Sessizlik",
+      "description": "value Can yeniler ve 3 dango kazanır. Bundan sonra saldırı aldığında dangolar düşmez."
+    },
+    "263": {
+      "name": "Olduğu Yerde Buharlaştırma",
+      "description": "Hedefin tüm fiziksel ve büyü zırhını kaldırır; ardından ona value fiziksel hasar verir."
+    },
+    "264": {
+      "name": "Lazer Taraması",
+      "description": "Tüm düşmanlara value fiziksel hasar verir."
+    },
+    "265": {
+      "name": "Rüya Hapı Tozu",
+      "description": "Tüm düşmanlara value etki Savunmasız uygular."
+    },
+    "266": {
+      "name": "Ateşe Koşan Pervane",
+      "description": "Flandre'ye öncelik vererek value fiziksel hasar verir; kendisi 3 Can kaybeder."
+    },
+    "267": {
+      "name": "Unutuş Tozu",
+      "description": "Oyuncunun çekme destesindeki en fazla value rastgele kartı \"Hatırlayamıyorum\" kartına dönüştürür."
+    },
+    "268": {
+      "name": "İğne Vakti!",
+      "description": "Hedefe value fiziksel hasar verir. Hedef sağ kalırsa onun 3 Canını yeniler."
+    },
+    "269": {
+      "name": "Çömlekteki Büyük Galaksi",
+      "description": "Tüm düşmanlara value büyü hasarı verir."
+    },
+    "270": {
+      "name": "Çabuk Şifa",
+      "description": "Kendi Kanama, Savunmasız ve Kırılgan etkilerini temizler ve value Can yeniler."
+    },
+    "271": {
+      "name": "Tam Gerilmiş Yay",
+      "description": "Flandre'ye öncelik vererek value fiziksel hasar verir. Her \"Hatırlayamıyorum\" kartı için hasar +2 artar."
+    },
+    "272": {
+      "name": "Astronomik Defin",
+      "description": "value Fiziksel Zırh kazanır. Bundan sonra her oyuncu turu kart çekişinin ardından eldeki rastgele 1 kart \"Hatırlayamıyorum\" kartına dönüşür; aynı anda en fazla 6 kart unutulabilir."
+    }
+  },
+  "battleBuffs": {
+    "19": {
+      "name": "Sesleniş",
+      "description": "Tur sonunda tüm dost birimlerin dost Çağrı birimi sayısı kadar Canını yeniler."
+    },
+    "20": {
+      "name": "Sesleniş+",
+      "description": "Tur sonunda tüm dost birimlerin sahadaki dost birim sayısı kadar Canını yeniler."
+    },
+    "21": {
+      "name": "Sonsuz Zar",
+      "description": "Bir \"Zar\" kartı her oynandığında 2–5 arası rastgele bir değer belirlenir ve tüm takım arkadaşları o kadar Can yeniler."
+    },
+    "22": {
+      "name": "\"Yıldız\" Serpintisi",
+      "description": "Bir sonraki kart oynandığında tüm takım arkadaşlarının 5 Canını yeniler."
+    },
+    "23": {
+      "name": "Işıltılı!",
+      "description": "Bu savaş boyunca takımın Tüm Özellikler değeri +2 artar."
+    },
+    "24": {
+      "name": "Işıltılı!!!",
+      "description": "Bu savaş boyunca takımın Tüm Özellikler değeri +3 artar."
+    },
+    "25": {
+      "name": "Kasvetli!",
+      "description": "Bu savaş boyunca takımın aldığı her hasar 1 azalır."
+    },
+    "26": {
+      "name": "Ebedî Özlem",
+      "description": "Savaş başında eline 1 \"Düşünce İpliği\" ekler."
+    },
+    "27": {
+      "name": "Ay Işığı Kolyesi",
+      "description": "Savaş başında tüm takım 2 etki Kırılgan kazanır. Her tur fazladan 1 Enerji kazanılır."
+    },
+    "28": {
+      "name": "Sonsuz Sayfalar",
+      "description": "Her savaşta Yakma türündeki (Yakma, Geçici Yakma veya Kalıcı Yakma) bir kartı ilk kez oynadığında o kartın 3 geçici kopyasını eline ekler."
+    },
+    "29": {
+      "name": "Vampir Hazinesi",
+      "description": "Her tur oynadığın ilk \"Kan Arzusu\" kartının bedeli 0 olur."
+    },
+    "30": {
+      "name": "Yıllanmış Kan Şarabı",
+      "description": "Bir Kan Arzusu kartı her oynandığında etkisi fazladan bir kez uygulanır; bedeli yalnızca bir kez ödenir."
+    },
+    "31": {
+      "name": "Kızıl Zar",
+      "description": "Bir Zar kartı her oynandığında hayattaki rastgele bir dost birim 2 Can kaybeder; ardından 1 kart çekersin."
+    },
+    "32": {
+      "name": "Uçurum Zarı",
+      "description": "Gerçekten zar atan bir sonraki Zar kartında 1D100 sonucu 01, diğer tüm zarlar ise en yüksek değer gelir. Tetiklendikten sonra yeniden etkinleşmesi için 2 Zar kartı daha oyna."
+    },
+    "33": {
+      "name": "Serap Kaydı",
+      "description": "Her Çağrı birimi çağırıldığında tüm takım 3 Fiziksel Zırh ve 3 Büyü Zırhı kazanır."
+    },
+    "34": {
+      "name": "Davetkâr Ses",
+      "description": "Tur başında sahadaki dost Çağrı birimi sayısı kadar Enerji kazandırır."
+    },
+    "35": {
+      "name": "Karanlığın Örtüsü",
+      "description": "Elindeki rastgele 1 kartı mühürleyerek oynanamaz hâle getirir. Her tur kart çektikten ve her kart oynandıktan sonra yeniden seçer."
+    },
+    "36": {
+      "name": "Ateş Böceği Ormanı",
+      "description": "Her 2 turda 1 ateş böceği çağırır; 2. aşamada her tur 1 tane."
+    },
+    "37": {
+      "name": "Dolunay",
+      "description": "Dolunay ilerlemesi 3'e ulaştığında sıfırlanır; Kagerou 3 eylem boyunca Öfke kazanır."
+    },
+    "38": {
+      "name": "Kutsal Hazine",
+      "description": "Kaguya Kutsal Hazinelerini sırayla değiştirir."
+    },
+    "39": {
+      "name": "Delilik",
+      "description": "Her Delilik etkisi Reisen'in her vuruşluk fiziksel hasarını +1 artırır. Her tur 1 etki kazanır (2. aşamada 2 etki).\n5 etkiye ulaştığında \"Delilik · Yaylım Ateşi\" hazırlar ve kullandıktan sonra tüm Delilik etkilerini temizler. Bir İllüzyon yenildiğinde 1 etki azalır."
+    },
+    "40": {
+      "name": "Kalp",
+      "description": "İçgüdü. Kan Arzusu kartlarının bedeli Canla ödendiğinde, bu savaş boyunca oynanan her kart düşmanların aldığı her hasarı +1 artırır (en fazla +3)."
+    },
+    "41": {
+      "name": "Kızıl Genç Ay I",
+      "description": "Bir kart her oynandığında Remilia 1 Fiziksel Zırh kazanır (tur başına en fazla 4)."
+    },
+    "42": {
+      "name": "Dango",
+      "description": "Ringo en fazla 4 dango taşıyabilir. Tabağı korumasızken ona isabet eden her kart 1 dango düşürür."
+    },
+    "43": {
+      "name": "Unutuş",
+      "description": "Unutulan kartlar \"Hatırlayamıyorum\" kartına dönüşür (en fazla 6).\n\"Astronomik Defin\" devreye girdikten sonra her tur kart çektikten sonra eldeki rastgele 1 kart unutulur."
+    }
+  }
+}

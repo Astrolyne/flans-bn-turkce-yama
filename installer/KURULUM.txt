@@ -1,0 +1,29 @@
+﻿Flan's BN — Taşınabilir Türkçe Yama (v1.0)
+===============================================
+
+Bu paket;
+- Flan's BN (ana hikâye, ortak arayüz ve Rogue Mode) — FlansBN.Turkish.dll v1.0
+- Secret\TheSecretRoom (tamamı + CN'den doğrudan çevrilen olay satırları) — FlansBN.SecretTurkish.dll v1.0
+- 24 adet telifsiz, şeffaf Türkçe görsel metin katmanı (overlays/)
+- ark_* ve fusion_12px_* fontları için çalışma zamanında sentezlenen piksel-eşleşik İ/ı/Ş/ş glifleri
+için hazırlanmıştır.
+
+ÖNEMLİ GÜVENLİK NOTLARI
+- Orijinal oyun DLL'leri, Unity varlıkları (.assets) ve kayıt dosyaları (FlanBN_*.json) HİÇBİR ŞEKİLDE değiştirilmez.
+- Paket yalnızca BepInEx yükleyicisi, eklenti DLL'leri, Türkçe JSON paketleri ve şeffaf metin katmanlarını içerir.
+- Orijinal oyun görselleri veya dosyaları bu pakette bulunmaz.
+- English (slot 1) dâhil diğer 6 orijinal dil (CN, EN, JP, KR, RUS, Sp) tamamen orijinal kalır.
+
+KURULUM
+1. Oyun ve TheSecretRoom kapalıyken bu klasördeki "kur.bat" dosyasına çift tıklayın.
+2. Betik Steam kütüphanenizi otomatik bulur (Flan‘s BN kıvrık tırnaklı klasör adı dâhil) ve hem ana oyunu hem Secret\TheSecretRoom'u kurar.
+   Otomatik bulunmazsa PowerShell'den:
+   powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -GameDir "<Oyun Klasörü>"
+3. Oyunu açın, Ayarlar -> Dil menüsünden bağımsız 7. dil yuvası olan "Türkçe" seçeneğini seçin (veya ana menüdeki dil düğmesiyle Türkçe'ye geçin).
+   Secret\TheSecretRoom da aynı dil ayarıyla otomatik Türkçe açılır (haricî font gerekmez).
+
+KALDIRMA
+- Oyun ve TheSecretRoom kapalıyken "kaldir.bat" dosyasına çift tıklayın. Yalnızca bu yamanın eklediği dosyalar beyaz liste ile silinir (döndürülmüş BepInEx logları dâhil); oyun ve kayıtlarınız tamamen orijinal kalır.
+
+SORUN BİLDİRİMİ
+- Oyun içi bir metin taşması, hizalama veya çeviri pürüzü görürseniz ekran görüntüsüyle birlikte bildirmeniz yeterlidir.

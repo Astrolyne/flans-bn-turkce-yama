@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "pack": "characters_story",
+    "version": "1.0.0",
+    "language": "tr-TR"
+  },
+  "entries": {
+    "0": {
+      "name": "Oyuncak Ayı Şövalye",
+      "description": "Dağlardan gelen kayıp bir şövalye; tek amacı dağlara doğru atılmak uğruna her şeyini terk etmiş.\n\"Gelgit onu yutmadan önce ileri atılmaktan asla vazgeçmeyecek.\"",
+      "details": [
+        "Her saldırı kartı oynandığında tüm dost birimler 1 Fiziksel Zırh kazanır.",
+        "Her kart oynandığında tüm dost birimler 1 Fiziksel Zırh kazanır."
+      ],
+      "skillInfor": [
+        "Her saldırı kartı oynandığında tüm dost birimler 1 Fiziksel Zırh kazanır."
+      ]
+    },
+    "1": {
+      "name": "Küçük Kömür Şövalyesi",
+      "description": "Kış Dünyası'ndan bir kız; kadim zamanlardan beri onlara Küller denir ve kaderleri çağların içine kazınmıştır.\n\"Ona bahşettiğin en değerli erdemi — cesareti — bağrına basarak, bu kez her şeyini feda etmeye kararlı.\"",
+      "details": [
+        "Her 6 kart kullanıldığında 1 Enerji yeniler.",
+        "Her 5 kart kullanıldığında 1 Enerji yeniler."
+      ],
+      "skillInfor": [
+        "Her 6 kart kullanıldığında 1 Enerji yeniler."
+      ]
+    },
+    "2": {
+      "name": "Tayf",
+      "description": "Eski çağlardan kalma bir tayf kız; ruhunun derinliklerine intikam kazınmış ve senin son kılıcın olmayı arzuluyor.\n\"Şekerin tatlılığını unuttu ama demirin soğukluğunu hatırlıyor; annesinin gözlerini unuttu ama ateşin yakıcılığını hatırlıyor. Artık hatırladığı tek şey, kendini yeniden fırlatmak.\"",
+      "details": [
+        "Can hasarı aldığında, kendisi dışında rastgele bir dost birime 1 etki Kalkan verir.",
+        "Can hasarı aldığında, kendisi de dâhil rastgele bir dost birime 1 etki Kalkan verir."
+      ],
+      "skillInfor": [
+        "Can hasarı aldığında, kendisi dışında rastgele bir dost birime 1 etki Kalkan verir."
+      ]
+    },
+    "3": {
+      "name": "Karga",
+      "description": "Mezarlıktan gelen sessiz bir izleyici; tüylerine kanlı çöreğin ağır kokusu sinmiş, buraya kendi adına gelmiş değil.\n\"Umut getirmez, yalnızca yanılgıyı doğrular. Her şey sona erdiğinde o saçmalığı gagasına alıp götürecek ve birazcık mum ışığı getirecek.\"",
+      "details": [
+        "Her 4 Kan Arzusu kartı oynandığında 1 kart çeker.",
+        "Her 3 Kan Arzusu kartı oynandığında 1 kart çeker."
+      ],
+      "skillInfor": [
+        "Her 4 Kan Arzusu kartı oynandığında 1 kart çeker."
+      ]
+    },
+    "4": {
+      "name": "Oyuncak Bebek",
+      "description": "Koishi Komeiji adlı youkai kızın kendi elleriyle yaptığı tuhaf ama sevimli bir bebek. Tuhaflığı, yalnızca kızın konaktaki arkadaşının nasıl göründüğünü hayal ederek yapmasından geliyor.\n\"Sana dik dik bakıyor; bakışlarının, ailenin ve dostlarının gözündeki o seni delip geçerek gerçeğe ulaştığını hissediyorsun.\"",
+      "details": [
+        "Her 2 Kan Arzusu kartı oynandığında 1 Enerji yeniler.",
+        "Her 1 Kan Arzusu kartı oynandığında 1 Enerji yeniler."
+      ],
+      "skillInfor": [
+        "Her 2 Kan Arzusu kartı oynandığında 1 Enerji yeniler."
+      ]
+    },
+    "5": {
+      "name": "Miyav Kuklası",
+      "description": "Viyaklayıp duran bir el kuklası; ne anlatmaya çalıştığını anlayamasan da söylemek istediği kendine özgü bir şeyler olduğuna inanıyorsun.\n\"Qu Yuan vaktiyle Chu ağıdı Li Sao'yu yazdı, elinde katil bir kılıç vardı. Yabani otlar gürleşti, hoş kokulu çiçekler azaldı; bir sıçrayışta on bin fersahlık dalgalara atıldı.\"",
+      "details": [
+        "Savaş başında eline 1 adet \"Kaderi Yeniden Dövme\" ekler.",
+        "Savaş başında eline 1 adet \"Kaderi Yeniden Dövme+\" ekler."
+      ],
+      "skillInfor": [
+        "Savaş başında eline 1 adet \"Kaderi Yeniden Dövme\" ekler."
+      ]
+    },
+    "6": {
+      "name": "Yün Yumağı",
+      "description": "Canlı bir kumaş yumağı; Gensokyo, içeri girenlere öz eleştiri gücünü bahşetmiş. Gözünü kırparak geçmişini gözetliyor.\n\"Gelecek dev bir dalga gibi kabarır, çürüme medcezir gibi geri döner.\"",
+      "details": [
+        "Bir dost birim her düştüğünde 1 kart çeker.",
+        "Bir dost birim her düştüğünde 1 kart çeker."
+      ],
+      "skillInfor": [
+        "Bir dost birim her düştüğünde 1 kart çeker."
+      ]
+    },
+    "7": {
+      "name": "Anomali",
+      "description": "//Yalnızca savaş için",
+      "details": [
+        "Her kart kullanıldığında Flan'a 1 Fiziksel Zırh kazandırır."
+      ],
+      "skillInfor": [
+        "Her kart kullanıldığında Flan'a 1 Fiziksel Zırh kazandırır."
+      ]
+    },
+    "8": {
+      "name": "Anomali+",
+      "description": "//Yalnızca savaş için",
+      "details": [
+        "Her kart kullanıldığında Flan'a 1 Fiziksel Zırh ve 1 Büyü Zırhı kazandırır."
+      ],
+      "skillInfor": [
+        "Her kart kullanıldığında Flan'a 1 Fiziksel Zırh ve 1 Büyü Zırhı kazandırır."
+      ]
+    },
+    "9": {
+      "name": "Tüy Yumağı",
+      "description": "//Yalnızca savaş için",
+      "details": [
+        "Öldüğünde rastgele bir düşmana 3 fiziksel hasar verir."
+      ],
+      "skillInfor": [
+        "Öldüğünde rastgele bir düşmana 3 fiziksel hasar verir."
+      ]
+    },
+    "10": {
+      "name": "Tüy Yumağı+",
+      "description": "//Yalnızca savaş için",
+      "details": [
+        "Öldüğünde rastgele bir düşmana 5 fiziksel hasar verir."
+      ],
+      "skillInfor": [
+        "Öldüğünde rastgele bir düşmana 5 fiziksel hasar verir."
+      ]
+    },
+    "11": {
+      "name": "Geçici Küçük Tüy Yumağı",
+      "description": "//Yalnızca savaş için",
+      "details": [
+        "Oyuncu turunun sonunda ölür."
+      ],
+      "skillInfor": [
+        "Oyuncu turunun sonunda ölür."
+      ]
+    },
+    "12": {
+      "name": "Serap",
+      "details": [],
+      "skillInfor": []
+    }
+  }
+}

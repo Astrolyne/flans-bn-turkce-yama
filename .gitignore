@@ -1,0 +1,36 @@
+# Build & temp outputs
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+*.pdb
+dist/
+installer/payload/
+installer/payload_secret/
+
+# Game files, saves, logs, and local test copies (NEVER commit!)
+isole_test/
+extracted/
+problems/
+setup_exe/assets/
+*.assets
+*.assets.resS
+*.resource
+FlanBN_*.json
+Player.log
+Player-prev.log
+LogOutput.log*
+preloader_*.log
+ErrorLog.log
+
+# Compiled binaries / archives (attach via GitHub Releases instead)
+*.exe
+*.dll
+*.zip
+*.7z
+
+# Editor / OS junk
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
