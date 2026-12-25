@@ -10,7 +10,11 @@
 
 | Kurulum — Kapalı Nüsha | Kurulum — Açık Kitap |
 | :---: | :---: |
-| <img src="screenshots/kurulum-kapak.png" alt="Flan's BN Türkçe Yama Kurulum Kapağı" height="340"> | <img src="screenshots/kurulum-acik.png" alt="Flan's BN Türkçe Yama Kurulum Ekranı" height="340"> |
+| <img src="screenshots/kurulum-kapak.png" alt="Flan's BN Türkçe Yama Kurulum Kapağı" height="320"> | <img src="screenshots/kurulum-acik.png" alt="Flan's BN Türkçe Yama Kurulum Ekranı" height="320"> |
+
+| Oyun İçi — Diyalog | Oyun İçi — Hikâye Olayı |
+| :---: | :---: |
+| <img src="screenshots/oyun-ici-diyalog.jpg" alt="Flan's BN Türkçe Diyalog" width="440"> | <img src="screenshots/oyun-ici-etkinlik.jpg" alt="Flan's BN Türkçe Hikâye Olayı" width="440"> |
 
 ---
 
