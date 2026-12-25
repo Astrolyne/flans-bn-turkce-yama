@@ -6,6 +6,14 @@
 
 ---
 
+## Ekran Görüntüleri
+
+| Kurulum — Kapalı Nüsha | Kurulum — Açık Kitap |
+| :---: | :---: |
+| <img src="screenshots/kurulum-kapak.png" alt="Flan's BN Türkçe Yama Kurulum Kapağı" height="340"> | <img src="screenshots/kurulum-acik.png" alt="Flan's BN Türkçe Yama Kurulum Ekranı" height="340"> |
+
+---
+
 ## Özellikler
 - **4.409** doğrulanan metin satırı (`tr/`, `24` veri paketi + `config.json`) + *The Secret Room* (`tr_secret/secret_room.json`)
 - **24** adet yalnızca metin içeren şeffaf Türkçe görsel/mühür katmanı (`overlays/`) — çalışma anında bellekte birleştirilir
